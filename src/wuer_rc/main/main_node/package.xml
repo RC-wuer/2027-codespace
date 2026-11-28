@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>main_node</name>
+  <version>0.0.1</version>
+  <description>Node lifecycle manager: start/stop/query/emergency-restart</description>
+  <maintainer email="2324084815@qq.com">ecust</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>rclcpp_components</depend>
+  <depend>interfaces_vis</depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <depend>wuer_config</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

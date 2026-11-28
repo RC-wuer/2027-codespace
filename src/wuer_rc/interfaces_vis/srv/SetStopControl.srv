@@ -1,0 +1,3 @@
+bool stop   # true=急停, false=释放
+---
+bool success

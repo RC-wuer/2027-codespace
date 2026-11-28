@@ -1,0 +1,21 @@
+# Old block layouts and map-to-field offsets removed. Calibrate against R2027 before task use.
+mapper_vision:
+  nav_mode: 1
+  is_red: false
+  correction:
+    x_speed: 0.4
+    yaw_speed: 1.05
+    arrive_dist: 0.8
+    arrive_yaw: 180.0
+    trig_dist: 0.35
+    trig_yaw: 30.0
+    pass_dist: 0.05
+    pass_yaw: 2.0
+    g4_dist: 0.1
+    g4_yaw: 3.0
+    g5_dist: 0.1
+    g5_yaw: 3.0
+    phase_timeout_sec: 600.0
+  waypoint_timeout_sec: 600
+  scene_id: r2027
+  scene_configured: false

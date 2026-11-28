@@ -1,0 +1,6 @@
+string package_name
+string node_name
+bool as_plugin
+int8 action
+---
+bool success

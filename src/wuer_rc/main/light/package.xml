@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>light</name>
+  <version>0.0.1</version>
+  <description>Light controller plugin — exposes SetLight service, publishes /light for bridge to forward to STM32</description>
+  <maintainer email="dorkvan211@gmail.com">ecust</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>rclcpp_components</depend>
+  <depend>interfaces_vis</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

@@ -1,0 +1,10 @@
+static_tf2:
+  camera_position:
+    parent_frame: "robot_base_frame"
+    child_frame: "camera_link"
+    translation_x: 0.2
+    translation_y: 0.8
+    translation_z: 0.5
+    roll: 0.0
+    pitch: 1.570796327
+    yaw: 0.0

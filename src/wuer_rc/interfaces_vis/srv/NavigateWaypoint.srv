@@ -1,0 +1,12 @@
+float64 target_x
+float64 target_y
+float64 target_yaw
+int8 mode
+int8 action
+int8 area                          # waypoint 所属区域 (0=transition, 1/2/3=area)
+float64 override_x_speed           # 0=使用YAML默认
+float64 override_yaw_speed         # 0=使用YAML默认
+float64 override_nav2_linear_max   # 0=使用nav2默认 max_vel_x
+---
+bool success
+string message

@@ -1,0 +1,2920 @@
+{
+  "date": "2026-11-23",
+  "backup": "backups/robocon_before_wuer_integration_20261123.tar.gz",
+  "sha256": "4b815afbd79d0a4c8d2eac33f2ac436eb2f429b8e1924fd3f2a6759fc579c332",
+  "packages": [
+    {
+      "name": "pc_chassis_driver",
+      "path": "src/pc_chassis_driver",
+      "dependencies": [
+        "ament_cmake",
+        "diagnostic_msgs",
+        "geometry_msgs",
+        "nav_msgs",
+        "rclcpp",
+        "sensor_msgs",
+        "tf2_ros"
+      ]
+    },
+    {
+      "name": "robocon_bringup",
+      "path": "src/robocon_bringup",
+      "dependencies": [
+        "ament_cmake",
+        "ament_cmake_pytest",
+        "ament_index_python",
+        "fast_lio",
+        "gui_server",
+        "launch",
+        "launch_ros",
+        "livox_ros_driver2",
+        "nav2_bringup",
+        "nav2_lifecycle_manager",
+        "nav2_map_server",
+        "node_server",
+        "pc_chassis_driver",
+        "python3-pytest",
+        "python3-yaml",
+        "robocon_gazebo",
+        "robocon_nav",
+        "robot_navigation2",
+        "rviz2",
+        "tf2_ros",
+        "wuer_config"
+      ]
+    },
+    {
+      "name": "robocon_nav",
+      "path": "src/robocon_nav",
+      "dependencies": [
+        "ament_index_python",
+        "launch",
+        "launch_ros",
+        "nav2_behaviors",
+        "nav2_bringup",
+        "nav2_bt_navigator",
+        "nav2_common",
+        "nav2_controller",
+        "nav2_lifecycle_manager",
+        "nav2_navfn_planner",
+        "nav2_planner",
+        "nav2_regulated_pure_pursuit_controller",
+        "nav2_smoother",
+        "nav2_velocity_smoother",
+        "nav2_waypoint_follower",
+        "python3-setuptools"
+      ]
+    },
+    {
+      "name": "r2027_robot_description",
+      "path": "src/simulation/r2027_robot_description",
+      "dependencies": [
+        "ament_cmake",
+        "ament_index_python",
+        "controller_manager",
+        "gazebo_dev",
+        "gazebo_ros",
+        "gazebo_ros2_control",
+        "geometry_msgs",
+        "joint_state_broadcaster",
+        "launch",
+        "launch_ros",
+        "mecanum_drive_controller",
+        "nav_msgs",
+        "python3-pyqt5",
+        "rclcpp",
+        "robot_state_publisher",
+        "rviz2",
+        "tf2_msgs",
+        "tf_transformations",
+        "topic_tools",
+        "urdf",
+        "xacro"
+      ]
+    },
+    {
+      "name": "robocon_gazebo",
+      "path": "src/simulation/robocon_gazebo",
+      "dependencies": [
+        "ament_cmake",
+        "ament_cmake_test",
+        "ament_index_python",
+        "gazebo_msgs",
+        "gazebo_plugins",
+        "gazebo_ros",
+        "launch",
+        "launch_ros",
+        "python3-tk",
+        "rclpy"
+      ]
+    },
+    {
+      "name": "fast_lio",
+      "path": "src/vendor/fast_lio",
+      "dependencies": [
+        "ament_cmake",
+        "common_interfaces",
+        "eigen",
+        "geometry_msgs",
+        "libpcl-all-dev",
+        "livox_ros_driver2",
+        "nav_msgs",
+        "pcl_conversions",
+        "pcl_ros",
+        "rclcpp",
+        "rosidl_default_generators",
+        "rosidl_default_runtime",
+        "sensor_msgs",
+        "std_msgs",
+        "std_srvs",
+        "tf2",
+        "tf2_ros",
+        "visualization_msgs"
+      ]
+    },
+    {
+      "name": "livox_ros_driver2",
+      "path": "src/vendor/livox_ros_driver2",
+      "dependencies": [
+        "ament_cmake_auto",
+        "apr",
+        "builtin_interfaces",
+        "libpcl-all-dev",
+        "pcl_conversions",
+        "rcl_interfaces",
+        "rclcpp",
+        "rclcpp_components",
+        "rcutils",
+        "rosidl_default_generators",
+        "rosidl_default_runtime",
+        "sensor_msgs",
+        "std_msgs"
+      ]
+    },
+    {
+      "name": "odin_ros_driver",
+      "path": "src/vendor/odin_ros_driver",
+      "dependencies": [
+        "ament_cmake",
+        "ament_index_cpp",
+        "cv_bridge",
+        "geometry_msgs",
+        "image_transport",
+        "message_filters",
+        "nav_msgs",
+        "pcl_conversions",
+        "rclcpp",
+        "rosidl_default_generators",
+        "rosidl_default_runtime",
+        "sensor_msgs",
+        "std_msgs",
+        "tf2",
+        "tf2_geometry_msgs",
+        "tf2_ros"
+      ]
+    },
+    {
+      "name": "cloud_crop_filter",
+      "path": "src/wuer_rc/cloud_crop_filter",
+      "dependencies": [
+        "ament_index_python",
+        "python3-numpy",
+        "rclpy",
+        "sensor_msgs",
+        "sensor_msgs_py",
+        "tf2_ros",
+        "wuer_config"
+      ]
+    },
+    {
+      "name": "interfaces_vis",
+      "path": "src/wuer_rc/interfaces_vis",
+      "dependencies": [
+        "ament_cmake",
+        "ament_lint_auto",
+        "ament_lint_common",
+        "rosidl_default_generators",
+        "rosidl_default_runtime",
+        "sensor_msgs",
+        "std_msgs"
+      ]
+    },
+    {
+      "name": "bridge",
+      "path": "src/wuer_rc/main/bridge",
+      "dependencies": [
+        "ament_cmake",
+        "ament_lint_auto",
+        "ament_lint_common",
+        "geometry_msgs",
+        "interfaces_vis",
+        "rclcpp",
+        "rclcpp_components"
+      ]
+    },
+    {
+      "name": "gui_server",
+      "path": "src/wuer_rc/main/gui_server",
+      "dependencies": [
+        "interfaces_vis",
+        "python3-setuptools",
+        "python3-websockets",
+        "python3-yaml",
+        "rclpy",
+        "std_srvs",
+        "wuer_config"
+      ]
+    },
+    {
+      "name": "light",
+      "path": "src/wuer_rc/main/light",
+      "dependencies": [
+        "ament_cmake",
+        "interfaces_vis",
+        "rclcpp",
+        "rclcpp_components"
+      ]
+    },
+    {
+      "name": "main_node",
+      "path": "src/wuer_rc/main/main_node",
+      "dependencies": [
+        "ament_cmake",
+        "ament_lint_auto",
+        "ament_lint_common",
+        "interfaces_vis",
+        "rclcpp",
+        "rclcpp_components",
+        "wuer_config"
+      ]
+    },
+    {
+      "name": "node_server",
+      "path": "src/wuer_rc/main/node_server",
+      "dependencies": [
+        "ament_cmake",
+        "ament_index_cpp",
+        "ament_lint_auto",
+        "ament_lint_common",
+        "class_loader",
+        "interfaces_vis",
+        "rclcpp",
+        "rclcpp_components",
+        "wuer_config",
+        "yaml-cpp"
+      ]
+    },
+    {
+      "name": "stm32",
+      "path": "src/wuer_rc/main/stm32",
+      "dependencies": [
+        "ament_cmake",
+        "ament_lint_auto",
+        "ament_lint_common",
+        "interfaces_vis",
+        "libboost-dev",
+        "rclcpp"
+      ]
+    },
+    {
+      "name": "pcd2pgm",
+      "path": "src/wuer_rc/pcd2pgm",
+      "dependencies": [
+        "ament_cmake",
+        "ament_cmake_auto",
+        "ament_cmake_clang_format",
+        "ament_lint_auto",
+        "ament_lint_common",
+        "nav_msgs",
+        "pcl_conversions",
+        "pcl_ros",
+        "rclcpp",
+        "rclcpp_components"
+      ]
+    },
+    {
+      "name": "pointcloud_to_laserscan",
+      "path": "src/wuer_rc/pointcloud_to_laserscan",
+      "dependencies": [
+        "ament_cmake_auto",
+        "ament_cmake_cppcheck",
+        "ament_cmake_cpplint",
+        "ament_cmake_flake8",
+        "ament_cmake_lint_cmake",
+        "ament_cmake_pep257",
+        "ament_cmake_uncrustify",
+        "ament_cmake_xmllint",
+        "ament_lint_auto",
+        "launch",
+        "launch_ros",
+        "message_filters",
+        "rclcpp",
+        "rclcpp_components",
+        "sensor_msgs",
+        "tf2",
+        "tf2_ros",
+        "tf2_sensor_msgs"
+      ]
+    },
+    {
+      "name": "robot_navigation2",
+      "path": "src/wuer_rc/robot_navigation2",
+      "dependencies": [
+        "ament_cmake",
+        "ament_index_python",
+        "ament_lint_auto",
+        "ament_lint_common",
+        "launch",
+        "launch_ros",
+        "nav2_behaviors",
+        "nav2_bt_navigator",
+        "nav2_common",
+        "nav2_controller",
+        "nav2_lifecycle_manager",
+        "nav2_map_server",
+        "nav2_planner",
+        "nav2_smoother",
+        "nav2_velocity_smoother",
+        "nav2_waypoint_follower"
+      ]
+    },
+    {
+      "name": "test_bridge",
+      "path": "src/wuer_rc/test/test_bridge",
+      "dependencies": [
+        "ament_cmake",
+        "ament_lint_auto",
+        "ament_lint_common",
+        "geometry_msgs",
+        "interfaces_vis",
+        "rclcpp"
+      ]
+    },
+    {
+      "name": "test_py",
+      "path": "src/wuer_rc/test/test_py",
+      "dependencies": [
+        "action_msgs",
+        "geometry_msgs",
+        "interfaces_vis",
+        "nav2_msgs",
+        "python3-numpy",
+        "python3-setuptools",
+        "rclpy",
+        "sensor_msgs",
+        "sensor_msgs_py",
+        "std_msgs",
+        "std_srvs",
+        "tf2_ros"
+      ]
+    },
+    {
+      "name": "tools",
+      "path": "src/wuer_rc/tools",
+      "dependencies": [
+        "cv_bridge",
+        "interfaces_vis",
+        "python3-numpy",
+        "python3-opencv",
+        "python3-setuptools",
+        "python3-yaml",
+        "rclpy",
+        "std_srvs",
+        "tf2_ros",
+        "wuer_config"
+      ]
+    },
+    {
+      "name": "chest_locater",
+      "path": "src/wuer_rc/vision/chest_locater",
+      "dependencies": [
+        "ament_cmake",
+        "ament_lint_auto",
+        "ament_lint_common",
+        "cv_bridge",
+        "geometry_msgs",
+        "interfaces_vis",
+        "libopencv-dev",
+        "nlohmann-json-dev",
+        "rclcpp",
+        "rclcpp_components",
+        "sensor_msgs",
+        "std_msgs",
+        "tf2_ros",
+        "wuer_config",
+        "yaml-cpp"
+      ]
+    },
+    {
+      "name": "kfs_locater",
+      "path": "src/wuer_rc/vision/kfs_locater",
+      "dependencies": [
+        "ament_cmake",
+        "ament_lint_auto",
+        "ament_lint_common",
+        "cv_bridge",
+        "geometry_msgs",
+        "interfaces_vis",
+        "libopencv-dev",
+        "rclcpp",
+        "rclcpp_components",
+        "sensor_msgs",
+        "std_msgs",
+        "tf2_ros",
+        "wuer_config"
+      ]
+    },
+    {
+      "name": "mapper_vision",
+      "path": "src/wuer_rc/vision/mapper_vision",
+      "dependencies": [
+        "ament_cmake",
+        "ament_lint_auto",
+        "ament_lint_common",
+        "interfaces_vis",
+        "rclcpp",
+        "rclcpp_components",
+        "std_srvs",
+        "wuer_config",
+        "yaml-cpp"
+      ]
+    },
+    {
+      "name": "navigation_control",
+      "path": "src/wuer_rc/vision/navigation_control",
+      "dependencies": [
+        "ament_cmake",
+        "geometry_msgs",
+        "interfaces_vis",
+        "nav2_msgs",
+        "rclcpp",
+        "rclcpp_action",
+        "rclcpp_components",
+        "std_srvs",
+        "tf2_geometry_msgs",
+        "tf2_ros",
+        "wuer_config",
+        "yaml-cpp"
+      ]
+    },
+    {
+      "name": "simple_movement",
+      "path": "src/wuer_rc/vision/simple_movement",
+      "dependencies": [
+        "ament_cmake",
+        "ament_lint_auto",
+        "ament_lint_common",
+        "geometry_msgs",
+        "interfaces_vis",
+        "rclcpp",
+        "rclcpp_components",
+        "std_srvs",
+        "tf2",
+        "tf2_geometry_msgs",
+        "tf2_ros"
+      ]
+    },
+    {
+      "name": "static_tf2",
+      "path": "src/wuer_rc/vision/static_tf2",
+      "dependencies": [
+        "ament_cmake",
+        "ament_lint_auto",
+        "ament_lint_common",
+        "geometry_msgs",
+        "interfaces_vis",
+        "libopencv-dev",
+        "rclcpp",
+        "rclcpp_components",
+        "tf2",
+        "tf2_geometry_msgs",
+        "tf2_ros",
+        "wuer_config"
+      ]
+    },
+    {
+      "name": "weapon_locater",
+      "path": "src/wuer_rc/vision/weapon_locater",
+      "dependencies": [
+        "cv_bridge",
+        "interfaces_vis",
+        "python3-numpy",
+        "python3-opencv",
+        "python3-setuptools",
+        "python3-yaml",
+        "rclpy",
+        "sensor_msgs",
+        "wuer_config"
+      ]
+    },
+    {
+      "name": "wuer_config",
+      "path": "src/wuer_rc/wuer_config",
+      "dependencies": [
+        "ament_cmake",
+        "ament_cmake_python",
+        "ament_index_cpp",
+        "ament_index_python"
+      ]
+    }
+  ],
+  "imported_files": [
+    {
+      "original": "pc_chassis_driver/README.md",
+      "current": "src/pc_chassis_driver/README.md",
+      "original_sha256": "7d74352df7fc846735bbf79b5d7a2dd792dbacd64a030aeca5efea017386e595",
+      "current_sha256": "d11283a548df5d9336a2c8319e3b7d72f98924a180333947464a79316e852542",
+      "status": "adapted"
+    },
+    {
+      "original": "pc_chassis_driver/CMakeLists.txt",
+      "current": "src/pc_chassis_driver/CMakeLists.txt",
+      "original_sha256": "5d8c96958958ac2044d896d93b2c03e2fb399c30acf8cbaae3ca93e2a2d0967e",
+      "current_sha256": "5d8c96958958ac2044d896d93b2c03e2fb399c30acf8cbaae3ca93e2a2d0967e",
+      "status": "unchanged"
+    },
+    {
+      "original": "pc_chassis_driver/package.xml",
+      "current": "src/pc_chassis_driver/package.xml",
+      "original_sha256": "d418a1cdedcfea7f7739ffb3db588b1e86a98e4bb05a0b9794604266aef5a604",
+      "current_sha256": "d418a1cdedcfea7f7739ffb3db588b1e86a98e4bb05a0b9794604266aef5a604",
+      "status": "unchanged"
+    },
+    {
+      "original": "pc_chassis_driver/src/chassis_node.cpp",
+      "current": "src/pc_chassis_driver/src/chassis_node.cpp",
+      "original_sha256": "4e24eeee645f34d77bec866724d2e70b22696204594e4958520b13f021354547",
+      "current_sha256": "4e24eeee645f34d77bec866724d2e70b22696204594e4958520b13f021354547",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/start_boot.log",
+      "current": "archive/wuer_rc/import_context/start_boot.log",
+      "original_sha256": "86bd5e72d8242d9d985bb11cb2162af020d8fd489828ac1fbacd592f0a230340",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/debug_vel.sh",
+      "current": "archive/wuer_rc/import_context/debug_vel.sh",
+      "original_sha256": "05336c4daeb1c2c9bda17e18bdba49519c8c720e8b6caaef3cc03704d0ee013a",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.gitignore",
+      "current": "archive/wuer_rc/import_context/.gitignore",
+      "original_sha256": "79199184e34d583364c74e71536e6866ee7e08023bff2b044c9ca41965b16650",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/start.sh",
+      "current": "archive/wuer_rc/import_context/start.sh",
+      "original_sha256": "fcfcce174e0e988a0aab121fb1891ee85c5ebd2fd218f139f24f3bab6c349581",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/nav.sh",
+      "current": "archive/wuer_rc/import_context/nav.sh",
+      "original_sha256": "61723c599d630392aa7b2846d6cd91d51b3ce920420aa6e1881869e695f052fa",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/README.md",
+      "current": "archive/wuer_rc/import_context/README.md",
+      "original_sha256": "bc687561392401a59b73b106f5e87c9bdc763403227ee2f634aff395db25dedd",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.marscode/deviceInfo.json",
+      "current": "archive/wuer_rc/import_context/.marscode/deviceInfo.json",
+      "original_sha256": "22d6e25f56092975ed5d182a657ac26990ef55c1a72c1a55ad0e423cb8e7054d",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.codex/skills/ros2-engineering-skills/hardware-interface/SKILL.md",
+      "current": "archive/wuer_rc/import_context/.codex/skills/ros2-engineering-skills/hardware-interface/SKILL.md",
+      "original_sha256": "454b73c160865d0dc433943883a085ef4f766d040ca04716b4ed99d424fa13b0",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.codex/skills/ros2-engineering-skills/testing/SKILL.md",
+      "current": "archive/wuer_rc/import_context/.codex/skills/ros2-engineering-skills/testing/SKILL.md",
+      "original_sha256": "3f96b6553ec6a4a145c4d680de1b4a87ef719ccdad41f116cf46511094e4434d",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.codex/skills/ros2-engineering-skills/realtime/SKILL.md",
+      "current": "archive/wuer_rc/import_context/.codex/skills/ros2-engineering-skills/realtime/SKILL.md",
+      "original_sha256": "36e7a84e10266953ed6325ab1c50ef28d07989a06ef1f690ed43793a06e0cd06",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.codex/skills/ros2-engineering-skills/debugging/SKILL.md",
+      "current": "archive/wuer_rc/import_context/.codex/skills/ros2-engineering-skills/debugging/SKILL.md",
+      "original_sha256": "554b553c21a914256ae5f195a236c91580d8da537ad2a1a6cccc9f2c6bcf51eb",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.codex/skills/ros2-engineering-skills/workspace-build/SKILL.md",
+      "current": "archive/wuer_rc/import_context/.codex/skills/ros2-engineering-skills/workspace-build/SKILL.md",
+      "original_sha256": "5f7cbe7b5a287cec518079dc410c0fd0cddf1361545059504a92d95a0895b39e",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.codex/skills/ros2-engineering-skills/perception/SKILL.md",
+      "current": "archive/wuer_rc/import_context/.codex/skills/ros2-engineering-skills/perception/SKILL.md",
+      "original_sha256": "797c12b4aedd8b107128120888f4813c636e5f85dd9bdb98fd5dc72f5eac00b4",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.codex/skills/ros2-engineering-skills/navigation/SKILL.md",
+      "current": "archive/wuer_rc/import_context/.codex/skills/ros2-engineering-skills/navigation/SKILL.md",
+      "original_sha256": "92ebb0ef1f3050ab0d8aaa57961390b223da6582a9048472558c8e013954d6d0",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.codex/skills/physical-ai-incremental-validation/agents/openai.yaml",
+      "current": "archive/wuer_rc/import_context/.codex/skills/physical-ai-incremental-validation/agents/openai.yaml",
+      "original_sha256": "aba0b5e035ef31aa734a2bd3acb907c2b001640d7810b69337d45aec05227446",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.codex/skills/physical-ai-incremental-validation/SKILL.md",
+      "current": "archive/wuer_rc/import_context/.codex/skills/physical-ai-incremental-validation/SKILL.md",
+      "original_sha256": "c9f60333d7ef42c8010ad021a16a90d787425649a81536d2924b6e86436fb4c3",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.codex/skills/nvidia-skill-finder/BENCHMARK.md",
+      "current": "archive/wuer_rc/import_context/.codex/skills/nvidia-skill-finder/BENCHMARK.md",
+      "original_sha256": "ebc7de1798b2bbae15f118c25ecf4098da8e7d82eab2a28cea2580505f40e0c9",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.codex/skills/nvidia-skill-finder/agents/openai.yaml",
+      "current": "archive/wuer_rc/import_context/.codex/skills/nvidia-skill-finder/agents/openai.yaml",
+      "original_sha256": "f2b29422520612505643c6a1dd2f441b4a1bf350fa51c6fe6ef45a526a72b739",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.codex/skills/nvidia-skill-finder/evals/evals.json",
+      "current": "archive/wuer_rc/import_context/.codex/skills/nvidia-skill-finder/evals/evals.json",
+      "original_sha256": "716fcb3fb11d036262a696649282fea76fa60d2423a7801e1d4a3e8f7933f0e4",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.codex/skills/nvidia-skill-finder/references/taxonomy-routing.md",
+      "current": "archive/wuer_rc/import_context/.codex/skills/nvidia-skill-finder/references/taxonomy-routing.md",
+      "original_sha256": "a24b594b06fa4e16c8937da54b9bfc2cbece8bcc66b9d02a6729434021a16848",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.codex/skills/nvidia-skill-finder/skill.oms.sig",
+      "current": "archive/wuer_rc/import_context/.codex/skills/nvidia-skill-finder/skill.oms.sig",
+      "original_sha256": "868dccf57ecc648042be9503962327801ee62a1bf030940200904cffc896e206",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.codex/skills/nvidia-skill-finder/skill-card.md",
+      "current": "archive/wuer_rc/import_context/.codex/skills/nvidia-skill-finder/skill-card.md",
+      "original_sha256": "299ddf07753957866341349b497c18481cfc255a9131ef3502438cf740718790",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.codex/skills/nvidia-skill-finder/SKILL.md",
+      "current": "archive/wuer_rc/import_context/.codex/skills/nvidia-skill-finder/SKILL.md",
+      "original_sha256": "f59e5c2c9e89cd3563764225280f9a8f05ea1164efa9788fea5892f65b04df2c",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/pixi.lock",
+      "current": "archive/wuer_rc/import_context/pixi.lock",
+      "original_sha256": "c9f2131942b6c73e07fc80e37158df50a02f869eff606aaec22c5e65fb51f948",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/clean.sh",
+      "current": "archive/wuer_rc/import_context/clean.sh",
+      "original_sha256": "bd2dc8e4b97b48cb6994df2db6690c27fc9dc67a29a0e9d89ef61bf0dc23e885",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/param/weapon_locater.yaml",
+      "current": "src/wuer_rc/wuer_config/config/weapon_locater.yaml",
+      "original_sha256": "0c47a0c6960ca18d8db7ba9e886d3c3c9747efe3096f938eb3588e3e0227e2a2",
+      "current_sha256": "4a6ade5544b8f9bacb92ed4d8f55c20b3515ad8488b0d1fa8405a0ff6eaa4c59",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/param/init_node.yaml",
+      "current": "src/wuer_rc/wuer_config/config/init_node.yaml",
+      "original_sha256": "8d337c6610cef339b9c208646b1a01f3f7262d72bf1e1331266ffdf41f6e151f",
+      "current_sha256": "16e5ca0a404af74bbcba629f2c4607a68cfb193f74538cc4adceaff628b3f0cb",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/param/mapper_main.yaml",
+      "current": "src/wuer_rc/wuer_config/config/mapper_main.yaml",
+      "original_sha256": "fc24a06e43def5485e80f1f44fac99cfe0431e88611782a425d1348258a784a1",
+      "current_sha256": "261d54c2fe3f359b346ea0df04b8b17aa3dbd24b5dd62283c733f27e1922710c",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/param/temp_map_points.yaml",
+      "current": "src/wuer_rc/wuer_config/config/temp_map_points.yaml",
+      "original_sha256": "f451987424b778bbdd1028c2885cc6b4b775ef581132f0e4ed1d94ad848d4610",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/param/kfs_locater.yaml",
+      "current": "src/wuer_rc/wuer_config/config/kfs_locater.yaml",
+      "original_sha256": "f4b0f29574fe03d4535e314be601415587fe1a0511b838cf58100fb0cc58a324",
+      "current_sha256": "f4b0f29574fe03d4535e314be601415587fe1a0511b838cf58100fb0cc58a324",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/param/mapper_vision.yaml",
+      "current": "src/wuer_rc/wuer_config/config/mapper_vision.yaml",
+      "original_sha256": "7fd2541bf1cc46a6aee7eee25c882fbaeb7fc6a589f08efc0e7b5b7be749200a",
+      "current_sha256": "c930aef6c03a3b1054ceaf76e6e11e5d87f98dc487dfd0e87f1c209d28082100",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/param/static_tf2.yaml",
+      "current": "src/wuer_rc/wuer_config/config/static_tf2.yaml",
+      "original_sha256": "6fb4e381b831f62f43ba02194725c6b2d0c258a7773b343b53ba93636451b8d0",
+      "current_sha256": "6fb4e381b831f62f43ba02194725c6b2d0c258a7773b343b53ba93636451b8d0",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/param/cloud_crop_filter.yaml",
+      "current": "src/wuer_rc/wuer_config/config/cloud_crop_filter.yaml",
+      "original_sha256": "47e48488760be46dd581ef312963983009f46fb48ff2b5bae670b50f910d9a6d",
+      "current_sha256": "47e48488760be46dd581ef312963983009f46fb48ff2b5bae670b50f910d9a6d",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/param/visual_servo.yaml",
+      "current": "src/wuer_rc/wuer_config/config/visual_servo.yaml",
+      "original_sha256": "1d225b1de50f35c932ef4b715dec554ce90b227c76f8b9cb6a91d9f8667ef7c2",
+      "current_sha256": "1d225b1de50f35c932ef4b715dec554ce90b227c76f8b9cb6a91d9f8667ef7c2",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/param/chest_locater.yaml",
+      "current": "src/wuer_rc/wuer_config/config/chest_locater.yaml",
+      "original_sha256": "dc4b43885d3a14a35b9f5598fe6168b0d0069b4e00c11f0299828bbfb0b941fe",
+      "current_sha256": "dc4b43885d3a14a35b9f5598fe6168b0d0069b4e00c11f0299828bbfb0b941fe",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/param/cam_in_ex.txt",
+      "current": "src/wuer_rc/wuer_config/config/cam_in_ex.txt",
+      "original_sha256": "ab92d82f2369b7c31e7e9eef4c0b455581c846108da1f3586cde5bec3a39930f",
+      "current_sha256": "ab92d82f2369b7c31e7e9eef4c0b455581c846108da1f3586cde5bec3a39930f",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/param/temp_map.yaml",
+      "current": "src/wuer_rc/wuer_config/config/temp_map.yaml",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/reload.sh",
+      "current": "archive/wuer_rc/import_context/reload.sh",
+      "original_sha256": "7c4cb5adc035a3bc976545ab19b5ed7a8c9800529e9f49122b103cae59e11edd",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/errorcode.md",
+      "current": "archive/wuer_rc/import_context/errorcode.md",
+      "original_sha256": "033bf13a70a28d08f9be2677551b9d125604393ad78935f9010fd265b9196d37",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/CLAUDE.md",
+      "current": "archive/wuer_rc/import_context/CLAUDE.md",
+      "original_sha256": "bbc184a3dd996bc38880cb0f1e72707e968979d940705c3543fe14296f3137d6",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/pixi.toml",
+      "current": "archive/wuer_rc/import_context/pixi.toml",
+      "original_sha256": "3433c01cbeac8a57d0f39fd89d3dcc3632fef1f4beef8ce32ef688db4f562f61",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/gui_server/gui_server/__init__.py",
+      "current": "src/wuer_rc/main/gui_server/gui_server/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/gui_server/gui_server/server_node.py",
+      "current": "src/wuer_rc/main/gui_server/gui_server/server_node.py",
+      "original_sha256": "7d420a7c64a3ec564ffeea4fc020f5d7307a24d33bdef70548007e226f9576c1",
+      "current_sha256": "70c53e5bace5fe8eaa5f3232fbbac78480c666f2230a9f2d0ebfb4d5fc426d2b",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/gui_server/setup.cfg",
+      "current": "src/wuer_rc/main/gui_server/setup.cfg",
+      "original_sha256": "8eed9271c635811efb296b9cf51694c6634cb6b644b232d931e3fb912ddb6e18",
+      "current_sha256": "8eed9271c635811efb296b9cf51694c6634cb6b644b232d931e3fb912ddb6e18",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/gui_server/CMakeLists.txt",
+      "current": "archive/wuer_rc/unused_cmake/gui_server/CMakeLists.txt",
+      "original_sha256": "11e1846c897afbb9d9c2875e6f5886323695502aca978f4c61d7218fb72b98cd",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/gui_server/package.xml",
+      "current": "src/wuer_rc/main/gui_server/package.xml",
+      "original_sha256": "ed1dec2cf3713a248aa8f3d7519c77f28d39ddcdda895b329f74731bf53893f7",
+      "current_sha256": "0d5f66261f75915fe344a7be6ec7842fe19d236cff3dfc88a8ddfa7cf79f33b8",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/gui_server/setup.py",
+      "current": "src/wuer_rc/main/gui_server/setup.py",
+      "original_sha256": "21edfc23ce84d2e702eb7b901e2f8e37fdfd15945b8b1ec492803bafd41d2327",
+      "current_sha256": "7bed99324b8b8788f3e8d8d4b1dbdfd0d3ee6439d5ea8f90ed582830c0e71c42",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/gui_server/launch/gui_server.launch.py",
+      "current": "src/wuer_rc/main/gui_server/launch/gui_server.launch.py",
+      "original_sha256": "e8fab8002bcfbc6dbb7121e6115f32a0405e8d9fa636c6d649b64f77e4df80e4",
+      "current_sha256": "e8fab8002bcfbc6dbb7121e6115f32a0405e8d9fa636c6d649b64f77e4df80e4",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/stm32/CMakeLists.txt",
+      "current": "src/wuer_rc/main/stm32/CMakeLists.txt",
+      "original_sha256": "de8e7d8e429874bd112076faa1dfbd1ccdbc3319e00eb87283b3ae6f6a40efa7",
+      "current_sha256": "de8e7d8e429874bd112076faa1dfbd1ccdbc3319e00eb87283b3ae6f6a40efa7",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/stm32/package.xml",
+      "current": "src/wuer_rc/main/stm32/package.xml",
+      "original_sha256": "46ffa34e1829c2ee5c1dc76a011b51154e2acff3076736b50792b82973183da0",
+      "current_sha256": "46ffa34e1829c2ee5c1dc76a011b51154e2acff3076736b50792b82973183da0",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/stm32/src/stm32.cpp",
+      "current": "src/wuer_rc/main/stm32/src/stm32.cpp",
+      "original_sha256": "efc7aafe3e976ef11fbbbb12d9aba29fc0ecae773620d9692e2816cb08de0080",
+      "current_sha256": "efc7aafe3e976ef11fbbbb12d9aba29fc0ecae773620d9692e2816cb08de0080",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/stm32/LICENSE",
+      "current": "src/wuer_rc/main/stm32/LICENSE",
+      "original_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "current_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/stm32/include/stm32/stm32.hpp",
+      "current": "src/wuer_rc/main/stm32/include/stm32/stm32.hpp",
+      "original_sha256": "74679ba63a9b1e2097a1c96d0c9837239597e13843ad1349519b2b4b95b2e3a6",
+      "current_sha256": "74679ba63a9b1e2097a1c96d0c9837239597e13843ad1349519b2b4b95b2e3a6",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/bridge/CMakeLists.txt",
+      "current": "src/wuer_rc/main/bridge/CMakeLists.txt",
+      "original_sha256": "688599f245ceafcd3f75b73313ce26d31292e32a7796d7791df4e3ca0e4353d2",
+      "current_sha256": "688599f245ceafcd3f75b73313ce26d31292e32a7796d7791df4e3ca0e4353d2",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/bridge/package.xml",
+      "current": "src/wuer_rc/main/bridge/package.xml",
+      "original_sha256": "2bfcc0e74a1e9301c6649b75f0ea7bdbeecc3c81081a2205fb8f9b1bb2a95be6",
+      "current_sha256": "2bfcc0e74a1e9301c6649b75f0ea7bdbeecc3c81081a2205fb8f9b1bb2a95be6",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/bridge/src/bridge.cpp",
+      "current": "src/wuer_rc/main/bridge/src/bridge.cpp",
+      "original_sha256": "7df0d4a1836c46a5d35561c844d232717a0b96f14f341fd19b1958fd9517c950",
+      "current_sha256": "7df0d4a1836c46a5d35561c844d232717a0b96f14f341fd19b1958fd9517c950",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/bridge/LICENSE",
+      "current": "src/wuer_rc/main/bridge/LICENSE",
+      "original_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "current_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/bridge/include/bridge/bridge.hpp",
+      "current": "src/wuer_rc/main/bridge/include/bridge/bridge.hpp",
+      "original_sha256": "31e102b49bd86f73e59aeb578d7b7ea4584bdd8ee73a4746d60cbcafb2ff272b",
+      "current_sha256": "31e102b49bd86f73e59aeb578d7b7ea4584bdd8ee73a4746d60cbcafb2ff272b",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/main_node/CMakeLists.txt",
+      "current": "src/wuer_rc/main/main_node/CMakeLists.txt",
+      "original_sha256": "f5846b76dbbe76e738f704ca4f2888076a98672fa3eb26944296298da9d711e8",
+      "current_sha256": "8157bd10014d19ab4c0b960428f6f23f2168ce17c7d14e70284b3297d1075984",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/main_node/package.xml",
+      "current": "src/wuer_rc/main/main_node/package.xml",
+      "original_sha256": "7da8b2d98aea67423a4141c962eb7e357f1ad64a586ad3bfc59d9e3361618353",
+      "current_sha256": "11a08cb0449f73205e28da2f0d7018d8ad1a6881a5d39beaebcea69954674507",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/main_node/launch/main_start_launch.py",
+      "current": "archive/wuer_rc/unused_launch/main_start_launch.py",
+      "original_sha256": "f539ab1af58bd33710853412559d8806e5856f929f1fb830a238e969b03c5ae3",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/main_node/src/main_node.cpp",
+      "current": "src/wuer_rc/main/main_node/src/main_node.cpp",
+      "original_sha256": "b46198b466136615a1f27e535546a3a54f6a68287c57ba0ec63b65fe98c77a4e",
+      "current_sha256": "7b3bc57e67514c8868b549c1d831890e372455c13c1bea5cbd2a3008da10d494",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/main_node/LICENSE",
+      "current": "src/wuer_rc/main/main_node/LICENSE",
+      "original_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "current_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/light/CMakeLists.txt",
+      "current": "src/wuer_rc/main/light/CMakeLists.txt",
+      "original_sha256": "b4129dd1279a861e8efe7f0147e0b530978558a8c440d7f9b3f399285c837d56",
+      "current_sha256": "b4129dd1279a861e8efe7f0147e0b530978558a8c440d7f9b3f399285c837d56",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/light/package.xml",
+      "current": "src/wuer_rc/main/light/package.xml",
+      "original_sha256": "b974755ed60c7e48033aa573f98a3f927bd76ab28a35e2ddf013d0b835a117cc",
+      "current_sha256": "b974755ed60c7e48033aa573f98a3f927bd76ab28a35e2ddf013d0b835a117cc",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/light/src/light.cpp",
+      "current": "src/wuer_rc/main/light/src/light.cpp",
+      "original_sha256": "9c35b96a787cf1883af26f0bc5243ce9937885c1b02d83efa3db6145392ecccd",
+      "current_sha256": "9c35b96a787cf1883af26f0bc5243ce9937885c1b02d83efa3db6145392ecccd",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/light/include/light/light.hpp",
+      "current": "src/wuer_rc/main/light/include/light/light.hpp",
+      "original_sha256": "ccfa8b7ad34b78f851938799d76ab5bedc49bc4f6fb120aba2e570bc7e532877",
+      "current_sha256": "ccfa8b7ad34b78f851938799d76ab5bedc49bc4f6fb120aba2e570bc7e532877",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/node_server/CMakeLists.txt",
+      "current": "src/wuer_rc/main/node_server/CMakeLists.txt",
+      "original_sha256": "8db6034d1028e140af5ce0c8f1f5f887c927f053fd26cf9931ba8e5f2bbfbbc2",
+      "current_sha256": "22290bc7493e4af68b7d4db826e667842ecf310b2b2fbe1412249b3b1a54d164",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/node_server/package.xml",
+      "current": "src/wuer_rc/main/node_server/package.xml",
+      "original_sha256": "b3e7b8e6a727923000035505ba5133caefc22c19043db60a3956fa923507566a",
+      "current_sha256": "3ed4cd20a88c363a075574f42f2aca69ac4d9a240bf5fdfb3bf3b5913114c469",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/node_server/src/node_server.cpp",
+      "current": "src/wuer_rc/main/node_server/src/node_server.cpp",
+      "original_sha256": "77e41560e9bba95ee6f20209ddb8449189d8c76a5735737bdedcf5b2102c01c9",
+      "current_sha256": "fc66c55a9d2b21369f5589c5fd4789a405f306f3a261ba8f52ef258d4a695fa7",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/node_server/src/main.cpp",
+      "current": "src/wuer_rc/main/node_server/src/main.cpp",
+      "original_sha256": "ac9fa0dd27dec1b97cf8262c999632441c3f6a6122fbefaf11212c8a49c66e25",
+      "current_sha256": "ac9fa0dd27dec1b97cf8262c999632441c3f6a6122fbefaf11212c8a49c66e25",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/main/node_server/include/node_server/node_server.hpp",
+      "current": "src/wuer_rc/main/node_server/include/node_server/node_server.hpp",
+      "original_sha256": "b8f962e499649cfc8a82febe953bcd681199d46de7267f605dd41e94da496c2b",
+      "current_sha256": "b8f962e499649cfc8a82febe953bcd681199d46de7267f605dd41e94da496c2b",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/CHANGELOG.md",
+      "current": "src/vendor/odin_ros_driver/CHANGELOG.md",
+      "original_sha256": "7b222ad4fcf11f4c4e508589dde14b574b8bb37b3b97173c51ac1e14554135f7",
+      "current_sha256": "7b222ad4fcf11f4c4e508589dde14b574b8bb37b3b97173c51ac1e14554135f7",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/RELOCALIZATION_GUIDE.md",
+      "current": "src/vendor/odin_ros_driver/RELOCALIZATION_GUIDE.md",
+      "original_sha256": "6512d36115739ebb6f1024c521c4aed7416b69eb6e621995dc88659d0c39399a",
+      "current_sha256": "6512d36115739ebb6f1024c521c4aed7416b69eb6e621995dc88659d0c39399a",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/.gitignore",
+      "current": "src/vendor/odin_ros_driver/.gitignore",
+      "original_sha256": "24dedaeb85ee0e96ba0b53be612752210fb3c74509644dde165bc6e032c3c43a",
+      "current_sha256": "24dedaeb85ee0e96ba0b53be612752210fb3c74509644dde165bc6e032c3c43a",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/launch_ROS1/odin1_ros1.launch",
+      "current": "src/vendor/odin_ros_driver/launch_ROS1/odin1_ros1.launch",
+      "original_sha256": "743e9b44a8ccee4a3af705ef28e1986ab6f467e40c67749fc78b9d16711a4533",
+      "current_sha256": "743e9b44a8ccee4a3af705ef28e1986ab6f467e40c67749fc78b9d16711a4533",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/README.md",
+      "current": "src/vendor/odin_ros_driver/README.md",
+      "original_sha256": "3587261502cf18cabd549e2aa81de160d1045df0f38a7841272247ed8ae75cca",
+      "current_sha256": "3587261502cf18cabd549e2aa81de160d1045df0f38a7841272247ed8ae75cca",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/CMakeLists.txt",
+      "current": "src/vendor/odin_ros_driver/CMakeLists.txt",
+      "original_sha256": "614d823aefc96d58fd9151a84137261b3f41f787fdcbef7aeedc9fc946284466",
+      "current_sha256": "614d823aefc96d58fd9151a84137261b3f41f787fdcbef7aeedc9fc946284466",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/launch_ROS2/odin1_ros2.launch.py",
+      "current": "src/vendor/odin_ros_driver/launch_ROS2/odin1_ros2.launch.py",
+      "original_sha256": "f3ac347547952b2ba423256a5247cf1038857d72b22d86464dfd5e20da8eb4a7",
+      "current_sha256": "73b78596bb4cf8f65c07c35cfd429d5f2e724e079fd59b3e161355fa00937937",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/image/cam_in_ex.txt",
+      "current": "src/vendor/odin_ros_driver/image/cam_in_ex.txt",
+      "original_sha256": "ab92d82f2369b7c31e7e9eef4c0b455581c846108da1f3586cde5bec3a39930f",
+      "current_sha256": "ab92d82f2369b7c31e7e9eef4c0b455581c846108da1f3586cde5bec3a39930f",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/package_ros2.xml",
+      "current": "src/vendor/odin_ros_driver/package_ros2.xml",
+      "original_sha256": "1cc4aa3a3ad669c09ba848c89c486f8fc15bddcf6b806c8c20a65162f5cb67ba",
+      "current_sha256": "1cc4aa3a3ad669c09ba848c89c486f8fc15bddcf6b806c8c20a65162f5cb67ba",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/package.xml",
+      "current": "src/vendor/odin_ros_driver/package.xml",
+      "original_sha256": "1cc4aa3a3ad669c09ba848c89c486f8fc15bddcf6b806c8c20a65162f5cb67ba",
+      "current_sha256": "1cc4aa3a3ad669c09ba848c89c486f8fc15bddcf6b806c8c20a65162f5cb67ba",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/set_param.sh",
+      "current": "src/vendor/odin_ros_driver/set_param.sh",
+      "original_sha256": "e92ebd1f8b27096d2704d18b59bcface2b1d88b9665d16f495a5814c9dd33c2c",
+      "current_sha256": "02eed2284e42bd9c3dab6e0d49b05931c23725c0984fd9312ff672f98009aa31",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/script/build_ros.sh",
+      "current": "src/vendor/odin_ros_driver/script/build_ros.sh",
+      "original_sha256": "10776c766cfefa19134904b14b6734fe40e5cff98ae0a4c8494f0d8fdeb8b58b",
+      "current_sha256": "10776c766cfefa19134904b14b6734fe40e5cff98ae0a4c8494f0d8fdeb8b58b",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/script/build_ros2.sh",
+      "current": "src/vendor/odin_ros_driver/script/build_ros2.sh",
+      "original_sha256": "0361fe7209f2bf994d19ab067a4afff4f5d3171337ccf41e05d869043ea38139",
+      "current_sha256": "0361fe7209f2bf994d19ab067a4afff4f5d3171337ccf41e05d869043ea38139",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/script/image/cam_in_ex.txt",
+      "current": "src/vendor/odin_ros_driver/script/image/cam_in_ex.txt",
+      "original_sha256": "11266528990f9a95bb43dba26c915d59836cb70ff68c9fd5b32762ead1ae05cc",
+      "current_sha256": "11266528990f9a95bb43dba26c915d59836cb70ff68c9fd5b32762ead1ae05cc",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/script/rosbag2_qos.yaml",
+      "current": "src/vendor/odin_ros_driver/script/rosbag2_qos.yaml",
+      "original_sha256": "d2693c6170ccf6c469cdf097a3fcc0b1e6124abeb2355f2e811332032468d744",
+      "current_sha256": "d2693c6170ccf6c469cdf097a3fcc0b1e6124abeb2355f2e811332032468d744",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/lib/liblydHostApi_arm.a",
+      "current": "src/vendor/odin_ros_driver/lib/liblydHostApi_arm.a",
+      "original_sha256": "66203d159235c0f9514e4e154c82cb5de42facd1a3a5b226dbaea812f955b73c",
+      "current_sha256": "66203d159235c0f9514e4e154c82cb5de42facd1a3a5b226dbaea812f955b73c",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/lib/liblydHostApi_amd.a",
+      "current": "src/vendor/odin_ros_driver/lib/liblydHostApi_amd.a",
+      "original_sha256": "09ca51c0f21f4af60fe801ff8e85eca4657536c46ec3079312cb6dd1760238af",
+      "current_sha256": "09ca51c0f21f4af60fe801ff8e85eca4657536c46ec3079312cb6dd1760238af",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/package_ros1.xml",
+      "current": "src/vendor/odin_ros_driver/package_ros1.xml",
+      "original_sha256": "00cf17dcd1f90b171711d87a10347c49c9c313e4a8fa5876d6c4a04f307d599f",
+      "current_sha256": "00cf17dcd1f90b171711d87a10347c49c9c313e4a8fa5876d6c4a04f307d599f",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/config/odin_ros.rviz",
+      "current": "src/vendor/odin_ros_driver/config/odin_ros.rviz",
+      "original_sha256": "091a0795b7e99d21d7b95d5b2c56fdf90438d5fd129e9a38d68b7e7d069a1761",
+      "current_sha256": "091a0795b7e99d21d7b95d5b2c56fdf90438d5fd129e9a38d68b7e7d069a1761",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/config/odin_ros2.rviz",
+      "current": "src/vendor/odin_ros_driver/config/odin_ros2.rviz",
+      "original_sha256": "316d0730dcc99fec79c0e522f037e349549b01ab47df86394a46085e305f4a55",
+      "current_sha256": "316d0730dcc99fec79c0e522f037e349549b01ab47df86394a46085e305f4a55",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/config/control_command.yaml",
+      "current": "src/vendor/odin_ros_driver/config/control_command.yaml",
+      "original_sha256": "69e74733d6f345fd25e9238a0a9df5d10f177672fe3f6e09a5a287446b3bb1a0",
+      "current_sha256": "50f2d0bc44e2132fbebc784dc7bb3a19e5fb6f62abb975bd596bf3f7a2b68e7a",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/config/calib.yaml",
+      "current": "src/vendor/odin_ros_driver/config/calib.yaml",
+      "original_sha256": "fd7b2caedeb3a1bb2ff60663205a9c590024c7fde8b7e6c3b64f4ba740cfe768",
+      "current_sha256": "fd7b2caedeb3a1bb2ff60663205a9c590024c7fde8b7e6c3b64f4ba740cfe768",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/src/yaml_parser.cpp",
+      "current": "src/vendor/odin_ros_driver/src/yaml_parser.cpp",
+      "original_sha256": "cb69b676de914324eb108ea9c772f029c732928282841e3741609b2b893909b8",
+      "current_sha256": "cb69b676de914324eb108ea9c772f029c732928282841e3741609b2b893909b8",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/src/depth_image_ros2_node.cpp",
+      "current": "src/vendor/odin_ros_driver/src/depth_image_ros2_node.cpp",
+      "original_sha256": "26b7a60ae31dd6d90b9f890296aa4a96eebf01217c71beca465242638ca765df",
+      "current_sha256": "26b7a60ae31dd6d90b9f890296aa4a96eebf01217c71beca465242638ca765df",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/src/cloud_reprojection_ros.cpp",
+      "current": "src/vendor/odin_ros_driver/src/cloud_reprojection_ros.cpp",
+      "original_sha256": "a15a8a4b3dca4d6065b11ce2ac8aee906f3d68b8c25305185691693bc3d8ec41",
+      "current_sha256": "3305e0bb6c2b85d7f51242f3263bea25edf444d285f72db280ce2a51b76590be",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/src/pointcloud_depth_converter.cpp",
+      "current": "src/vendor/odin_ros_driver/src/pointcloud_depth_converter.cpp",
+      "original_sha256": "8d5a939573e208b022e75941df323cb7aed98743b34d79085a93443143dffead",
+      "current_sha256": "8d5a939573e208b022e75941df323cb7aed98743b34d79085a93443143dffead",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/src/camera_pose_visualization.cpp",
+      "current": "src/vendor/odin_ros_driver/src/camera_pose_visualization.cpp",
+      "original_sha256": "e2f2acd9a7e6422862eaa44aa530d94745021a7c857237510d35d82c4c033067",
+      "current_sha256": "e2f2acd9a7e6422862eaa44aa530d94745021a7c857237510d35d82c4c033067",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/src/image_overlay_node.cpp",
+      "current": "src/vendor/odin_ros_driver/src/image_overlay_node.cpp",
+      "original_sha256": "2e4b65fba2989226b3985ae127bab0683fc550982596846819d2c2363eb7e106",
+      "current_sha256": "2e4b65fba2989226b3985ae127bab0683fc550982596846819d2c2363eb7e106",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/src/pcd2depth_ros2.cpp",
+      "current": "src/vendor/odin_ros_driver/src/pcd2depth_ros2.cpp",
+      "original_sha256": "639a9dcb5f88886a3fe5c2eaee61d1b006e56e08c1aa909ce76e1b437860523d",
+      "current_sha256": "93a69aaa38157f733659beb3b60f548a69540c852f73b7d80915e59239099716",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/src/rawCloudRender.cpp",
+      "current": "src/vendor/odin_ros_driver/src/rawCloudRender.cpp",
+      "original_sha256": "9ff5119b3b21c0c3c2b789ef8c78cb62162277d1d87267aafbe6b03bd340b6d8",
+      "current_sha256": "9ff5119b3b21c0c3c2b789ef8c78cb62162277d1d87267aafbe6b03bd340b6d8",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/src/depth_image_ros_node.cpp",
+      "current": "src/vendor/odin_ros_driver/src/depth_image_ros_node.cpp",
+      "original_sha256": "2008645197e379da261693c60fe360628cf17dac587707e47675fc792351c8bc",
+      "current_sha256": "2008645197e379da261693c60fe360628cf17dac587707e47675fc792351c8bc",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/src/cloud_reprojector.cpp",
+      "current": "src/vendor/odin_ros_driver/src/cloud_reprojector.cpp",
+      "original_sha256": "36b1a4750bb5f9b2d87b506991e0d56dc4ec9dc7e09da05d34fd9c05d9d3e017",
+      "current_sha256": "36b1a4750bb5f9b2d87b506991e0d56dc4ec9dc7e09da05d34fd9c05d9d3e017",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/src/host_sdk_sample.cpp",
+      "current": "src/vendor/odin_ros_driver/src/host_sdk_sample.cpp",
+      "original_sha256": "24e90be99ed86fe6c94cc782a8148a9dc4df22908f84c9cc4be86e61eb95a779",
+      "current_sha256": "c3ef8c0b76e5c3fd94f7f08363e8563f6e8b8f7652309407e92a4f8ca9b4e86f",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/src/pcd2depth_ros.cpp",
+      "current": "src/vendor/odin_ros_driver/src/pcd2depth_ros.cpp",
+      "original_sha256": "b47c152908034905dee0010876fa4ac05000cd8a42b76829117e89ddfbb6bc0a",
+      "current_sha256": "b47c152908034905dee0010876fa4ac05000cd8a42b76829117e89ddfbb6bc0a",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/cam_in_ex.txt",
+      "current": "src/vendor/odin_ros_driver/cam_in_ex.txt",
+      "original_sha256": "ab92d82f2369b7c31e7e9eef4c0b455581c846108da1f3586cde5bec3a39930f",
+      "current_sha256": "ab92d82f2369b7c31e7e9eef4c0b455581c846108da1f3586cde5bec3a39930f",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/LICENSE",
+      "current": "src/vendor/odin_ros_driver/LICENSE",
+      "original_sha256": "332527ae8a7dcd44e0db0830cff90664d87646d00c1c1565560cb23dfca05080",
+      "current_sha256": "332527ae8a7dcd44e0db0830cff90664d87646d00c1c1565560cb23dfca05080",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/include/cloud_reprojection_ros_node.hpp",
+      "current": "src/vendor/odin_ros_driver/include/cloud_reprojection_ros_node.hpp",
+      "original_sha256": "ffd1400db9c51b23a1f7a20935bc21c21cdd43deb57c0996f7b2d6b70b4e34b8",
+      "current_sha256": "ffd1400db9c51b23a1f7a20935bc21c21cdd43deb57c0996f7b2d6b70b4e34b8",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/include/host_sdk_sample.h",
+      "current": "src/vendor/odin_ros_driver/include/host_sdk_sample.h",
+      "original_sha256": "37f760e21f3f53cee35bd8b097ca08ac51a49f7f90c26985436ac7d5e74777bb",
+      "current_sha256": "37f760e21f3f53cee35bd8b097ca08ac51a49f7f90c26985436ac7d5e74777bb",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/include/camera_pose_visualization.h",
+      "current": "src/vendor/odin_ros_driver/include/camera_pose_visualization.h",
+      "original_sha256": "b9ea5659b22475167a8122e7feb784e64d00c6b16f0f17e4f9c42135def4064e",
+      "current_sha256": "b9ea5659b22475167a8122e7feb784e64d00c6b16f0f17e4f9c42135def4064e",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/include/lidar_api_type.h",
+      "current": "src/vendor/odin_ros_driver/include/lidar_api_type.h",
+      "original_sha256": "303afe51a289fd8a693ec476a8f75cf03d70d20da6f3d7654539b0bfaf75084b",
+      "current_sha256": "303afe51a289fd8a693ec476a8f75cf03d70d20da6f3d7654539b0bfaf75084b",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/include/yaml_parser.h",
+      "current": "src/vendor/odin_ros_driver/include/yaml_parser.h",
+      "original_sha256": "0e5e8422da28492d9b40074a007f6ea3905719b84442a6fc895a321a044a52f1",
+      "current_sha256": "0e5e8422da28492d9b40074a007f6ea3905719b84442a6fc895a321a044a52f1",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/include/depth_image_ros_node.hpp",
+      "current": "src/vendor/odin_ros_driver/include/depth_image_ros_node.hpp",
+      "original_sha256": "fda23d06b374455f64acdb74c2d19e46a9e0b6b773d4f58b506fdc6608d5f51c",
+      "current_sha256": "fda23d06b374455f64acdb74c2d19e46a9e0b6b773d4f58b506fdc6608d5f51c",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/include/data_logger.h",
+      "current": "src/vendor/odin_ros_driver/include/data_logger.h",
+      "original_sha256": "e1d89b3072d95297f6f8cd0a76dd8f3269c1ce30f4f152d2a175ba306893f85d",
+      "current_sha256": "e1d89b3072d95297f6f8cd0a76dd8f3269c1ce30f4f152d2a175ba306893f85d",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/include/cloud_reprojector.hpp",
+      "current": "src/vendor/odin_ros_driver/include/cloud_reprojector.hpp",
+      "original_sha256": "55989125f68e74155ba74a5c08f2c539a1cb81cc77eeb2628d2087da357969f7",
+      "current_sha256": "55989125f68e74155ba74a5c08f2c539a1cb81cc77eeb2628d2087da357969f7",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/include/rawCloudRender.h",
+      "current": "src/vendor/odin_ros_driver/include/rawCloudRender.h",
+      "original_sha256": "47aeadab6aa710c72aa8cd658031f075e3eb2a57ca83c4c253d73c1f4e723361",
+      "current_sha256": "47aeadab6aa710c72aa8cd658031f075e3eb2a57ca83c4c253d73c1f4e723361",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/include/lidar_api.h",
+      "current": "src/vendor/odin_ros_driver/include/lidar_api.h",
+      "original_sha256": "23f5fd491bd817cb840af38a5b7283f75c2ba164d773f190cfe1df443d19b911",
+      "current_sha256": "23f5fd491bd817cb840af38a5b7283f75c2ba164d773f190cfe1df443d19b911",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/include/pointcloud_depth_converter.hpp",
+      "current": "src/vendor/odin_ros_driver/include/pointcloud_depth_converter.hpp",
+      "original_sha256": "d3b7d8a7133f9db6a871152c11f0bfb2a5b9090dbb605467669c3ba3df50b1fa",
+      "current_sha256": "d3b7d8a7133f9db6a871152c11f0bfb2a5b9090dbb605467669c3ba3df50b1fa",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/include/image_overlay_node.hpp",
+      "current": "src/vendor/odin_ros_driver/include/image_overlay_node.hpp",
+      "original_sha256": "c9220eb979dba4ade966be1c30660120d4d0d665c837a29bfd5265f08c85d202",
+      "current_sha256": "c9220eb979dba4ade966be1c30660120d4d0d665c837a29bfd5265f08c85d202",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/include/polynomial_camera.hpp",
+      "current": "src/vendor/odin_ros_driver/include/polynomial_camera.hpp",
+      "original_sha256": "524df48021150496ce8135dc21ab8998bcfd5535115d58399dda07478c7d4fed",
+      "current_sha256": "524df48021150496ce8135dc21ab8998bcfd5535115d58399dda07478c7d4fed",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/include/depth_image_ros2_node.hpp",
+      "current": "src/vendor/odin_ros_driver/include/depth_image_ros2_node.hpp",
+      "original_sha256": "bb4a7f9f96a89c1a5ec390cc0fef763d38c1e1798e6f4e4cf0d5241f29909b9d",
+      "current_sha256": "bb4a7f9f96a89c1a5ec390cc0fef763d38c1e1798e6f4e4cf0d5241f29909b9d",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/odin_control.py",
+      "current": "src/vendor/odin_ros_driver/odin_control.py",
+      "original_sha256": "653aea2d81482cf5bd512b69a4a00ea650df947b06451f59c4824d4ce978c9d7",
+      "current_sha256": "fd7b7d73ed582c197224a5eec6d2d2799da3eecdfa7e0d6dad1d876443fca3a4",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/srv/SetAwb.srv",
+      "current": "src/vendor/odin_ros_driver/srv/SetAwb.srv",
+      "original_sha256": "225a825bdf2f4515f46338bb3182a8e2fc1d5245207ab9afb7c56f5f26ad42f4",
+      "current_sha256": "225a825bdf2f4515f46338bb3182a8e2fc1d5245207ab9afb7c56f5f26ad42f4",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/srv/GetAe.srv",
+      "current": "src/vendor/odin_ros_driver/srv/GetAe.srv",
+      "original_sha256": "ce30f4181ba78d589874d8e334b7203c0c9f2e63358d9d6c448ebffff0b2436a",
+      "current_sha256": "ce30f4181ba78d589874d8e334b7203c0c9f2e63358d9d6c448ebffff0b2436a",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/srv/SetAe.srv",
+      "current": "src/vendor/odin_ros_driver/srv/SetAe.srv",
+      "original_sha256": "1d9b592c5765e24b489bcc0f0faef1ed3eb7cae56387fa6a8ecbe0243e5126e7",
+      "current_sha256": "1d9b592c5765e24b489bcc0f0faef1ed3eb7cae56387fa6a8ecbe0243e5126e7",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/odin_ros_driver/srv/GetAwb.srv",
+      "current": "src/vendor/odin_ros_driver/srv/GetAwb.srv",
+      "original_sha256": "b324ce927f56d65d498e03de5f7b9248f43a0b0c1ec1eab407e88f8e80d3cd3f",
+      "current_sha256": "b324ce927f56d65d498e03de5f7b9248f43a0b0c1ec1eab407e88f8e80d3cd3f",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/static_tf2/CMakeLists.txt",
+      "current": "src/wuer_rc/vision/static_tf2/CMakeLists.txt",
+      "original_sha256": "56191723e6a5d81b5680ce7ef456612b0fe9c5401acd17a029a42532e6429017",
+      "current_sha256": "d3f550f5b9130dbe669dba6441bfffd38ff204bc2477c440d445c6cb8f0dd559",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/static_tf2/package.xml",
+      "current": "src/wuer_rc/vision/static_tf2/package.xml",
+      "original_sha256": "15f82eac2b8537752aaaa687a9ac074b361c3990b01501a2f86c3a3dcc555768",
+      "current_sha256": "b60e6eda510518c370d067ad75b10a3ea00a45b865014569ff7db75ab52cebdb",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/static_tf2/src/static_tf2.cpp",
+      "current": "src/wuer_rc/vision/static_tf2/src/static_tf2.cpp",
+      "original_sha256": "efe2c22b9ac40bec8c54052bdf0ba05f5547ffcada8d11d097e35221c1770e1d",
+      "current_sha256": "880219df8e6743e6e68a41f738e296b14b5b30555f6136d27e80816bbd59a9d8",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/static_tf2/LICENSE",
+      "current": "src/wuer_rc/vision/static_tf2/LICENSE",
+      "original_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "current_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/chest_locater/CMakeLists.txt",
+      "current": "src/wuer_rc/vision/chest_locater/CMakeLists.txt",
+      "original_sha256": "9458c3cc6cd41f664994b7170073071c8a920c429ca1d797d7c407f034c6e40a",
+      "current_sha256": "ae7db0b41369f955c4a17c85caf8662bb6115375a78b1690a35065a2ff24a28d",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/chest_locater/test_preprocess",
+      "current": "src/wuer_rc/vision/chest_locater/test_preprocess",
+      "original_sha256": "dc932fff8463bdcd51b8fcddfd4a9e25a64d13db5362adfcc02199bfab83e414",
+      "current_sha256": "dc932fff8463bdcd51b8fcddfd4a9e25a64d13db5362adfcc02199bfab83e414",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/chest_locater/package.xml",
+      "current": "src/wuer_rc/vision/chest_locater/package.xml",
+      "original_sha256": "c4b6adf1beb1356a801e565e4035697f82d9bea75d0f79f76d12c5b02c526562",
+      "current_sha256": "dec48ee71deecc73945f2e5e0757fc9ec3acb637fcbd19e93de10f6267d659b2",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/chest_locater/src/chest_locater.cpp",
+      "current": "src/wuer_rc/vision/chest_locater/src/chest_locater.cpp",
+      "original_sha256": "adbbfe27ea329e02ecf9b23c0a14561ff11acbd7cde2a00782ec46e406ad21ab",
+      "current_sha256": "4203d04db193da827814a0703577e043111112c9f7c2373537985baa07e1b6cd",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/chest_locater/src/test_preprocess.cpp",
+      "current": "src/wuer_rc/vision/chest_locater/src/test_preprocess.cpp",
+      "original_sha256": "c934b8097458421d40ca98d9fc94b738ba232526b01c38b8f35db537e7390e9d",
+      "current_sha256": "c934b8097458421d40ca98d9fc94b738ba232526b01c38b8f35db537e7390e9d",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/mapper_vision/CMakeLists.txt",
+      "current": "src/wuer_rc/vision/mapper_vision/CMakeLists.txt",
+      "original_sha256": "4d69d5d50e017c4937dbcffae7efd26e050699f39781e32c1f1ee0b847afebf1",
+      "current_sha256": "5338df64d70f88c6fdfcee788711c2de33beb6c2c555fcd8fceb78dc51df6056",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/mapper_vision/docs/path_planning_explained.md",
+      "current": "src/wuer_rc/vision/mapper_vision/docs/path_planning_explained.md",
+      "original_sha256": "7a99da6f3346c76e7d4115a94b74e8f050f6b7b56ac31512639dd038c46eeb77",
+      "current_sha256": "7a99da6f3346c76e7d4115a94b74e8f050f6b7b56ac31512639dd038c46eeb77",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/mapper_vision/package.xml",
+      "current": "src/wuer_rc/vision/mapper_vision/package.xml",
+      "original_sha256": "39e12931eedcb4e477fa9ea466acf6534bde4b85eae7d2321122cd03aff21286",
+      "current_sha256": "c918a9d8d7397e068d6f49cc283012604cb3f383a901843e70062025d5668916",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/mapper_vision/src/mapper_area2.cpp",
+      "current": "src/wuer_rc/vision/mapper_vision/src/mapper_area2.cpp",
+      "original_sha256": "5245b80e7a28e2856b7141d0667543ded7b4052026bbdf258cffb379dd7ee87b",
+      "current_sha256": "5245b80e7a28e2856b7141d0667543ded7b4052026bbdf258cffb379dd7ee87b",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/mapper_vision/src/mapper_area1.cpp",
+      "current": "src/wuer_rc/vision/mapper_vision/src/mapper_area1.cpp",
+      "original_sha256": "60b9ec41dcce81e9c44d6eb7f3171f9318cc5477fb2175a85c762b3dd2d30e6d",
+      "current_sha256": "60b9ec41dcce81e9c44d6eb7f3171f9318cc5477fb2175a85c762b3dd2d30e6d",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/mapper_vision/src/mapper_area3.cpp",
+      "current": "src/wuer_rc/vision/mapper_vision/src/mapper_area3.cpp",
+      "original_sha256": "5b244d1248bd308d98fc10c45753c05951fbcf2d3973a8edd9128adcb71e15e4",
+      "current_sha256": "5b244d1248bd308d98fc10c45753c05951fbcf2d3973a8edd9128adcb71e15e4",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/mapper_vision/src/mapper_vision.cpp",
+      "current": "src/wuer_rc/vision/mapper_vision/src/mapper_vision.cpp",
+      "original_sha256": "ed600ea2e9ed6d1a47f386f5bec6401b9f27fcc0373a5cbdc483de51df4b0222",
+      "current_sha256": "dc6527038d0e5ac738efbf51f1bb24748e1db22b6f10f5ce99d5423f50f583d6",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/mapper_vision/src/mapper_main.cpp",
+      "current": "src/wuer_rc/vision/mapper_vision/src/mapper_main.cpp",
+      "original_sha256": "d82c71e875dfb7e79d29b24aa9d04c965e44785722d7d533480528217fe32aa1",
+      "current_sha256": "8fd21b68bcfee43fdea17f88916c6211993fed8d490147ebbe68dab0cce5f515",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/mapper_vision/LICENSE",
+      "current": "src/wuer_rc/vision/mapper_vision/LICENSE",
+      "original_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "current_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/mapper_vision/include/mapper_vision/mapper_vision.hpp",
+      "current": "src/wuer_rc/vision/mapper_vision/include/mapper_vision/mapper_vision.hpp",
+      "original_sha256": "edc48ac44b3837921ec66a3ccc0bbf0acc0010687f155dd56ba4a4a3449ff923",
+      "current_sha256": "edc48ac44b3837921ec66a3ccc0bbf0acc0010687f155dd56ba4a4a3449ff923",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/mapper_vision/logics.md",
+      "current": "src/wuer_rc/vision/mapper_vision/logics.md",
+      "original_sha256": "e38754362b6ec7344d6ecfcc21c061d71cb27a1fb35ba5c4fbb3efa93bdb8ae0",
+      "current_sha256": "e38754362b6ec7344d6ecfcc21c061d71cb27a1fb35ba5c4fbb3efa93bdb8ae0",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/weapon_locater/setup.cfg",
+      "current": "src/wuer_rc/vision/weapon_locater/setup.cfg",
+      "original_sha256": "f99de0013da1c18170fabe3589b416e9528ac34b89546a8206e8ac8dbe6222d8",
+      "current_sha256": "5199dc313bcc00a7cff9ce14e991ed884171a8652cc0a216005fe934844bf8d2",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/weapon_locater/CMakeLists.txt",
+      "current": "archive/wuer_rc/unused_cmake/weapon_locater/CMakeLists.txt",
+      "original_sha256": "f49772b7f162f7223c55437add6ecd1dd21f8111bff2f2b5b2ecf27df98a9939",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/weapon_locater/scripts/test_detector.py",
+      "current": "src/wuer_rc/vision/weapon_locater/scripts/test_detector.py",
+      "original_sha256": "3cf5ad594c2e14367a3178338fe316676a539f4ad305d64e4540ea2a25238515",
+      "current_sha256": "a2f64b649f1df92e424944a021a9c7b465bf771deadb83368ec664bd7c92c5d4",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/weapon_locater/package.xml",
+      "current": "src/wuer_rc/vision/weapon_locater/package.xml",
+      "original_sha256": "9e86e77fa34e0101299a3ab69a8612a9f862fb34d0c058963b099bfbead2e006",
+      "current_sha256": "29e2caa49bcd38511351ef5969f8e0ad3d1eb23848132d654f9ed14b2989709f",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/weapon_locater/setup.py",
+      "current": "src/wuer_rc/vision/weapon_locater/setup.py",
+      "original_sha256": "4ea13f7d81ad6e7388c35814fc9643fd8dc83d3370253af432931554cb0808dc",
+      "current_sha256": "1b2f3bdc2c5384cc178b4159ce36bcaa9bf856825d5e192493e9987e10d1c493",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/weapon_locater/weapon_locater/__init__.py",
+      "current": "src/wuer_rc/vision/weapon_locater/weapon_locater/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/weapon_locater/weapon_locater/weapon_servo_node.py",
+      "current": "src/wuer_rc/vision/weapon_locater/weapon_locater/weapon_servo_node.py",
+      "original_sha256": "768b65f5b22e3733126545773f9da3a51896573f75d2a34899923cf77a0a8a6c",
+      "current_sha256": "595e9e86b6f416d4cb661157b8d30ec214d722472422fc0284ac9bd383b19fbb",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/weapon_locater/weapon_locater/weapon_locater_node.py",
+      "current": "src/wuer_rc/vision/weapon_locater/weapon_locater/weapon_locater_node.py",
+      "original_sha256": "c1b3b5e08817172890300947f308753ea02cf4803aa9ae63fbdcfdeb4df7e69a",
+      "current_sha256": "e7c38bd783d168fc364c1d169626d799a72a2d53acff35bbc38257b83ab08b9b",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/weapon_locater/launch/weapon_locater.launch.py",
+      "current": "src/wuer_rc/vision/weapon_locater/launch/weapon_locater.launch.py",
+      "original_sha256": "fdb8e06d70f9e29db49727a8a668523b4110348c6667f1339de8e7390da58826",
+      "current_sha256": "7f25d06807103a7f36963ca2022f8b2082181ce0125b6eb21b550cf347019897",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/simple_movement/CMakeLists.txt",
+      "current": "src/wuer_rc/vision/simple_movement/CMakeLists.txt",
+      "original_sha256": "ca3391640e31ea952d6fa0b5b4ff62c1dbba490a951c463412df448f13011e2a",
+      "current_sha256": "ca3391640e31ea952d6fa0b5b4ff62c1dbba490a951c463412df448f13011e2a",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/simple_movement/package.xml",
+      "current": "src/wuer_rc/vision/simple_movement/package.xml",
+      "original_sha256": "31cadf73ca525f78156bcf9241afc7cdddefe258eba05020454c7732eadd74f8",
+      "current_sha256": "31cadf73ca525f78156bcf9241afc7cdddefe258eba05020454c7732eadd74f8",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/simple_movement/src/simple_movement.cpp",
+      "current": "src/wuer_rc/vision/simple_movement/src/simple_movement.cpp",
+      "original_sha256": "887ac8978f5445390dbdfe006934bd7c7edc3a0f36bcf8d27277c7343e1b2a9d",
+      "current_sha256": "887ac8978f5445390dbdfe006934bd7c7edc3a0f36bcf8d27277c7343e1b2a9d",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/simple_movement/LICENSE",
+      "current": "src/wuer_rc/vision/simple_movement/LICENSE",
+      "original_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "current_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/simple_movement/include/.gitkeep",
+      "current": "src/wuer_rc/vision/simple_movement/include/.gitkeep",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/kfs_locater/problem.md",
+      "current": "src/wuer_rc/vision/kfs_locater/problem.md",
+      "original_sha256": "a6b2b66855db054c7d9873145cffc7c4bb26c49cbb2de6ca017634bd2a456dc5",
+      "current_sha256": "a6b2b66855db054c7d9873145cffc7c4bb26c49cbb2de6ca017634bd2a456dc5",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/kfs_locater/CMakeLists.txt",
+      "current": "src/wuer_rc/vision/kfs_locater/CMakeLists.txt",
+      "original_sha256": "ca48c02e37b67243889a2d167f3c045dbc9beee308909dfe2ef1f1ff7904e4d5",
+      "current_sha256": "5843921a7949593fadbdba6ef9fde9b21c03421de9e112ca1dcfb275017d343a",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/kfs_locater/package.xml",
+      "current": "src/wuer_rc/vision/kfs_locater/package.xml",
+      "original_sha256": "bc71d8b4a326dec22198358d673bc798a582f361965052c865e670c3e276af0a",
+      "current_sha256": "8bfe1468c62c48dc43b28a6d69f219f872a3ec85cc606f1413676ed636404436",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/kfs_locater/src/kfs_locater.cpp",
+      "current": "src/wuer_rc/vision/kfs_locater/src/kfs_locater.cpp",
+      "original_sha256": "77cebe2cfc2ae965f9acabf0e70a6f1261e56f89653121e001fd4f2dc1d7789e",
+      "current_sha256": "0712540ea13132f705097722d42a87697951267907805166fc306d895c8eb548",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/kfs_locater/LICENSE",
+      "current": "src/wuer_rc/vision/kfs_locater/LICENSE",
+      "original_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "current_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/kfs_locater/include/kfs_locater/kfs_locater.hpp",
+      "current": "src/wuer_rc/vision/kfs_locater/include/kfs_locater/kfs_locater.hpp",
+      "original_sha256": "f5f5550ded7ad50853489104e52a80be2b7900f90b981052d4a506576ca2a062",
+      "current_sha256": "f5f5550ded7ad50853489104e52a80be2b7900f90b981052d4a506576ca2a062",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/kfs_locater/include/kfs_locater/error_code_defs.hpp",
+      "current": "src/wuer_rc/vision/kfs_locater/include/kfs_locater/error_code_defs.hpp",
+      "original_sha256": "74b2fa56225f9d9243540cb68d2e00a97d1f3dfe3419a63106da34b298703c94",
+      "current_sha256": "74b2fa56225f9d9243540cb68d2e00a97d1f3dfe3419a63106da34b298703c94",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/navigation_control/CMakeLists.txt",
+      "current": "src/wuer_rc/vision/navigation_control/CMakeLists.txt",
+      "original_sha256": "3a91dd026e61352a85270ff854a428f2e7ca43f399af1e1f5f8b533b1df213d4",
+      "current_sha256": "3f90be4b7b5e4d2ce75ce4ef553bc33d9e34317dacfd4cbf6092732c53e63c54",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/navigation_control/package.xml",
+      "current": "src/wuer_rc/vision/navigation_control/package.xml",
+      "original_sha256": "4799b16500d8a70199b752e06bda1555db0a78c7c01e8548ed867ff151fe3eb1",
+      "current_sha256": "8350b20ef00d1cd8c8bae15fa5709c69fc964b8116ad31607a5f5d8b1ea5b021",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/navigation_control/src/navigation_control.cpp",
+      "current": "src/wuer_rc/vision/navigation_control/src/navigation_control.cpp",
+      "original_sha256": "1d8abcc3f7dbaaa68996f4e1aa697eaeeaca173f339bb8140ec85ea5c4f18962",
+      "current_sha256": "6cedd97a99399fd428fb101f20179f8c70ba0c58bf893f0a73511c997e601553",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/navigation_control/src/main.cpp",
+      "current": "src/wuer_rc/vision/navigation_control/src/main.cpp",
+      "original_sha256": "1b410e9cd18b8df01cd56cb614a222cfbb4880faa385f0ee933425b571480460",
+      "current_sha256": "1b410e9cd18b8df01cd56cb614a222cfbb4880faa385f0ee933425b571480460",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/vision/navigation_control/include/navigation_control/navigation_control.hpp",
+      "current": "src/wuer_rc/vision/navigation_control/include/navigation_control/navigation_control.hpp",
+      "original_sha256": "c716691794dbd1fbeeedcd41cf19a5cdb4d3c7c3fb5bba3750993a4e12633110",
+      "current_sha256": "c716691794dbd1fbeeedcd41cf19a5cdb4d3c7c3fb5bba3750993a4e12633110",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pcd2pgm/.clang-tidy",
+      "current": "src/wuer_rc/pcd2pgm/.clang-tidy",
+      "original_sha256": "75f965da7062ae2b44b8e951f030930356a585504f926abb9c63709fe4cb1e41",
+      "current_sha256": "75f965da7062ae2b44b8e951f030930356a585504f926abb9c63709fe4cb1e41",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pcd2pgm/.gitignore",
+      "current": "src/wuer_rc/pcd2pgm/.gitignore",
+      "original_sha256": "ee16722d6c5908516c6b4a85259f13bbd6a9654564c0ea0e8c5d5fe4fd99a533",
+      "current_sha256": "ee16722d6c5908516c6b4a85259f13bbd6a9654564c0ea0e8c5d5fe4fd99a533",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pcd2pgm/README.md",
+      "current": "src/wuer_rc/pcd2pgm/README.md",
+      "original_sha256": "cbd906e41f4cda705a5d38fd4eb97990885b765aaeb513fa211e3ef150637757",
+      "current_sha256": "cbd906e41f4cda705a5d38fd4eb97990885b765aaeb513fa211e3ef150637757",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pcd2pgm/CMakeLists.txt",
+      "current": "src/wuer_rc/pcd2pgm/CMakeLists.txt",
+      "original_sha256": "300b4554d2861796795f10698bb852007425277b1d186016b7e04a1de839884c",
+      "current_sha256": "300b4554d2861796795f10698bb852007425277b1d186016b7e04a1de839884c",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pcd2pgm/.clang-format",
+      "current": "src/wuer_rc/pcd2pgm/.clang-format",
+      "original_sha256": "b7b2546e195521f9c7a4d014137d904beffad6730721f97616d2ab169d174493",
+      "current_sha256": "b7b2546e195521f9c7a4d014137d904beffad6730721f97616d2ab169d174493",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pcd2pgm/package.xml",
+      "current": "src/wuer_rc/pcd2pgm/package.xml",
+      "original_sha256": "444bb25255dcbcadbe94873f4643060a531e9a1b9478d9608d30659916cecc21",
+      "current_sha256": "cb984773de14b4e5bacf0f9506881f8e3dc4029a58d5251831598f33e77d886c",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pcd2pgm/config/pcd.yaml",
+      "current": "src/wuer_rc/pcd2pgm/config/pcd.yaml",
+      "original_sha256": "e01aa7cf03f763273f39dd53a63539fc1b3c44d95d8fbb1540c7819798af1c0d",
+      "current_sha256": "4a89b0d6b7b0eb63fd4e52e1f21deaa75eb4a731852541e5223d25419bcb3e74",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pcd2pgm/launch/pcd2pgm.launch.py",
+      "current": "src/wuer_rc/pcd2pgm/launch/pcd2pgm.launch.py",
+      "original_sha256": "e27c11381bd5c286a4fc2d9f70b8c2b195d32f4817c7cafda9e37eb4570546c2",
+      "current_sha256": "e72847e3b61111a256ebae9a66bfb729028bb3aa1fb93d99874914d3cdd7a901",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pcd2pgm/src/pcd2pgm.cpp",
+      "current": "src/wuer_rc/pcd2pgm/src/pcd2pgm.cpp",
+      "original_sha256": "b52f3d3a06d16b62b797d41588c77a7b39a11b06b2458272740a2b62ab7cf951",
+      "current_sha256": "9761b98ac9df3ea987b9310bd6104a970df9f77d6f422aa4961f4cd108be364c",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pcd2pgm/include/pcd2pgm/pcd2pgm.hpp",
+      "current": "src/wuer_rc/pcd2pgm/include/pcd2pgm/pcd2pgm.hpp",
+      "original_sha256": "100875493a676c001d7938760c8d1ce2d02576a55970109a5ac88c3efeac6f25",
+      "current_sha256": "100875493a676c001d7938760c8d1ce2d02576a55970109a5ac88c3efeac6f25",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/map_1778325834.xcf",
+      "current": "data/reference/wuer_rc/map_1778325834.xcf",
+      "original_sha256": "3f40873b350ed644428a26ede47eb1c69de500ca5692c342414a49001f8b2c5e",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/scripts/goal_pub_to_simple.py",
+      "current": "src/wuer_rc/scripts/goal_pub_to_simple.py",
+      "original_sha256": "797667b51c7e002c50539bcbbc6589e9a025bbdb8ae261165d586f9151339ee4",
+      "current_sha256": "797667b51c7e002c50539bcbbc6589e9a025bbdb8ae261165d586f9151339ee4",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/scripts/goal_pub_to_nav2.py",
+      "current": "src/wuer_rc/scripts/goal_pub_to_nav2.py",
+      "original_sha256": "24bc0da8df65bb69fffa686a55b29cc3a3797a0a1c75c1e7cfdddfe86a78ec3a",
+      "current_sha256": "24bc0da8df65bb69fffa686a55b29cc3a3797a0a1c75c1e7cfdddfe86a78ec3a",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/scripts/simple_planner.py",
+      "current": "src/wuer_rc/scripts/simple_planner.py",
+      "original_sha256": "05bb3897f0530350c5e60d9a16910459900dff55cffa1f43b8a987603da76c29",
+      "current_sha256": "05bb3897f0530350c5e60d9a16910459900dff55cffa1f43b8a987603da76c29",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/test/test_py/setup.cfg",
+      "current": "src/wuer_rc/test/test_py/setup.cfg",
+      "original_sha256": "d78a69467c401cb3f517979991026e2749e4c2b8361ef9fa75e1616321733deb",
+      "current_sha256": "9144904472c2b330f57af06081c0dd0b0a70dc228ea1c793ef687955bae55cbd",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/test/test_py/CMakeLists.txt",
+      "current": "archive/wuer_rc/unused_cmake/test_py/CMakeLists.txt",
+      "original_sha256": "902082a565b27aa767fbaaab4bf7ce4600ae7617168bcddc4aa86fbc69c23e91",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/test/test_py/package.xml",
+      "current": "src/wuer_rc/test/test_py/package.xml",
+      "original_sha256": "3aa3104647b2d500be0c01c8b7a54cdf9ca722e6a1426147732af3f09a11a572",
+      "current_sha256": "52b57b0dbc15f2ad7d5e20c46f02ae90ed44fa64df07dc73bf69a2348c86b10a",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/test/test_py/setup.py",
+      "current": "src/wuer_rc/test/test_py/setup.py",
+      "original_sha256": "af5085127a3f0787df7bea601f045231d48aa5fe8689aedc67d96522d0f9df66",
+      "current_sha256": "2b096e805a119067b6503dd81034674e6a39c487c24858749492a7cd5d46ad32",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/test/test_py/test_py/test_mapper_area2.py",
+      "current": "src/wuer_rc/test/test_py/test_py/test_mapper_area2.py",
+      "original_sha256": "950ee7d0b124b1f581156e0383913af6ced181ba44e2dc94060343b42b68dd0b",
+      "current_sha256": "551aca8923fc687973437e977b2b5c7ba61e2f8a3a6b10e6152f17e96aedb317",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/test/test_py/test_py/test_cloud_crop_filter.py",
+      "current": "src/wuer_rc/test/test_py/test_py/test_cloud_crop_filter.py",
+      "original_sha256": "3abf0184f8241e48a11ffb82db3566e5db6888509df92e0f62dfe23e0c55d31b",
+      "current_sha256": "3abf0184f8241e48a11ffb82db3566e5db6888509df92e0f62dfe23e0c55d31b",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/test/test_py/test_py/test_nav2_goals.py",
+      "current": "src/wuer_rc/test/test_py/test_py/test_nav2_goals.py",
+      "original_sha256": "8d07a4e5520c988dd411121142796cea45a07818356eca9bcf5c36c681e57f4b",
+      "current_sha256": "d4e2e9fe9b0ac346915bedcef2bfba52ad8a5c1ee2b3adacd2943e4eba1356a7",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/test/test_py/test_py/test_services.py",
+      "current": "src/wuer_rc/test/test_py/test_py/test_services.py",
+      "original_sha256": "9c5f2073d5526abbf064f68da870f9485cfd7dfbb87f467422c8c6fbe9e1b80c",
+      "current_sha256": "9c5f2073d5526abbf064f68da870f9485cfd7dfbb87f467422c8c6fbe9e1b80c",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/test/test_py/test_py/__init__.py",
+      "current": "src/wuer_rc/test/test_py/test_py/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/test/test_py/test_py/test_mapper_to_nav2_e2e.py",
+      "current": "src/wuer_rc/test/test_py/test_py/test_mapper_to_nav2_e2e.py",
+      "original_sha256": "e23c99729944a3eb3b006b3e93656c1719a2322d92dbbc623934bfef051251a2",
+      "current_sha256": "e23c99729944a3eb3b006b3e93656c1719a2322d92dbbc623934bfef051251a2",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/test/test_py/test_py/test_vision_control.py",
+      "current": "src/wuer_rc/test/test_py/test_py/test_vision_control.py",
+      "original_sha256": "8afee3182b4a9c0339791f9bb3f55853055f20a054302e0d5d56181377b81dd5",
+      "current_sha256": "8afee3182b4a9c0339791f9bb3f55853055f20a054302e0d5d56181377b81dd5",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/test/test_py/test_py/test_mapper.py",
+      "current": "src/wuer_rc/test/test_py/test_py/test_mapper.py",
+      "original_sha256": "57b632e05d34e1589fb91b84e0ba9cd0c5c0aead26712d5e7b7702ebd2e9f17a",
+      "current_sha256": "7e8224f6336be075bc7657065278c59a7229dc9752ebc0e842a5bfb020f7ab5d",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/test/test_py/launch/mapper_to_nav2_test.launch.py",
+      "current": "src/wuer_rc/test/test_py/launch/mapper_to_nav2_test.launch.py",
+      "original_sha256": "d14b44e7cce60d974e407088bcb391411a59d3a7b35327a40a605f2049c7155c",
+      "current_sha256": "d14b44e7cce60d974e407088bcb391411a59d3a7b35327a40a605f2049c7155c",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/test/test_bridge/CMakeLists.txt",
+      "current": "src/wuer_rc/test/test_bridge/CMakeLists.txt",
+      "original_sha256": "e0d9776e1081f72d20cfbf30937b2f37ce4982c4e7b79c2329de8041bf242e73",
+      "current_sha256": "e0d9776e1081f72d20cfbf30937b2f37ce4982c4e7b79c2329de8041bf242e73",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/test/test_bridge/package.xml",
+      "current": "src/wuer_rc/test/test_bridge/package.xml",
+      "original_sha256": "262712bc6bc83ae0c40ac065e643a7e89bb6a8ef9e42bf652ec08fbfa6cbcc7f",
+      "current_sha256": "262712bc6bc83ae0c40ac065e643a7e89bb6a8ef9e42bf652ec08fbfa6cbcc7f",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/test/test_bridge/src/test_bridge.cpp",
+      "current": "src/wuer_rc/test/test_bridge/src/test_bridge.cpp",
+      "original_sha256": "acd329edfbef167ba37ff52dd329ee09c6137d61637c85c955991234ee802459",
+      "current_sha256": "acd329edfbef167ba37ff52dd329ee09c6137d61637c85c955991234ee802459",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/test/test_bridge/include/test_bridge/test_bridge.hpp",
+      "current": "src/wuer_rc/test/test_bridge/include/test_bridge/test_bridge.hpp",
+      "original_sha256": "051980efc6507e45f50765489a1ba0425178134a8ee0f16b019c13e49f0d2c26",
+      "current_sha256": "051980efc6507e45f50765489a1ba0425178134a8ee0f16b019c13e49f0d2c26",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/cloud_crop_filter/package.xml",
+      "current": "src/wuer_rc/cloud_crop_filter/package.xml",
+      "original_sha256": "f38d1793729fafb98bc32f88075ab497d1cd266ed630cf1f420617bf93f337b1",
+      "current_sha256": "310034aa9a7c63dc94cb19126f52d0a4ef2a303920aadb4f372945f98c86eb2b",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/cloud_crop_filter/setup.py",
+      "current": "src/wuer_rc/cloud_crop_filter/setup.py",
+      "original_sha256": "c9a0c335179e31039d07a2b5a71cb816353cb07c1b5c239a8e2aedbbb556df1d",
+      "current_sha256": "0d632c91acf8879ad7bfeb135e9124d1737e0d3e7c4cbe45775ccec7c7981fc7",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/cloud_crop_filter/cloud_crop_filter/__init__.py",
+      "current": "src/wuer_rc/cloud_crop_filter/cloud_crop_filter/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/cloud_crop_filter/cloud_crop_filter/node.py",
+      "current": "src/wuer_rc/cloud_crop_filter/cloud_crop_filter/node.py",
+      "original_sha256": "fea8977dc105124fae4fe3df5f9796fb75a8bc0d1c540f7dc11ab588b707b9ff",
+      "current_sha256": "fea8977dc105124fae4fe3df5f9796fb75a8bc0d1c540f7dc11ab588b707b9ff",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/cloud_crop_filter/launch/cloud_crop_filter.launch.py",
+      "current": "src/wuer_rc/cloud_crop_filter/launch/cloud_crop_filter.launch.py",
+      "original_sha256": "86cd1e60a2b4df85992b6e97954dbe80c2d128a8e068cd7b6dfc584a6ad81f3d",
+      "current_sha256": "12557fe206f9d4c677c18a2f559bd2ff41db57b2f66f42802ec3fb0e3541270b",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/robot_navigation2/CMakeLists.txt",
+      "current": "src/wuer_rc/robot_navigation2/CMakeLists.txt",
+      "original_sha256": "41fa6e3a93add926c881296866eaa55569f9f57dcd6ec064fc661cef13b54f3d",
+      "current_sha256": "557076047dbe8d99666a1026e6cc8049c27f9694a2007b5cd6efc4df8af455db",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/robot_navigation2/package.xml",
+      "current": "src/wuer_rc/robot_navigation2/package.xml",
+      "original_sha256": "19682c5e3623601da0f56b9cb6f1bb0ff69866dd163d2462af7313c990a2c612",
+      "current_sha256": "7c9880f1d80afb7cc7fc969780f11ffa09bbed5b4620754efaf641dd4c8a9a63",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/robot_navigation2/maps/map.pgm",
+      "current": "src/wuer_rc/robot_navigation2/maps/map.pgm",
+      "original_sha256": "65abb0877f529ba853c361965566348409351ebc4dd2ec2ee1dd43da416d424e",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/robot_navigation2/maps/map.yaml",
+      "current": "src/wuer_rc/robot_navigation2/maps/map.yaml",
+      "original_sha256": "d5072188125660773a310631654c51b334f15bdf4a6d5bad1967332ffed84ba8",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/robot_navigation2/config/nav2_params.yaml",
+      "current": "src/wuer_rc/robot_navigation2/config/nav2_params.yaml",
+      "original_sha256": "9aa38030e7f084cc42b6d61e780b595044d87baab3b574e670c60b179c7554fa",
+      "current_sha256": "9aa38030e7f084cc42b6d61e780b595044d87baab3b574e670c60b179c7554fa",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/robot_navigation2/launch/navigation2.launch.py",
+      "current": "src/wuer_rc/robot_navigation2/launch/navigation2.launch.py",
+      "original_sha256": "879e71a7c8d6ba330165fcc5d87cbfe5ed2a4a8fb88c24435654dd4a24081b7a",
+      "current_sha256": "0d34c653e719231128b330e4d27550878be85126d504ea1052d5223d91cf3ad3",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/tools/setup.cfg",
+      "current": "src/wuer_rc/tools/setup.cfg",
+      "original_sha256": "c2f631ab26e3d7690a889556bcf2c57d92ddcfbaad8bb3a20a3ee84199c1ed3f",
+      "current_sha256": "c2f631ab26e3d7690a889556bcf2c57d92ddcfbaad8bb3a20a3ee84199c1ed3f",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/tools/CMakeLists.txt",
+      "current": "archive/wuer_rc/unused_cmake/tools/CMakeLists.txt",
+      "original_sha256": "1b107b9f8326c428b01aec25d9f9a8cad563b6c79b58d85270b7778ed79fc652",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/tools/package.xml",
+      "current": "src/wuer_rc/tools/package.xml",
+      "original_sha256": "ce58d658afb627b2fc379780edd0d749aea6fcb752aa52570399fe03326015a9",
+      "current_sha256": "d00dd2f6edf6e62414e275c48e8189e75ee9721bfd844125ad2f9f2f04dd6dd3",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/tools/setup.py",
+      "current": "src/wuer_rc/tools/setup.py",
+      "original_sha256": "e1bc5fe581536a08eff4269a01ed095ea6b7bc9f59a5ae60090e7370f3510b5b",
+      "current_sha256": "dafe7b3e3eb412e22c0e93a31a7d4ab43b22bc94ccb6eb5970af79624285518f",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/tools/tools/monitor_vis_control.py",
+      "current": "src/wuer_rc/tools/tools/monitor_vis_control.py",
+      "original_sha256": "fbb361e31a1da1ba7cfdabf09c51a5987e3ed1f711cb5aebee8d7bf5ad472eb4",
+      "current_sha256": "fbb361e31a1da1ba7cfdabf09c51a5987e3ed1f711cb5aebee8d7bf5ad472eb4",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/tools/tools/cam_2k_driver.py",
+      "current": "src/wuer_rc/tools/tools/cam_2k_driver.py",
+      "original_sha256": "8b9a45f90cfb380774149ae12bf97b4caa9e621dd4ed82972ef2bc9459781ef0",
+      "current_sha256": "8b9a45f90cfb380774149ae12bf97b4caa9e621dd4ed82972ef2bc9459781ef0",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/tools/tools/__init__.py",
+      "current": "src/wuer_rc/tools/tools/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/tools/tools/calibrate_tf.py",
+      "current": "src/wuer_rc/tools/tools/calibrate_tf.py",
+      "original_sha256": "bc2a40fb488d07be20345dcf2ce156f44119687c0d2df0ed0eb7a90bdd1e6e94",
+      "current_sha256": "bc2a40fb488d07be20345dcf2ce156f44119687c0d2df0ed0eb7a90bdd1e6e94",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/tools/tools/calibrate_tf_from_pairs.py",
+      "current": "src/wuer_rc/tools/tools/calibrate_tf_from_pairs.py",
+      "original_sha256": "11487fd931db3c7a92d6920a75c36b288071f62e82021759353977f7a3d2a4da",
+      "current_sha256": "11487fd931db3c7a92d6920a75c36b288071f62e82021759353977f7a3d2a4da",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/tools/tools/quick_calibrate.py",
+      "current": "src/wuer_rc/tools/tools/quick_calibrate.py",
+      "original_sha256": "81f3b805cba91ee13b71b5d6dc84552a32b956e9c0d17f12739a2c3d6767ee4b",
+      "current_sha256": "9361ee1fbf19e951061c028c45f2547f7506b4a1b568eb06280cb4f48a6843cb",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/tools/tools/yolo_detect_video3.py",
+      "current": "src/wuer_rc/tools/tools/yolo_detect_video3.py",
+      "original_sha256": "b5ff59c3148097dca5954cc6dd6dbbbf4b3cee20133f1472bd275434210cc830",
+      "current_sha256": "e0151f05fbdd49c86d5055834d42aad6facc68ee7af498df7c5b6e7816ab6dcc",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/tools/tools/calibrate_square.py",
+      "current": "src/wuer_rc/tools/tools/calibrate_square.py",
+      "original_sha256": "f3527588771592087d07709503d9e2b0e391f4f2f807957536ebaee1faee5ee3",
+      "current_sha256": "f3527588771592087d07709503d9e2b0e391f4f2f807957536ebaee1faee5ee3",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/tools/tools/calibrate_odin_tf.py",
+      "current": "src/wuer_rc/tools/tools/calibrate_odin_tf.py",
+      "original_sha256": "d335f62114031902f0ea13d8932e7db23eb88de1d27ff9b4bb1cd6269f4ccda1",
+      "current_sha256": "d335f62114031902f0ea13d8932e7db23eb88de1d27ff9b4bb1cd6269f4ccda1",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/MapArea3.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/MapArea3.msg",
+      "original_sha256": "9dc132cb7bbb7f158ed689e5e8f203a465c04c77c5d5279fb326d4d0c0ca7a8b",
+      "current_sha256": "9dc132cb7bbb7f158ed689e5e8f203a465c04c77c5d5279fb326d4d0c0ca7a8b",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/MapArea2.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/MapArea2.msg",
+      "original_sha256": "75fe349997a070797c0a441be9954bece4529c43b2b9ee81af0bc229468585d7",
+      "current_sha256": "75fe349997a070797c0a441be9954bece4529c43b2b9ee81af0bc229468585d7",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/NodeStateList.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/NodeStateList.msg",
+      "original_sha256": "66fa9550fc6a411becff2e3bbb7225bfe7925086bc8fb7286e640cd8bd248362",
+      "current_sha256": "66fa9550fc6a411becff2e3bbb7225bfe7925086bc8fb7286e640cd8bd248362",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/Position.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/Position.msg",
+      "original_sha256": "2262bbd14edd8846b51a84cda1cedae9e1870ed6cff083955b3b6a49b4916160",
+      "current_sha256": "2262bbd14edd8846b51a84cda1cedae9e1870ed6cff083955b3b6a49b4916160",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/StopControl.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/StopControl.msg",
+      "original_sha256": "d85972475626d898ffb8ad7a6e87e4f95bf06abdf3084d281d95e3fe66fc82e5",
+      "current_sha256": "d85972475626d898ffb8ad7a6e87e4f95bf06abdf3084d281d95e3fe66fc82e5",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/Pose2D.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/Pose2D.msg",
+      "original_sha256": "f6ae7c204ffa71f66b03f56396bc5ae010c13eeb5efec40d3aa060367dc7ceae",
+      "current_sha256": "f6ae7c204ffa71f66b03f56396bc5ae010c13eeb5efec40d3aa060367dc7ceae",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/Arm.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/Arm.msg",
+      "original_sha256": "76132909e057adff7c707ea737beb7c8dfd82fd11c59466a26d14922e5468ef5",
+      "current_sha256": "76132909e057adff7c707ea737beb7c8dfd82fd11c59466a26d14922e5468ef5",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/CamInfo.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/CamInfo.msg",
+      "original_sha256": "014f21c76506d6fc2ee621d209ab72c856ab9639c0811892561b45c24af96f54",
+      "current_sha256": "014f21c76506d6fc2ee621d209ab72c856ab9639c0811892561b45c24af96f54",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/Light.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/Light.msg",
+      "original_sha256": "74c445e133214bf36873607f901fd07868e8ec687d4911571b55b0fb7f092a5e",
+      "current_sha256": "74c445e133214bf36873607f901fd07868e8ec687d4911571b55b0fb7f092a5e",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/ControlCallback.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/ControlCallback.msg",
+      "original_sha256": "1a29e2a8bf3e9736573b072b6f5332a095d17ce88bd8a829cfe5436ef915793e",
+      "current_sha256": "1a29e2a8bf3e9736573b072b6f5332a095d17ce88bd8a829cfe5436ef915793e",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/DetailPointsMSG.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/DetailPointsMSG.msg",
+      "original_sha256": "a62b9d7c8603b2e676e307532610a520f5e046dcc308d3eb9e96d9c3b0cec3ba",
+      "current_sha256": "a62b9d7c8603b2e676e307532610a520f5e046dcc308d3eb9e96d9c3b0cec3ba",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/RGBD.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/RGBD.msg",
+      "original_sha256": "f2d4b69effd1d9acc1ccae7ef81f753abe052b5cea03eca4b5027669ce5e8ae7",
+      "current_sha256": "f2d4b69effd1d9acc1ccae7ef81f753abe052b5cea03eca4b5027669ce5e8ae7",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/DetailPoints.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/DetailPoints.msg",
+      "original_sha256": "a555c65efa064e46481eb855fdb7cb5ab68c28d0235d649055ff2f343b89fb93",
+      "current_sha256": "a555c65efa064e46481eb855fdb7cb5ab68c28d0235d649055ff2f343b89fb93",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/VisControl.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/VisControl.msg",
+      "original_sha256": "a856b92a10fef29eb3db2b74d226c2b1b28c7c55605b8ee3862a90813f3cf8a6",
+      "current_sha256": "a856b92a10fef29eb3db2b74d226c2b1b28c7c55605b8ee3862a90813f3cf8a6",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/MapArea1.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/MapArea1.msg",
+      "original_sha256": "2121fb9a99e6e832afef47986157d59ee9bda397693c068755a83835b91176e8",
+      "current_sha256": "2121fb9a99e6e832afef47986157d59ee9bda397693c068755a83835b91176e8",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/WaypointList.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/WaypointList.msg",
+      "original_sha256": "4364343bdecaa7635ac8d5c4c3fe34442f89ff3ee4c219f1991c7f74d9c7fdfd",
+      "current_sha256": "4364343bdecaa7635ac8d5c4c3fe34442f89ff3ee4c219f1991c7f74d9c7fdfd",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/MapperState.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/MapperState.msg",
+      "original_sha256": "f140e2dd5eedd44d3ee6f76cad003e96894d6a3fdbeca9750de63e7cb60a44f4",
+      "current_sha256": "f140e2dd5eedd44d3ee6f76cad003e96894d6a3fdbeca9750de63e7cb60a44f4",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/ToSTM32.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/ToSTM32.msg",
+      "original_sha256": "a2ebfd9c23447657dcab2541b698be79ca5833eebdf295a556b2771cc906d121",
+      "current_sha256": "a2ebfd9c23447657dcab2541b698be79ca5833eebdf295a556b2771cc906d121",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/FromSTM32.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/FromSTM32.msg",
+      "original_sha256": "0a4cf770a3bfb6cf9c94f7739df00f05a87143ede4d91af451aecb879be58395",
+      "current_sha256": "0a4cf770a3bfb6cf9c94f7739df00f05a87143ede4d91af451aecb879be58395",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/msg/NodeState.msg",
+      "current": "src/wuer_rc/interfaces_vis/msg/NodeState.msg",
+      "original_sha256": "e56a0c0b02390a971978e679a4b3a4085cd00642d8b10c6aae4f74aa74bb90b7",
+      "current_sha256": "e56a0c0b02390a971978e679a4b3a4085cd00642d8b10c6aae4f74aa74bb90b7",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/CMakeLists.txt",
+      "current": "src/wuer_rc/interfaces_vis/CMakeLists.txt",
+      "original_sha256": "f9a16d61614c427d873abda71ff27d3756fa1d831f3ddad64d12bfd419953a2b",
+      "current_sha256": "f9a16d61614c427d873abda71ff27d3756fa1d831f3ddad64d12bfd419953a2b",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/package.xml",
+      "current": "src/wuer_rc/interfaces_vis/package.xml",
+      "original_sha256": "fb32eb2fcde851fbf6eef28cd6751ec6fc1b0eeba1cdd92d5af97625dddc9518",
+      "current_sha256": "fd14e6bdfb42585df6ab326a1d42c3f50ebf2a16d57e051fa01e1a4e9adfec34",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/LICENSE",
+      "current": "src/wuer_rc/interfaces_vis/LICENSE",
+      "original_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "current_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/include/interfaces_vis/shared_constants.hpp",
+      "current": "src/wuer_rc/interfaces_vis/include/interfaces_vis/shared_constants.hpp",
+      "original_sha256": "58a788d9f1c258cace949d8ce546e286874539742cbccef819629e90bc448ed1",
+      "current_sha256": "390e40cc7529c79ef1aced76309d05de98937ca30e158a61768df9192f69be6f",
+      "status": "adapted"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/srv/SkipWaypoint.srv",
+      "current": "src/wuer_rc/interfaces_vis/srv/SkipWaypoint.srv",
+      "original_sha256": "66003f1230700f8a1da3243323ff08a1c60b520d1518947728471eb7f5bde440",
+      "current_sha256": "66003f1230700f8a1da3243323ff08a1c60b520d1518947728471eb7f5bde440",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/srv/NavigateWaypoint.srv",
+      "current": "src/wuer_rc/interfaces_vis/srv/NavigateWaypoint.srv",
+      "original_sha256": "24a85762c4c2873f16c7363a83c24ede9db579680874eb4807a77e8d63acff65",
+      "current_sha256": "24a85762c4c2873f16c7363a83c24ede9db579680874eb4807a77e8d63acff65",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/srv/CancelNav.srv",
+      "current": "src/wuer_rc/interfaces_vis/srv/CancelNav.srv",
+      "original_sha256": "66003f1230700f8a1da3243323ff08a1c60b520d1518947728471eb7f5bde440",
+      "current_sha256": "66003f1230700f8a1da3243323ff08a1c60b520d1518947728471eb7f5bde440",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/srv/SetVisControl.srv",
+      "current": "src/wuer_rc/interfaces_vis/srv/SetVisControl.srv",
+      "original_sha256": "c177d1e2b656e551678e8dd81b23ab8317a854bf2a7c00827f9cc7bdd1354ae5",
+      "current_sha256": "c177d1e2b656e551678e8dd81b23ab8317a854bf2a7c00827f9cc7bdd1354ae5",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/srv/SendControlCallback.srv",
+      "current": "src/wuer_rc/interfaces_vis/srv/SendControlCallback.srv",
+      "original_sha256": "29768ad95ca9d032070277a6f6ae32d8cc207ef57fe9e9c1ff6bf97aa5770e0b",
+      "current_sha256": "29768ad95ca9d032070277a6f6ae32d8cc207ef57fe9e9c1ff6bf97aa5770e0b",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/srv/NodeServer.srv",
+      "current": "src/wuer_rc/interfaces_vis/srv/NodeServer.srv",
+      "original_sha256": "ecdab7cea475c0baf86305d906ce6acdac41c404963f3d249656f7760bde0ca3",
+      "current_sha256": "ecdab7cea475c0baf86305d906ce6acdac41c404963f3d249656f7760bde0ca3",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/srv/CalibrateTF.srv",
+      "current": "src/wuer_rc/interfaces_vis/srv/CalibrateTF.srv",
+      "original_sha256": "8af7a6fccb44b10278c57643fe6ed38ee51f260db12fb21522acd851ea305b77",
+      "current_sha256": "8af7a6fccb44b10278c57643fe6ed38ee51f260db12fb21522acd851ea305b77",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/srv/KfsGeneralCallbackRequest.srv",
+      "current": "src/wuer_rc/interfaces_vis/srv/KfsGeneralCallbackRequest.srv",
+      "original_sha256": "e15ff5f74b6498dabe314f8f9a9f2b6e4d36118777c8ca4e0acd78325311779d",
+      "current_sha256": "e15ff5f74b6498dabe314f8f9a9f2b6e4d36118777c8ca4e0acd78325311779d",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/srv/ActionDone.srv",
+      "current": "src/wuer_rc/interfaces_vis/srv/ActionDone.srv",
+      "original_sha256": "1ca9415cd68aced3f9b4da41797e1518b11fb27697b81e655aa730942b3c7e32",
+      "current_sha256": "1ca9415cd68aced3f9b4da41797e1518b11fb27697b81e655aa730942b3c7e32",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/srv/SetMap.srv",
+      "current": "src/wuer_rc/interfaces_vis/srv/SetMap.srv",
+      "original_sha256": "d7b622af9ef5d3d114ff614de906ef7c637abcee97231fcc19418690f557a25b",
+      "current_sha256": "d7b622af9ef5d3d114ff614de906ef7c637abcee97231fcc19418690f557a25b",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/srv/SetStopControl.srv",
+      "current": "src/wuer_rc/interfaces_vis/srv/SetStopControl.srv",
+      "original_sha256": "183ad287959383843bdb0e35dbf9a0a2b01e76b7c198041f675875a3bf849c33",
+      "current_sha256": "183ad287959383843bdb0e35dbf9a0a2b01e76b7c198041f675875a3bf849c33",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/srv/ErrorHandle.srv",
+      "current": "src/wuer_rc/interfaces_vis/srv/ErrorHandle.srv",
+      "original_sha256": "048d6fc8f81dee8c65bb93234c9b46eb0732415d964bf4eb2477e5ad2b7b307d",
+      "current_sha256": "048d6fc8f81dee8c65bb93234c9b46eb0732415d964bf4eb2477e5ad2b7b307d",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/srv/StartNav.srv",
+      "current": "src/wuer_rc/interfaces_vis/srv/StartNav.srv",
+      "original_sha256": "aff8eb08dad2fc8bb3cc6887c16937fd82b424e2fdd27080403501dede3ffaff",
+      "current_sha256": "aff8eb08dad2fc8bb3cc6887c16937fd82b424e2fdd27080403501dede3ffaff",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/srv/SetLight.srv",
+      "current": "src/wuer_rc/interfaces_vis/srv/SetLight.srv",
+      "original_sha256": "468667c46eb33d5cc435eabe171cfe2c6d54fd3c73dbfc70dadef69774146fb4",
+      "current_sha256": "468667c46eb33d5cc435eabe171cfe2c6d54fd3c73dbfc70dadef69774146fb4",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/srv/SetChannel.srv",
+      "current": "src/wuer_rc/interfaces_vis/srv/SetChannel.srv",
+      "original_sha256": "762531dffa9a471fe44f0f432425292835c3fe2e568e026702fd653082ed44fb",
+      "current_sha256": "762531dffa9a471fe44f0f432425292835c3fe2e568e026702fd653082ed44fb",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/srv/PlaceToPoint.srv",
+      "current": "src/wuer_rc/interfaces_vis/srv/PlaceToPoint.srv",
+      "original_sha256": "cab1e035265f4bca67aa4207d7c47f1c6e661e57636948a8c821a87c353a2972",
+      "current_sha256": "cab1e035265f4bca67aa4207d7c47f1c6e661e57636948a8c821a87c353a2972",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/interfaces_vis/srv/TriggerAction.srv",
+      "current": "src/wuer_rc/interfaces_vis/srv/TriggerAction.srv",
+      "original_sha256": "2ac0810ac89b7aacf5f95d8c722ee762f02d94bf95f28a76beea37c86cb0c15b",
+      "current_sha256": "2ac0810ac89b7aacf5f95d8c722ee762f02d94bf95f28a76beea37c86cb0c15b",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pointcloud_to_laserscan/CHANGELOG.rst",
+      "current": "src/wuer_rc/pointcloud_to_laserscan/CHANGELOG.rst",
+      "original_sha256": "ec7a03672e81ca302eff45eb0825da4d62fa5339779788a1e55e602fa467e2a3",
+      "current_sha256": "ec7a03672e81ca302eff45eb0825da4d62fa5339779788a1e55e602fa467e2a3",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pointcloud_to_laserscan/README.md",
+      "current": "src/wuer_rc/pointcloud_to_laserscan/README.md",
+      "original_sha256": "5c005900ce3f58855c3fec57addf4735ff68467fd242d95bd81246b9b6e99f1e",
+      "current_sha256": "5c005900ce3f58855c3fec57addf4735ff68467fd242d95bd81246b9b6e99f1e",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pointcloud_to_laserscan/CMakeLists.txt",
+      "current": "src/wuer_rc/pointcloud_to_laserscan/CMakeLists.txt",
+      "original_sha256": "418dfb53c85741034a6cdc67cf7b094de73bdda58eb5be10f37521eee158b916",
+      "current_sha256": "418dfb53c85741034a6cdc67cf7b094de73bdda58eb5be10f37521eee158b916",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pointcloud_to_laserscan/package.xml",
+      "current": "src/wuer_rc/pointcloud_to_laserscan/package.xml",
+      "original_sha256": "fde318027c69bc28c9509c6d526df6a08b5f7401561196db0f1bfa058d04b48f",
+      "current_sha256": "fde318027c69bc28c9509c6d526df6a08b5f7401561196db0f1bfa058d04b48f",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pointcloud_to_laserscan/launch/pointcloud_to_laserscan_launch.py",
+      "current": "src/wuer_rc/pointcloud_to_laserscan/launch/pointcloud_to_laserscan_launch.py",
+      "original_sha256": "3ab99ac418c6361a85206fc714a11dfb2fda583e12e77f1c61f549eb981a7008",
+      "current_sha256": "3ab99ac418c6361a85206fc714a11dfb2fda583e12e77f1c61f549eb981a7008",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pointcloud_to_laserscan/launch/pointcloud_to_laserscan_launch（复件）.py",
+      "current": "src/wuer_rc/pointcloud_to_laserscan/launch/pointcloud_to_laserscan_launch（复件）.py",
+      "original_sha256": "46b159268b0e85d87b8b098fdc4595a6a41cfe4ddf5a8838e37151d485a5efb9",
+      "current_sha256": "46b159268b0e85d87b8b098fdc4595a6a41cfe4ddf5a8838e37151d485a5efb9",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pointcloud_to_laserscan/src/pointcloud_to_laserscan_node.cpp",
+      "current": "src/wuer_rc/pointcloud_to_laserscan/src/pointcloud_to_laserscan_node.cpp",
+      "original_sha256": "e53bbcd415ec60489d44f5bb7ebf7238fd3fd07ea5d1185ef904e8b661544e32",
+      "current_sha256": "e53bbcd415ec60489d44f5bb7ebf7238fd3fd07ea5d1185ef904e8b661544e32",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pointcloud_to_laserscan/LICENSE",
+      "current": "src/wuer_rc/pointcloud_to_laserscan/LICENSE",
+      "original_sha256": "6273b9e0f2e944f7c3f024205dab05f907ba0489fdf42c8caa61e0ddcf63be47",
+      "current_sha256": "6273b9e0f2e944f7c3f024205dab05f907ba0489fdf42c8caa61e0ddcf63be47",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pointcloud_to_laserscan/include/pointcloud_to_laserscan/visibility_control.h",
+      "current": "src/wuer_rc/pointcloud_to_laserscan/include/pointcloud_to_laserscan/visibility_control.h",
+      "original_sha256": "feb3319264011bb6964b97ae392f837cad98dc6079d6d8d44102ae00bab39409",
+      "current_sha256": "feb3319264011bb6964b97ae392f837cad98dc6079d6d8d44102ae00bab39409",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/src/pointcloud_to_laserscan/include/pointcloud_to_laserscan/pointcloud_to_laserscan_node.hpp",
+      "current": "src/wuer_rc/pointcloud_to_laserscan/include/pointcloud_to_laserscan/pointcloud_to_laserscan_node.hpp",
+      "original_sha256": "2b825fda964090df386b82d4030c14a6dcd96a9006eb9bea5f73a67fd8ee7f1f",
+      "current_sha256": "2b825fda964090df386b82d4030c14a6dcd96a9006eb9bea5f73a67fd8ee7f1f",
+      "status": "unchanged"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/COLCON_IGNORE",
+      "current": "archive/wuer_rc/import_context/archive/COLCON_IGNORE",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/README.md",
+      "current": "archive/wuer_rc/import_context/archive/README.md",
+      "original_sha256": "08690ccc35005231cda68a24df4a4d2bcc9d74a792e8a8b61437d289e82d5609",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/skeleton_packages/watchdog_tostm32/CMakeLists.txt",
+      "current": "archive/wuer_rc/import_context/archive/skeleton_packages/watchdog_tostm32/CMakeLists.txt",
+      "original_sha256": "526739363fdbd357592ae02f051e28e9d34757eb47cde508af87d63e800bf9d8",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/skeleton_packages/watchdog_tostm32/package.xml",
+      "current": "archive/wuer_rc/import_context/archive/skeleton_packages/watchdog_tostm32/package.xml",
+      "original_sha256": "135b99b47d39708ae4d4d288f486cf06c68fd8bb6da12d313cf3fe518b8b36a5",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/skeleton_packages/watchdog_tostm32/src/main.cpp",
+      "current": "archive/wuer_rc/import_context/archive/skeleton_packages/watchdog_tostm32/src/main.cpp",
+      "original_sha256": "752110537c638d1ae29228a8bd390d6a90317ad50c30c5d1c67990004f7a844f",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/skeleton_packages/watchdog_tostm32/src/watchdog_tostm32.cpp",
+      "current": "archive/wuer_rc/import_context/archive/skeleton_packages/watchdog_tostm32/src/watchdog_tostm32.cpp",
+      "original_sha256": "710754ab7131764acef01135a5299dce7e3975629bb2cb5884aca584cc972664",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/skeleton_packages/watchdog_tostm32/LICENSE",
+      "current": "archive/wuer_rc/import_context/archive/skeleton_packages/watchdog_tostm32/LICENSE",
+      "original_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/skeleton_packages/watchdog_tostm32/include/watchdog_tostm32/watchdog_tostm32.hpp",
+      "current": "archive/wuer_rc/import_context/archive/skeleton_packages/watchdog_tostm32/include/watchdog_tostm32/watchdog_tostm32.hpp",
+      "original_sha256": "dbe43af98bd31b248d57dcfbd3ae50ea258dbc941afda0ce2931cb24f142ff9e",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/skeleton_packages/watchdog_components/CMakeLists.txt",
+      "current": "archive/wuer_rc/import_context/archive/skeleton_packages/watchdog_components/CMakeLists.txt",
+      "original_sha256": "40a578a2e3d37a02df205d21142589cc15d27a82afd4167a249c4efdf7631154",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/skeleton_packages/watchdog_components/package.xml",
+      "current": "archive/wuer_rc/import_context/archive/skeleton_packages/watchdog_components/package.xml",
+      "original_sha256": "c1b2100ead8f6c25ccdac45cb3fb7f3cc17d1feb39ad3147867cea94295668f9",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/skeleton_packages/watchdog_components/LICENSE",
+      "current": "archive/wuer_rc/import_context/archive/skeleton_packages/watchdog_components/LICENSE",
+      "original_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/skeleton_packages/error_handler/CMakeLists.txt",
+      "current": "archive/wuer_rc/import_context/archive/skeleton_packages/error_handler/CMakeLists.txt",
+      "original_sha256": "2dbbfa14a5977ce78681dde0d9b98137cf7c79ad293a4cfe247a4a1cfa0feb49",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/skeleton_packages/error_handler/package.xml",
+      "current": "archive/wuer_rc/import_context/archive/skeleton_packages/error_handler/package.xml",
+      "original_sha256": "5822ea3662a02e4d9513446038f58db66c795c596a2f7502e1388ad713d81369",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/skeleton_packages/error_handler/src/error_handler.cpp",
+      "current": "archive/wuer_rc/import_context/archive/skeleton_packages/error_handler/src/error_handler.cpp",
+      "original_sha256": "c75a9e3affb43568a0ad74def5be6ab55be14c529205878550b5f5287451dc7e",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/skeleton_packages/error_handler/LICENSE",
+      "current": "archive/wuer_rc/import_context/archive/skeleton_packages/error_handler/LICENSE",
+      "original_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/odin_bringup/setup.cfg",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/odin_bringup/setup.cfg",
+      "original_sha256": "c57314008681088cb6548132f9ba7f1d5ae191ab01e8aac3de05c39937088979",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/odin_bringup/test/test_copyright.py",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/odin_bringup/test/test_copyright.py",
+      "original_sha256": "ea71bbbc6247b5c14d176ed09f39ee274d563cc9b2ec355828ea451ceff31757",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/odin_bringup/test/test_pep257.py",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/odin_bringup/test/test_pep257.py",
+      "original_sha256": "e8b88d49ee296987b1b40069f81019b5fa09b1aa1bfee9a1faae45bb5cf53eda",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/odin_bringup/test/test_flake8.py",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/odin_bringup/test/test_flake8.py",
+      "original_sha256": "37a813a0507f0ce51a2d0b57312d2cc078a0307a3ca85580ea801b0d2f9755d2",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/odin_bringup/package.xml",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/odin_bringup/package.xml",
+      "original_sha256": "a1ac55a02c4af2b6a6e13cdea707acb2336b89068f79f98130521aa1d71d0569",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/odin_bringup/setup.py",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/odin_bringup/setup.py",
+      "original_sha256": "5ce2235109bb448331c92eb7dc59c4a7454a6482c226099904d0b913d4137ed4",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/odin_bringup/launch/total.launch.py",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/odin_bringup/launch/total.launch.py",
+      "original_sha256": "1953cfbfffae8914ef2307e3a19cc79273713c2c4ea337e9726432dad6aa8070",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/odin_bringup/launch/minimal.launch.py",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/odin_bringup/launch/minimal.launch.py",
+      "original_sha256": "a0f83684107d2566b5457393a15a0f71098e4ef4fc7c25c76092015830363be5",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/odin_bringup/odin_bringup/__init__.py",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/odin_bringup/odin_bringup/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/odin_bringup/resource/odin_bringup",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/odin_bringup/resource/odin_bringup",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/pb_omni_pid_pursuit_controller/.clang-tidy",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/pb_omni_pid_pursuit_controller/.clang-tidy",
+      "original_sha256": "dd6960f5e4722bfbe1087c0c7c8fd6f4929a2684f693e64724675686bc306f2f",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/pb_omni_pid_pursuit_controller/README.md",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/pb_omni_pid_pursuit_controller/README.md",
+      "original_sha256": "012cd07e4d6f7e68281e38e1242eb4965b8858d6569eae75ba8d58047d89b77b",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/pb_omni_pid_pursuit_controller/CONTRIBUTING.md",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/pb_omni_pid_pursuit_controller/CONTRIBUTING.md",
+      "original_sha256": "8dc03af069eb0b037dfa2427cb47d65a23836a5f3c7b73b223485e6e13fdfbaf",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/pb_omni_pid_pursuit_controller/pb_omni_pid_pursuit_controller.xml",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/pb_omni_pid_pursuit_controller/pb_omni_pid_pursuit_controller.xml",
+      "original_sha256": "0d34ed34b7689e8977c3f6efeb2f3a66003418e13578d87398de400e86fe4f6f",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/pb_omni_pid_pursuit_controller/CMakeLists.txt",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/pb_omni_pid_pursuit_controller/CMakeLists.txt",
+      "original_sha256": "7b2c8aa576ee6061dea7719e7a31e0838e43d6f8eaaafe52aef646230422576f",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/pb_omni_pid_pursuit_controller/.clang-format",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/pb_omni_pid_pursuit_controller/.clang-format",
+      "original_sha256": "39d316067e73187125a7f222d954478052f55cd25e2831c3a44578f5f173d5c3",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/pb_omni_pid_pursuit_controller/package.xml",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/pb_omni_pid_pursuit_controller/package.xml",
+      "original_sha256": "2fcd82729a38a72e939a092b26771f5b4dc76154f6abc1f32574ec39c5ffc8a2",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/pb_omni_pid_pursuit_controller/.pre-commit-config.yaml",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/pb_omni_pid_pursuit_controller/.pre-commit-config.yaml",
+      "original_sha256": "ed2e34794f4fc024856920378e43c9b9f0db479e1cfaae87cf43b8965afc34c9",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/pb_omni_pid_pursuit_controller/src/omni_pid_pursuit_controller.cpp",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/pb_omni_pid_pursuit_controller/src/omni_pid_pursuit_controller.cpp",
+      "original_sha256": "ffe78171ad05a399f128cde0e99d5eff72dfb038917835ee8b563213d17fd281",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/pb_omni_pid_pursuit_controller/src/pid.cpp",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/pb_omni_pid_pursuit_controller/src/pid.cpp",
+      "original_sha256": "4b8861190935034fbf54309b5c5aafc5a656765d19d08e97eb379173982d71cb",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/pb_omni_pid_pursuit_controller/LICENSE",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/pb_omni_pid_pursuit_controller/LICENSE",
+      "original_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/pb_omni_pid_pursuit_controller/include/pb_omni_pid_pursuit_controller/omni_pid_pursuit_controller.hpp",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/pb_omni_pid_pursuit_controller/include/pb_omni_pid_pursuit_controller/omni_pid_pursuit_controller.hpp",
+      "original_sha256": "026ad1eaed238a101fc2f577472cd5379b39b8b986b3f09061890a7c1802dc75",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/pb_omni_pid_pursuit_controller/include/pb_omni_pid_pursuit_controller/pid.hpp",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/pb_omni_pid_pursuit_controller/include/pb_omni_pid_pursuit_controller/pid.hpp",
+      "original_sha256": "943fa4412dce17cac121964a3b7796185d68d9af180e516ec9e80d437392351f",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/icp_registration/CMakeLists.txt",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/icp_registration/CMakeLists.txt",
+      "original_sha256": "8c7e31848910e95635c2ce4f839c1256de8edede8ed2d20e014c35ecfccfcf73",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/icp_registration/package.xml",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/icp_registration/package.xml",
+      "original_sha256": "832fe34cea0ab9821fb27ef95793c31b42bd5f7a014aa8a64681302f16a899cc",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/icp_registration/config/icp.yaml",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/icp_registration/config/icp.yaml",
+      "original_sha256": "cb96df3c9a84d18b8f95f2ff989c4c2760e42748e7f7311eae32f8dea1866a7c",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/icp_registration/launch/icp.launch.py",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/icp_registration/launch/icp.launch.py",
+      "original_sha256": "2120018be0da7a80f39adf469e3769afbfc14697f5b4437d85326b13d9795312",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/icp_registration/src/icp_registration.cpp",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/icp_registration/src/icp_registration.cpp",
+      "original_sha256": "ec497f02e62822e21331158425b970cb8cf687918a4a98859ba7816fb4f0cda2",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/icp_registration/include/icp_registration/icp_registration.hpp",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/icp_registration/include/icp_registration/icp_registration.hpp",
+      "original_sha256": "d68ad00f7b03c6c87ff01c50971a824960978cab413b23980da2f368501012e6",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/visual_servo/CMakeLists.txt",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/visual_servo/CMakeLists.txt",
+      "original_sha256": "45be2fec5089566154ca96084604b562487324efe38ce6eb4f439313dad6f707",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/visual_servo/package.xml",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/visual_servo/package.xml",
+      "original_sha256": "0c08234d7c29f38fa09452a215c330990a2ff160fb51f96190ce807eee37ad65",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/visual_servo/src/visual_servo.cpp",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/visual_servo/src/visual_servo.cpp",
+      "original_sha256": "bede6839ce89cc2b4002d30b4cf6c243ddda55ae268afefb1a8833a4c3634d02",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/archive/deprecated_packages/visual_servo/include/visual_servo/visual_servo.hpp",
+      "current": "archive/wuer_rc/import_context/archive/deprecated_packages/visual_servo/include/visual_servo/visual_servo.hpp",
+      "original_sha256": "db8271129bf6dcfb0ea1ad8de73c224dc14a3cc75480c7825f96e6534980d3a9",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/suggestions.md",
+      "current": "archive/wuer_rc/import_context/suggestions.md",
+      "original_sha256": "193926372179678f590ae1cb1b21eec839ecac83ec50bfec92d3e18374e96758",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/start_gui_server.sh",
+      "current": "archive/wuer_rc/import_context/start_gui_server.sh",
+      "original_sha256": "39e75dd1fcd874a937570a7ff8514037d8af848d2730fcb15859560819e135a1",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/LICENSE",
+      "current": "archive/wuer_rc/import_context/LICENSE",
+      "original_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/visual_demo.sh",
+      "current": "archive/wuer_rc/import_context/visual_demo.sh",
+      "original_sha256": "ae771222a46d4b0f10c3413a8d662e3718b8ddca352dbb2ffe41ab89112b5447",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/skip.sh",
+      "current": "archive/wuer_rc/import_context/skip.sh",
+      "original_sha256": "ce3e140a3e8603a8cd915f55ebd3d78ce6aef8d204489e48faed82144ba4431e",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.claude/settings.local.json",
+      "current": "archive/wuer_rc/import_context/.claude/settings.local.json",
+      "original_sha256": "5841c2072823f0256b0cecb0dc2f036bca961f6cf9034bf2ac26d7837d3a68bf",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.claude/scripts/fix_docx.py",
+      "current": "archive/wuer_rc/import_context/.claude/scripts/fix_docx.py",
+      "original_sha256": "e9cdd65107228a5981dbb54ad43f29324d9e090591b13ebfd4eca1554274161f",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.claude/scripts/fix_docx_v2.py",
+      "current": "archive/wuer_rc/import_context/.claude/scripts/fix_docx_v2.py",
+      "original_sha256": "fe8d4a4e3cfef8954e9bbbb608457d47fe9c28c54c9936fac5db570a601d722f",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.claude/scripts/fix_docx_final.py",
+      "current": "archive/wuer_rc/import_context/.claude/scripts/fix_docx_final.py",
+      "original_sha256": "f1c00510f19250d9864518b41bdd02319cb647666e40ef8e00a725a0328c428c",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.claude/analysis/yolo_analysis_for_report.md",
+      "current": "archive/wuer_rc/import_context/.claude/analysis/yolo_analysis_for_report.md",
+      "original_sha256": "3520e96369fe4dbae4f09f1234189e362e4ac2412393d40e295a82bd0115e6c8",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    },
+    {
+      "original": "wuer_rc_source_20261013/.claude/analysis/code_to_document_verification.md",
+      "current": "archive/wuer_rc/import_context/.claude/analysis/code_to_document_verification.md",
+      "original_sha256": "fb577beb746fd9748cff01229cd071f7fec4667faea66c71288b2213e01b25fb",
+      "current_sha256": null,
+      "status": "removed_by_explicit_cleanup"
+    }
+  ],
+  "subsequent_map_policy": "Old maps removed per latest user request; see r2027_map_reset.json",
+  "historical_backups_available": false,
+  "backup_deletion_record": "docs/development_cleanup.json"
+}

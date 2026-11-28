@@ -1,0 +1,10 @@
+int8 area
+int8 floor
+int8 step
+int8 point_type
+int8 point_id
+float64 rel_x
+float64 rel_y
+float64 rel_yaw
+int8 action
+uint16 height

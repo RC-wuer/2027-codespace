@@ -1,0 +1,54 @@
+# chest_locater / square color detector 参数
+#
+# 功能：根据 TF 位姿将 map 系中已知正方形投影到画面，
+#       统计四边形内红/蓝像素占比，判定区域颜色。
+
+# 相机设置
+camera:
+  device: "/dev/cam_2k"
+  width: 1280
+  height: 1024
+  fps: 200
+
+# 相机内参
+intrinsics:
+  fx: 340.0
+  fy: 340.0
+  cx: 640.0
+  cy: 360.0
+
+# 相机外参: base_link → camera_link (固定变换, m / deg)
+extrinsics:
+  x: 0.2
+  y: 0.0
+  z: 0.3
+  roll: 0.0
+  pitch: 0.0
+  yaw: 0.0
+
+# 正方形物理尺寸 (mm)
+square_size_mm: 350.0
+
+# 标定文件路径 (由 calibrate_square.py 生成)
+calib_file: "square_calib.json"
+
+# HSV 颜色阈值 (与 kfs_locater 一致)
+hsv:
+  hue_low_threshold: 30
+  saturation_low_threshold: 80
+  value_low_threshold: 70
+  hue_sv_wrong_set_to: 70
+  red_low_threshold: 170
+  red_high_threshold: 185
+  blue_low_threshold: 100
+  blue_high_threshold: 124
+
+# 颜色判定阈值 (像素占比超过此值即判定)
+decision:
+  red_ratio_threshold: 0.15
+  blue_ratio_threshold: 0.15
+
+# 显示
+display:
+  width: 640
+  height: 512

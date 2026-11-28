@@ -1,0 +1,20 @@
+visual_servo:
+  ros__parameters:
+    control_rate_hz: 50.0
+    Kp_center: 0.003
+    Kp_z: 0.002             # z 轴(上下归中)比例增益
+    Kp_depth: 0.15
+    Kp_yaw: 1.5
+    Kp_linear: 0.5
+    Ki_linear: 0.1
+    center_deadzone: 400.0   # 放宽居中死区 (px)
+    z_deadzone: 20.0         # z 轴上下归中小死区 (px), 抑制末端振荡
+    yaw_deadzone: 0.08
+    depth_deadzone: 0.07     # 放宽距离死区 (m)
+    camera_timeout: 0.3
+    ema_alpha: 0.3
+    vx_max: 0.08
+    wz_max: 0.15
+    vy_max: 0.05
+    vz_max: 0.05             # z 轴速度限幅
+    anti_windup_limit: 0.5

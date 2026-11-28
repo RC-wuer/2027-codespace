@@ -1,0 +1,28 @@
+# BR 2027 底盘驱动参数（ROS 2 Humble）
+# 用法：ros2 run chassis_driver_BR chassis_driver_node --ros-args --params-file <本文件>
+chassis_driver:
+  ros__parameters:
+    device: /dev/ttyACM0          # 底盘板子的 USB CDC 虚拟串口；udev 改名后按实际填
+    baud_rate: 115200             # 对 USB CDC 无实际意义，保留只为兼容习惯
+    publish_rate_hz: 50.0         # 发帧频率（固件侧 >100 ms 断流会停车）
+    cmd_timeout_s: 0.2            # cmd_vel 超时后发 0
+
+    # 速度限幅：固件内部把 vx/vy/vw 夹到 ±300 内部单位
+    #   vx、vy：300 / 200 = 1.5 m/s；vw：300 / 80 = 3.75 rad/s
+    max_linear_x_mps: 1.5
+    max_linear_y_mps: 1.5
+    max_angular_z_rps: 3.75
+
+    # 方向修正（上车试方向用，不改协议）
+    swap_xy: false
+    invert_x: false
+    invert_y: false
+    invert_z: false
+
+    # 应答门控：true = 超过 reply_timeout_s 没收到 5 字节应答就发 0
+    require_reply: false
+    reply_timeout_s: 0.5
+
+    # 调试用
+    publish_tx_frame: true        # 把实际发出的 10 字节发到 /chassis_tx_frame
+    dry_run: false                # true = 不打开串口，只看帧

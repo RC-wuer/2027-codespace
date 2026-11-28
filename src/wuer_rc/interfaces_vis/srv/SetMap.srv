@@ -1,0 +1,7 @@
+int8 map_area
+int8 index
+int8 value
+bool is_red
+---
+int8 success
+

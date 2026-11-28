@@ -1,0 +1,8 @@
+# 标定 TF: 输入 field 系坐标，返回 map→field 的 target_offset
+float64 field_x      # m, field 系下的 x
+float64 field_y      # m
+float64 field_yaw    # deg
+---
+float64 offset_x     # m, 填入 target_offset.x
+float64 offset_y     # m, 填入 target_offset.y
+float64 offset_yaw   # deg, 填入 target_offset.yaw

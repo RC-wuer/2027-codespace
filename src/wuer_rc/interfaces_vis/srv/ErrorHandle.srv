@@ -1,0 +1,4 @@
+int8 error_node
+int8 error_code
+---
+bool success

@@ -1,0 +1,46 @@
+#!/usr/bin/env bash
+set -e
+project_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$project_root"
+command="${1:-help}"
+if [[ $# -gt 0 ]]; then shift; fi
+case "$command" in
+    build)
+        unset AMENT_PREFIX_PATH CMAKE_PREFIX_PATH COLCON_PREFIX_PATH PYTHONPATH LD_LIBRARY_PATH
+        source /opt/ros/humble/setup.bash
+        export ROBOCON_ROOT="$project_root"
+        export CMAKE_PREFIX_PATH="$project_root/deps/livox_sdk2${CMAKE_PREFIX_PATH:+:$CMAKE_PREFIX_PATH}"
+        export ROS_HOME="$project_root/runtime/ros" ROS_LOG_DIR="$project_root/runtime/ros/log"
+        export CMAKE_BUILD_PARALLEL_LEVEL="${ROBOCON_BUILD_JOBS:-2}"
+        cmake -S third_party/Livox-SDK2 -B build/livox_sdk2 \
+            -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX="$project_root/deps/livox_sdk2"
+        cmake --build build/livox_sdk2 --parallel "$CMAKE_BUILD_PARALLEL_LEVEL"
+        cmake --install build/livox_sdk2
+        colcon build --base-paths src --symlink-install --executor sequential \
+            --parallel-workers 1 --cmake-args -DCMAKE_BUILD_TYPE=Release "$@"
+        ;;
+    check)
+        source tools/env.bash
+        python3 -B tools/check_workspace.py
+        ;;
+    prepare-wuer)
+        source tools/env.bash
+        python3 -B tools/prepare_wuer.py
+        ;;
+    test)
+        source tools/env.bash
+        export ROS_DOMAIN_ID=163 ROS_LOCALHOST_ONLY=1 PYTHONDONTWRITEBYTECODE=1
+        colcon test --base-paths src --executor sequential --event-handlers console_direct+ "$@"
+        colcon test-result --verbose
+        ;;
+    exec)
+        source tools/env.bash
+        if [[ $# == 0 ]]; then echo 'Usage: tools/robocon exec COMMAND [ARGS...]' >&2; exit 2; fi
+        exec "$@"
+        ;;
+    help|*)
+        echo 'Usage: tools/robocon {build|check|test|prepare-wuer|exec COMMAND [ARGS...]}'
+        echo 'Interactive shell: source tools/env.bash'
+        echo 'build installs Livox SDK into ./deps; no system packages are installed.'
+        ;;
+esac

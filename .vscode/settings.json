@@ -1,0 +1,42 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/cas/robocon_ws/build/weapon_locater",
+        "/home/cas/robocon_ws/install/weapon_locater/lib/python3.10/site-packages",
+        "/home/cas/robocon_ws/build/tools",
+        "/home/cas/robocon_ws/install/tools/lib/python3.10/site-packages",
+        "/home/cas/robocon_ws/build/gui_server",
+        "/home/cas/robocon_ws/install/gui_server/lib/python3.10/site-packages",
+        "/home/cas/robocon_ws/build/cloud_crop_filter",
+        "/home/cas/robocon_ws/install/cloud_crop_filter/lib/python3.10/site-packages",
+        "/home/cas/robocon_ws/install/wuer_config/local/lib/python3.10/dist-packages",
+        "/home/cas/robocon_ws/build/test_py",
+        "/home/cas/robocon_ws/install/test_py/lib/python3.10/site-packages",
+        "/home/cas/robocon_ws/build/robocon_nav",
+        "/home/cas/robocon_ws/install/robocon_nav/lib/python3.10/site-packages",
+        "/home/cas/robocon_ws/install/fast_lio/local/lib/python3.10/dist-packages",
+        "/home/cas/robocon_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages",
+        "/home/cas/robocon_ws/install/interfaces_vis/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/cas/robocon_ws/build/weapon_locater",
+        "/home/cas/robocon_ws/install/weapon_locater/lib/python3.10/site-packages",
+        "/home/cas/robocon_ws/build/tools",
+        "/home/cas/robocon_ws/install/tools/lib/python3.10/site-packages",
+        "/home/cas/robocon_ws/build/gui_server",
+        "/home/cas/robocon_ws/install/gui_server/lib/python3.10/site-packages",
+        "/home/cas/robocon_ws/build/cloud_crop_filter",
+        "/home/cas/robocon_ws/install/cloud_crop_filter/lib/python3.10/site-packages",
+        "/home/cas/robocon_ws/install/wuer_config/local/lib/python3.10/dist-packages",
+        "/home/cas/robocon_ws/build/test_py",
+        "/home/cas/robocon_ws/install/test_py/lib/python3.10/site-packages",
+        "/home/cas/robocon_ws/build/robocon_nav",
+        "/home/cas/robocon_ws/install/robocon_nav/lib/python3.10/site-packages",
+        "/home/cas/robocon_ws/install/fast_lio/local/lib/python3.10/dist-packages",
+        "/home/cas/robocon_ws/install/livox_ros_driver2/local/lib/python3.10/dist-packages",
+        "/home/cas/robocon_ws/install/interfaces_vis/local/lib/python3.10/dist-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ]
+}

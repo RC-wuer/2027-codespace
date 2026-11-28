@@ -1,0 +1,47 @@
+# 被管理节点清单 — node_server 启动时读取
+# 按运行状态分组, init_groups 指定初始启动哪些组
+#
+# 启动顺序: bootstrap (仅 gui_server) → GUI 手动控制剩余组
+#   - core:   旧控制分组（停用，等待 BR 任务接口）
+#   - mapper: 建图与路径规划
+#   - external: 外部 launch (由 main_node 状态机触发)
+#
+# GUI 通过 /manage_node action=4(start)/5(stop) 管理组
+
+node_server:
+  groups:
+    # ---- 引导: GUI后端 (最先启动, 最先就绪) ----
+    bootstrap:
+      - { package: gui_server,      node: "gui_server_node",             plugin: false }
+
+    # ---- 核心通信 ----
+    # Legacy serial driver removed; task/bridge readiness is not adapted to BR.
+    core: []
+    state: []
+
+    # ---- 视觉感知 ----
+    vision:
+      # 暂时只走 nav2 (mapper nav_mode=1),禁用 kfs/static
+      # - { package: kfs_locater,     node: "kfs_locater::KfsLocator",     plugin: true }
+      # - { package: static_tf2,      node: "static_tf2::StaticTF2",       plugin: true }
+      - { package: simple_movement, node: "simple_movement::SimpleMovement", plugin: true }
+      # visual_servo + weapon_locater 合并为 weapon_servo_node (Python 独立进程)
+      # 消除 DDS topic /weapon_locater/centroid 中转
+      - { package: weapon_locater, node: "weapon_servo_node",              plugin: false }
+
+    # ---- 建图与路径规划 ----
+    # R2027 task coordinates and field-to-map calibration are not available yet.
+    # Algorithms remain in src/wuer_rc/vision; enable only with a new verified scene profile.
+    mapper: []
+
+    # ---- 外部 launch (main_node 进 STARTING 时通过 /manage_node 起) ----
+    # 用 launch_file 字段代替 node;node_server 用 `ros2 launch <pkg> <launch_file>` 启动
+    # MID360/FAST-LIO start explicitly; no implicit hardware through the old state machine.
+    external: []
+
+    # ---- 标定工具 ----
+    adjust:
+      - { package: tools,             node: "calibrate_tf",                plugin: false }
+
+  # gui_server 由 start.sh 直接 supervise, 避免 node_server 重启时端口冲突
+  init_groups: []

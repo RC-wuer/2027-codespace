@@ -1,0 +1,14 @@
+weapon_locater:
+  ros__parameters:
+    device_path: "/dev/weapon_cam"
+    model_path: ""  # Supply a verified local .pt file before vision use.
+    width: 1280
+    height: 720
+    fps_target: 30
+    publish_rate: 10.0
+    target_x: 640.0      # 对准参考 x, dx = centroid.cx - target_x
+    target_area: 60000.0   # 参考 bbox 面积 (7cm 抓取距离), dz = area/target_area - 1
+    min_area: 5000.0      # 最小面积阈值, 小于此值的检测结果丢弃
+    max_area: 200000.0    # 最大面积阈值, 大于此值的检测结果丢弃 (排除贴脸误检)
+    device: "0"           # GPU 设备: "0"=第一块GPU, "cpu"=CPU
+    show_display: false   # 是否显示检测画面 (调试用; 开机自启必须 false, 否则 headless 下 cv2.imshow 崩溃)

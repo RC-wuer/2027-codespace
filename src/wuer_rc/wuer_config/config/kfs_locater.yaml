@@ -1,0 +1,57 @@
+%YAML:1.0
+---
+hsv_config:
+   hue_low_threshold: 30
+   saturation_low_threshold: 80
+   value_low_threshold: 70
+   hue_sv_wrong_set_to: 70
+   hue_hue_wrong_set_to: 70
+   red_low_threshold: 170
+   red_high_threshold: 185
+   blue_low_threshold: 100
+   blue_high_threshold: 124
+feature_config:
+   kernel_size: 3
+   gaussian_blur_kernel_size: 3
+   canny_low_threshold: 30
+   canny_high_threshold: 100
+   corner_max_count: 100
+   corner_quality_level: 0.01
+   corner_min_distance: 10.0
+   hough_lines_threshold: 20
+   hough_lines_min_line_length: 15.0
+   hough_lines_max_line_gap: 10.0
+   line_merge_angle_thresh_deg: 15.0
+   line_merge_dist_thresh: 50.0
+   parallel_angle_tolerance_deg: 10.0
+camera_config:
+   camera_index: 2
+   camera_width: 1280
+   camera_height: 1024
+   camera_fps: 200
+display_config:
+   display_width: 640
+   display_height: 512
+   start_color_is_red: 1
+   auto_print_interval_sec: 2.0
+   show_raw_lines: 0
+pose_config:
+   square_side_length_mm: 350.0
+   fx: 340.0
+   fy: 340.0
+   cx: 640.0
+   cy: 360.0
+   depth_source: "simulate"
+   simulate_depth_base: 400.0
+mask_config:
+   static_mask_path: "mask.png"
+   use_advanced_segmentation: 1
+   morph_close_kernel_size: 15
+   mask_overlap_ratio_threshold: 0.5
+region_config:
+   min_hole_area: 100
+   min_region_area: 500
+ransac_config:
+   max_iterations: 100
+   inlier_threshold: 5.0
+   inlier_ratio_required: 0.5

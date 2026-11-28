@@ -1,0 +1,1011 @@
+{
+  "source": "r2027_gazebo_model_copy",
+  "backup": "backups/robocon_before_r2027_map_reset_20261123.tar.gz",
+  "source_git_head": "2149b14a659bb6456a652bb87d400bba754b5e69",
+  "includes_uncommitted_source_changes": true,
+  "files": [
+    {
+      "original": "r2027_gazebo_model_copy/src/r2027_robot_description/rviz/robot.rviz",
+      "current": "src/simulation/r2027_robot_description/rviz/robot.rviz",
+      "original_sha256": "4469b9d85b36852754a289a2155f0ef250dc8879553a6d43c9e9b24ce534e7dc",
+      "current_sha256": "4469b9d85b36852754a289a2155f0ef250dc8879553a6d43c9e9b24ce534e7dc",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/r2027_robot_description/README.md",
+      "current": "src/simulation/r2027_robot_description/README.md",
+      "original_sha256": "02b6f7c70926b73100c710e2095d3f2b592f9f0a5dc1fadbaf7e7a4970aecaa8",
+      "current_sha256": "f40c690f82cb134db134bc67b99bbccb99e7e1d34722b6f211d7e874883f86a0",
+      "status": "adapted"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/r2027_robot_description/CMakeLists.txt",
+      "current": "src/simulation/r2027_robot_description/CMakeLists.txt",
+      "original_sha256": "f197967d3ccd7d935d014b38d602d79828245378fdf09b8d02d1b390dc4332b1",
+      "current_sha256": "f197967d3ccd7d935d014b38d602d79828245378fdf09b8d02d1b390dc4332b1",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/r2027_robot_description/urdf/r2027_robot.urdf.xacro",
+      "current": "src/simulation/r2027_robot_description/urdf/r2027_robot.urdf.xacro",
+      "original_sha256": "ab608da78d40885a2141620e5344910a900442235ff40043a3d6565110a7df9a",
+      "current_sha256": "ab608da78d40885a2141620e5344910a900442235ff40043a3d6565110a7df9a",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/r2027_robot_description/scripts/chassis_gui.py",
+      "current": "src/simulation/r2027_robot_description/scripts/chassis_gui.py",
+      "original_sha256": "3f2597998cd85babf3d5bf5234d0f8e3c89d47dd939396d44c1c5115cd7124d1",
+      "current_sha256": "3f2597998cd85babf3d5bf5234d0f8e3c89d47dd939396d44c1c5115cd7124d1",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/r2027_robot_description/scripts/cmd_vel_watchdog.py",
+      "current": "src/simulation/r2027_robot_description/scripts/cmd_vel_watchdog.py",
+      "original_sha256": "13484cfb345ee2307680382555d3c69504769f586f6e5de471ec25449ee9d5c7",
+      "current_sha256": "13484cfb345ee2307680382555d3c69504769f586f6e5de471ec25449ee9d5c7",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/r2027_robot_description/test/gravity_planar_drive.world",
+      "current": "src/simulation/r2027_robot_description/test/gravity_planar_drive.world",
+      "original_sha256": "5d8e540f43ecb871b467d2a3b304cadd9042bd3b8619647c444e37dafd34f65b",
+      "current_sha256": "5d8e540f43ecb871b467d2a3b304cadd9042bd3b8619647c444e37dafd34f65b",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/r2027_robot_description/hooks/gazebo_plugin_path.sh",
+      "current": "src/simulation/r2027_robot_description/hooks/gazebo_plugin_path.sh",
+      "original_sha256": "487457ffb12e8bcf4fa1d95db968d0725296b9e328ff28739a4d8eac078a9731",
+      "current_sha256": "487457ffb12e8bcf4fa1d95db968d0725296b9e328ff28739a4d8eac078a9731",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/r2027_robot_description/package.xml",
+      "current": "src/simulation/r2027_robot_description/package.xml",
+      "original_sha256": "ab56897ce9a3d66ad9962c6981957e7ac2845108ede9e275deb20616a0eab910",
+      "current_sha256": "ab56897ce9a3d66ad9962c6981957e7ac2845108ede9e275deb20616a0eab910",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/r2027_robot_description/config/controllers.yaml",
+      "current": "src/simulation/r2027_robot_description/config/controllers.yaml",
+      "original_sha256": "3a014a989a60f6a79f004b6333e08293ed0e5a3ee4c80a5772403607c6c5eff8",
+      "current_sha256": "3a014a989a60f6a79f004b6333e08293ed0e5a3ee4c80a5772403607c6c5eff8",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/r2027_robot_description/launch/robocon_robot.launch.py",
+      "current": "src/simulation/r2027_robot_description/launch/robocon_robot.launch.py",
+      "original_sha256": "9a1454bf7544d0b732f58c42790c5ed6fd11ca96be7b292da3fd9d28571c7acb",
+      "current_sha256": "9a1454bf7544d0b732f58c42790c5ed6fd11ca96be7b292da3fd9d28571c7acb",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/r2027_robot_description/src/gazebo_ros_gravity_planar_drive.cpp",
+      "current": "src/simulation/r2027_robot_description/src/gazebo_ros_gravity_planar_drive.cpp",
+      "original_sha256": "10f1cc60c32606b58cd148ae269e4c445dda9e8c3e234d53ba89033305f04ed5",
+      "current_sha256": "10f1cc60c32606b58cd148ae269e4c445dda9e8c3e234d53ba89033305f04ed5",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/CMakeLists.txt",
+      "current": "src/simulation/robocon_gazebo/CMakeLists.txt",
+      "original_sha256": "d9152f47e1f1e437296b0c8a0c038e49ec439dae44825e0699edabfef0b5b6d9",
+      "current_sha256": "616b14ebc82b8c10b2c32a0e5ac91864a828d6be6cacb736c45fa8bb3b7eb817",
+      "status": "adapted"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/scripts/tests/test_tower_base_placement.py",
+      "current": "src/simulation/robocon_gazebo/scripts/tests/test_tower_base_placement.py",
+      "original_sha256": "8f69a6d9225a05a443066010b1ad973e3739ab0ba1922b3dd9790b7ce5566a35",
+      "current_sha256": "8f69a6d9225a05a443066010b1ad973e3739ab0ba1922b3dd9790b7ce5566a35",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/scripts/tests/test_rule_layouts.py",
+      "current": "src/simulation/robocon_gazebo/scripts/tests/test_rule_layouts.py",
+      "original_sha256": "ee0e6499de22becd1e99935ab14bd1c052e807ce5e4662d22ec2ad48c23f9927",
+      "current_sha256": "ee0e6499de22becd1e99935ab14bd1c052e807ce5e4662d22ec2ad48c23f9927",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/scripts/tower_base_placement_gui.py",
+      "current": "src/simulation/robocon_gazebo/scripts/tower_base_placement_gui.py",
+      "original_sha256": "7449dbbc9be7cd3228a3260f1e8c3c7909c2398fe6cdefdb7d02063a0ee22402",
+      "current_sha256": "7449dbbc9be7cd3228a3260f1e8c3c7909c2398fe6cdefdb7d02063a0ee22402",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/scripts/tower_top_placement_gui.py",
+      "current": "src/simulation/robocon_gazebo/scripts/tower_top_placement_gui.py",
+      "original_sha256": "714774ccc4e8961b4f4ac21f112a117cf29075f9b6a6609aeeb5bc378bbc1023",
+      "current_sha256": "714774ccc4e8961b4f4ac21f112a117cf29075f9b6a6609aeeb5bc378bbc1023",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/worlds/robocon_track_full.world",
+      "current": "src/simulation/robocon_gazebo/worlds/robocon_track_full.world",
+      "original_sha256": "e416435414699b6246a5f0b7bb85f9756f66474c8d2035be79e56bbd89172405",
+      "current_sha256": "e416435414699b6246a5f0b7bb85f9756f66474c8d2035be79e56bbd89172405",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/worlds/robocon_track_ros.world",
+      "current": "src/simulation/robocon_gazebo/worlds/robocon_track_ros.world",
+      "original_sha256": "c25543b6c3a57f4696c6a368cc7147bd78ad8e84672ac69fa52d619f22e6f216",
+      "current_sha256": "c25543b6c3a57f4696c6a368cc7147bd78ad8e84672ac69fa52d619f22e6f216",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/package.xml",
+      "current": "src/simulation/robocon_gazebo/package.xml",
+      "original_sha256": "7861cdfbec1a2b5e89fa9b991aba00df86ce34138b4e43b282392e053e2452b0",
+      "current_sha256": "dd01cbbcef5ccc3bbc4dd5dc7ca27781557363ed91fe8134e323852cebb39e84",
+      "status": "adapted"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/models/robocon_tower_base_blue/model.sdf",
+      "current": "src/simulation/robocon_gazebo/models/robocon_tower_base_blue/model.sdf",
+      "original_sha256": "4b2e55771fdbcbd3dff58a5f4512796a49794fc5a06a5d2232bfe1ef912cec37",
+      "current_sha256": "4b2e55771fdbcbd3dff58a5f4512796a49794fc5a06a5d2232bfe1ef912cec37",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/models/robocon_tower_base_blue/model.config",
+      "current": "src/simulation/robocon_gazebo/models/robocon_tower_base_blue/model.config",
+      "original_sha256": "6a1c71dd1e19542c67e1e3cfb1e5ce30a923922abcfff5df99c1717bde044f41",
+      "current_sha256": "6a1c71dd1e19542c67e1e3cfb1e5ce30a923922abcfff5df99c1717bde044f41",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/models/robocon_tower_base_red/model.sdf",
+      "current": "src/simulation/robocon_gazebo/models/robocon_tower_base_red/model.sdf",
+      "original_sha256": "3e6f93bb9d3ed06f90724b7e31d4835934bc6f67bb70b685249a8c2768726ac5",
+      "current_sha256": "3e6f93bb9d3ed06f90724b7e31d4835934bc6f67bb70b685249a8c2768726ac5",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/models/robocon_tower_base_red/model.config",
+      "current": "src/simulation/robocon_gazebo/models/robocon_tower_base_red/model.config",
+      "original_sha256": "104d6d3268f44a3ce2aaf504dcae0f51743e387df225564c0d87c7ce2ccf43e7",
+      "current_sha256": "104d6d3268f44a3ce2aaf504dcae0f51743e387df225564c0d87c7ce2ccf43e7",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/models/robocon_ground_full/model.sdf",
+      "current": "src/simulation/robocon_gazebo/models/robocon_ground_full/model.sdf",
+      "original_sha256": "ca65943f405a550f449d82e42a39f4d0fea6dafaf16b692dd0e560600e61ef5a",
+      "current_sha256": "ca65943f405a550f449d82e42a39f4d0fea6dafaf16b692dd0e560600e61ef5a",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/models/robocon_ground_full/meshes/Untitled.dae",
+      "current": "src/simulation/robocon_gazebo/models/robocon_ground_full/meshes/Untitled.dae",
+      "original_sha256": "94eafbc2cabbbe13148b67deadb7cdbdfc9b1a9bb404e3d86cc5ebaffee83c01",
+      "current_sha256": "94eafbc2cabbbe13148b67deadb7cdbdfc9b1a9bb404e3d86cc5ebaffee83c01",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/models/robocon_ground_full/meshes/ramp.obj",
+      "current": "src/simulation/robocon_gazebo/models/robocon_ground_full/meshes/ramp.obj",
+      "original_sha256": "5344932eae23391872e371758bbe9a70a6b5b9979fa53d3862b3183bee331f13",
+      "current_sha256": "5344932eae23391872e371758bbe9a70a6b5b9979fa53d3862b3183bee331f13",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/models/robocon_ground_full/model.config",
+      "current": "src/simulation/robocon_gazebo/models/robocon_ground_full/model.config",
+      "original_sha256": "35d48de7eee4fbc27e231d72e97162d3be062f1bf981cde9ad0adce02994d889",
+      "current_sha256": "35d48de7eee4fbc27e231d72e97162d3be062f1bf981cde9ad0adce02994d889",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/models/robocon_tower_top/model.sdf",
+      "current": "src/simulation/robocon_gazebo/models/robocon_tower_top/model.sdf",
+      "original_sha256": "e6227f77eff7170060f553995d4f0d472da0ab3b5c37f99af3d9d3ad23fe51d8",
+      "current_sha256": "e6227f77eff7170060f553995d4f0d472da0ab3b5c37f99af3d9d3ad23fe51d8",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/models/robocon_tower_top/model.config",
+      "current": "src/simulation/robocon_gazebo/models/robocon_tower_top/model.config",
+      "original_sha256": "2c2fbcfe6518ea808f5895d4c1f115d7e2e734797d7dde93dcf6e90d7ed974e5",
+      "current_sha256": "2c2fbcfe6518ea808f5895d4c1f115d7e2e734797d7dde93dcf6e90d7ed974e5",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/src/robocon_gazebo/launch/robocon_gazebo.launch.py",
+      "current": "src/simulation/robocon_gazebo/launch/robocon_gazebo.launch.py",
+      "original_sha256": "26dbee3c52920745d914ddc6c3087a9d911f0c83d18da17c5b57a70c364461e5",
+      "current_sha256": "9aa6250964ad8f5c35de466b32ffbe152ae0382ec59cceb9fd64c3a69609dc4d",
+      "status": "adapted"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/README.md",
+      "current": "tools/simulation/README.md",
+      "original_sha256": "9193a0a980e89e5529812ba50cf51b1ce965f98560de2f15ac622c7373c51c30",
+      "current_sha256": "9193a0a980e89e5529812ba50cf51b1ce965f98560de2f15ac622c7373c51c30",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/scripts/tests/test_topsurface.js",
+      "current": "tools/simulation/scripts/tests/test_topsurface.js",
+      "original_sha256": "df0d6e24a14c65b62f2bef1fb409697950e1a5c4786f38f3d077c7cbb84249eb",
+      "current_sha256": "0291b5755868d238cd6e48dc3a02ad6e1b30089c43b55a470a8f4b765cfb4e0e",
+      "status": "adapted"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/scripts/tests/test_colorfilm.py",
+      "current": "tools/simulation/scripts/tests/test_colorfilm.py",
+      "original_sha256": "51285f26103e492f8a117b3b81aaa56b67fce7b57dc869e70bf76871bd1d70ba",
+      "current_sha256": "4d8b1d9239340bfdefa87234bbd7049d50d3c1c484712c9dd71ddb94c35849ff",
+      "status": "adapted"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/scripts/run_gazebo.sh",
+      "current": "tools/simulation/scripts/run_gazebo.sh",
+      "original_sha256": "c09553ba106ed1605c3bb7fbc59c9b351a2ef2c825ade50581f6f31a2b4c048a",
+      "current_sha256": "2319c71e9957a638bba1557a3194502188793d2b457c411f854a1b717a4abdd9",
+      "status": "adapted"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/scripts/run_mujoco.sh",
+      "current": "tools/simulation/scripts/run_mujoco.sh",
+      "original_sha256": "4b7ef3762d2545d4e5ebf155c0fb37f54503b4ee70d8753ff4fbd352b18837d0",
+      "current_sha256": "20e4e7da4e61cab1f5f4895893dde3d88cc316953158d3218062a3a755189d83",
+      "status": "adapted"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/scripts/field_editor/index.html",
+      "current": "tools/simulation/scripts/field_editor/index.html",
+      "original_sha256": "fb711ff2cb0ecfe898baf46dc53236744ca0fdaa38a6733453b483574b43c2a9",
+      "current_sha256": "fb711ff2cb0ecfe898baf46dc53236744ca0fdaa38a6733453b483574b43c2a9",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/scripts/field_editor_server.py",
+      "current": "tools/simulation/scripts/field_editor_server.py",
+      "original_sha256": "d968d838c2aa089354946de191fb4b52701c9af0b4ada3389c77f875e912ca66",
+      "current_sha256": "65b69a8e82be66e04007aeeb340f101490602289c35b33e475b126c01fd5a255",
+      "status": "adapted"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/scripts/strip_fixed_tower_tops.py",
+      "current": "tools/simulation/scripts/strip_fixed_tower_tops.py",
+      "original_sha256": "263bc27ffebb119fab8519f328ca5f1ef97d4f4673db134996614e4be02a141c",
+      "current_sha256": "d9c7320ec7d60f5fe82bdc0c3d33b6d341a881ce21e2cbd3bd7e66136bad04c3",
+      "status": "adapted"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/scripts/setup_env.sh",
+      "current": "tools/simulation/scripts/setup_env.sh",
+      "original_sha256": "b933e7c3506b9dd5af3c3787f3bf90d41337c10cbd24036b2d0c95e9ccb26f52",
+      "current_sha256": "b83c46a1c7a73cb69a918d81166854e8d50ee359b036e16b0b740e0dcb3f894f",
+      "status": "adapted"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/scripts/run_field_editor.sh",
+      "current": "tools/simulation/scripts/run_field_editor.sh",
+      "original_sha256": "4ba99013afa348560aa20377435e1fed19749be329cc8cf7d91d65e7fdc15321",
+      "current_sha256": "9cd733ba9ddfed06c81e5312c36b3e5e468a7c3515cea1347811fb6a33af5092",
+      "status": "adapted"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/scripts/set_face_colors.py",
+      "current": "tools/simulation/scripts/set_face_colors.py",
+      "original_sha256": "dc2137c9147aa95b49364da344bc46d788a2dd39caaf793f7f87f0a31e551ace",
+      "current_sha256": "8f8a91ec8750b4d55ecd810e6e11ef764a08e9340c62d3920d04953cf627591e",
+      "status": "adapted"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/scripts/gen_full_collision.py",
+      "current": "tools/simulation/scripts/gen_full_collision.py",
+      "original_sha256": "dbb07a66c0b86404af8d285098f02ec6973688570a5a1d23d1c39c703b7bf30f",
+      "current_sha256": "e0ec192848d9992a32f1d55d3a32b0b4084e4d3fbdebcca47b9e5cdc1f5bb270",
+      "status": "adapted"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/scripts/selftest_mujoco.py",
+      "current": "tools/simulation/scripts/selftest_mujoco.py",
+      "original_sha256": "23a711e0837ba41613a58ebfb6eed6dab6765b036ecb6b6582cc758c4aba99b4",
+      "current_sha256": "91e4e3055b8488358d011c951bccf9c034f197b03efdd58f74d13f853f434bb1",
+      "status": "adapted"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/run_gazebo.sh",
+      "current": "tools/simulation/gazebo_models/run_gazebo.sh",
+      "original_sha256": "8c31ae914cbd56ea155f3cf9d7201fff593fb076551b71bcc278a8d33a9361e9",
+      "current_sha256": "8c31ae914cbd56ea155f3cf9d7201fff593fb076551b71bcc278a8d33a9361e9",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/dog_robocon.xml",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/dog_robocon.xml",
+      "original_sha256": "3a267d4ec3d4c4809d25c6000326e893402bf23ec79cae2b39becc158a3a2792",
+      "current_sha256": "3a267d4ec3d4c4809d25c6000326e893402bf23ec79cae2b39becc158a3a2792",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/README.md",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/README.md",
+      "original_sha256": "0e67087ddd861c33586ad98a9a50c111f8bc97e03c4165a20f321c5cfdfdbedf",
+      "current_sha256": "0e67087ddd861c33586ad98a9a50c111f8bc97e03c4165a20f321c5cfdfdbedf",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/dog.yaml",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/dog.yaml",
+      "original_sha256": "29475b8daf258eb17e870f58ad2c762204bb28f29c5c485c1bd27189bae2e1c3",
+      "current_sha256": "29475b8daf258eb17e870f58ad2c762204bb28f29c5c485c1bd27189bae2e1c3",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/RL_thigh.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/RL_thigh.STL",
+      "original_sha256": "37a44cd8d67c468a888a1b09c3b3a2f4cde1070bd57d1a04c5e6fde06f5ec7a7",
+      "current_sha256": "37a44cd8d67c468a888a1b09c3b3a2f4cde1070bd57d1a04c5e6fde06f5ec7a7",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/FR_hip.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/FR_hip.STL",
+      "original_sha256": "29e5d1af10d9fab040cdbeb67796f9c9732be7dd1ed370769968ee8537aa346f",
+      "current_sha256": "29e5d1af10d9fab040cdbeb67796f9c9732be7dd1ed370769968ee8537aa346f",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_006.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_006.obj",
+      "original_sha256": "85d4b6a508e4012182409c5efc405bda90bef19bc4823011fe9577e046d8d013",
+      "current_sha256": "85d4b6a508e4012182409c5efc405bda90bef19bc4823011fe9577e046d8d013",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_014.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_014.obj",
+      "original_sha256": "f70f64d5a2b005e4292c6eb3b2a9e0fe791acfb24c063746b819f538fe1539f5",
+      "current_sha256": "f70f64d5a2b005e4292c6eb3b2a9e0fe791acfb24c063746b819f538fe1539f5",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_004.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_004.obj",
+      "original_sha256": "53feee17c5761a8e87e46435b0ed3d0c68ad0c6c747f45f9f51eca7fda314831",
+      "current_sha256": "53feee17c5761a8e87e46435b0ed3d0c68ad0c6c747f45f9f51eca7fda314831",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_011.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_011.obj",
+      "original_sha256": "6e7840866494ff1aa1bb72110a4f8c2f448704a8a6cc42680f8148a42c0598f2",
+      "current_sha256": "6e7840866494ff1aa1bb72110a4f8c2f448704a8a6cc42680f8148a42c0598f2",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_005.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_005.obj",
+      "original_sha256": "1d3ea538c86958bde1eed0221c405ff0a5f8492d4ee2d8c4a74d97ca3f1b44a2",
+      "current_sha256": "1d3ea538c86958bde1eed0221c405ff0a5f8492d4ee2d8c4a74d97ca3f1b44a2",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_020.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_020.obj",
+      "original_sha256": "07cea77450c96cdc1b28cd5681a997d5971558d6a61ef2feb969d440806186fb",
+      "current_sha256": "07cea77450c96cdc1b28cd5681a997d5971558d6a61ef2feb969d440806186fb",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/RR_thigh.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/RR_thigh.STL",
+      "original_sha256": "c6b1566d86613e87c77f20aa546fe6f4254da0b938f23cc36065dcc7d6e9ed6d",
+      "current_sha256": "c6b1566d86613e87c77f20aa546fe6f4254da0b938f23cc36065dcc7d6e9ed6d",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/base.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/base.STL",
+      "original_sha256": "4877abdbe79fef6293e25dbfa2282000328db268c0e3a0517974a5a4570b9c25",
+      "current_sha256": "4877abdbe79fef6293e25dbfa2282000328db268c0e3a0517974a5a4570b9c25",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/RR_hip.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/RR_hip.STL",
+      "original_sha256": "fdfe01c8b0a908b76767a7ca160568ce4d5e4bced3a6004f3422e56a390bfe9f",
+      "current_sha256": "fdfe01c8b0a908b76767a7ca160568ce4d5e4bced3a6004f3422e56a390bfe9f",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_002.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_002.obj",
+      "original_sha256": "ccc4e22519f0c10f39fb9824658ada8f3e78caa82c4cf83931547f8eaa695996",
+      "current_sha256": "ccc4e22519f0c10f39fb9824658ada8f3e78caa82c4cf83931547f8eaa695996",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_017.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_017.obj",
+      "original_sha256": "e384d81fdc77ae28af514f5f296281f7689c5dbbde81c0752c05072ac78e039d",
+      "current_sha256": "e384d81fdc77ae28af514f5f296281f7689c5dbbde81c0752c05072ac78e039d",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/RR_foot.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/RR_foot.STL",
+      "original_sha256": "7c08db3ffb23aaf83d612719d66ba809e8b2552e8ab463026fde9913872aa677",
+      "current_sha256": "7c08db3ffb23aaf83d612719d66ba809e8b2552e8ab463026fde9913872aa677",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/RL_hip.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/RL_hip.STL",
+      "original_sha256": "81672c0517203e1ab32feac01660b8d2be0014090a48bdbafe89ddf70da7a9db",
+      "current_sha256": "81672c0517203e1ab32feac01660b8d2be0014090a48bdbafe89ddf70da7a9db",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_ground.mtl",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_ground.mtl",
+      "original_sha256": "656481817b4d7541def692801ea5cf75c50029b9fa28386bb3aa6094e9259d53",
+      "current_sha256": "656481817b4d7541def692801ea5cf75c50029b9fa28386bb3aa6094e9259d53",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_026.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_026.obj",
+      "original_sha256": "41071fd2c67afba594fab8fcc023c63f74469b908d8bc9604a7d2d2b7018a3bd",
+      "current_sha256": "41071fd2c67afba594fab8fcc023c63f74469b908d8bc9604a7d2d2b7018a3bd",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/RL_calf.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/RL_calf.STL",
+      "original_sha256": "b8f82c82cf2d8d9ff6b7dadbf798aa8683cc21e5190e25740740b97e1b82dab1",
+      "current_sha256": "b8f82c82cf2d8d9ff6b7dadbf798aa8683cc21e5190e25740740b97e1b82dab1",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_ground.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_ground.obj",
+      "original_sha256": "d9c6850429f943de5d4a373e76feef6a78b9b00583be55f65e5a59e1b8e908bf",
+      "current_sha256": "d9c6850429f943de5d4a373e76feef6a78b9b00583be55f65e5a59e1b8e908bf",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/FR_thigh.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/FR_thigh.STL",
+      "original_sha256": "b77865092a8e0c3c46a0419fea36bd27860f7fafe2ba22e9c1f6f3ecd7ed9215",
+      "current_sha256": "b77865092a8e0c3c46a0419fea36bd27860f7fafe2ba22e9c1f6f3ecd7ed9215",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_021.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_021.obj",
+      "original_sha256": "953fe66f259c79c107abf1e7a8c37151a44147f212604c2a499c166cb6d7c554",
+      "current_sha256": "953fe66f259c79c107abf1e7a8c37151a44147f212604c2a499c166cb6d7c554",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_022.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_022.obj",
+      "original_sha256": "2afd3ddb452f5a493c47ae2440f69da2aaf4e9e067267703887a5b2256767459",
+      "current_sha256": "2afd3ddb452f5a493c47ae2440f69da2aaf4e9e067267703887a5b2256767459",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_010.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_010.obj",
+      "original_sha256": "496c5dea56fe9e92806200fb9317a464aec308c023c5f5cc4dedcb85c8a7b109",
+      "current_sha256": "496c5dea56fe9e92806200fb9317a464aec308c023c5f5cc4dedcb85c8a7b109",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_018.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_018.obj",
+      "original_sha256": "a75b56ba742b8c5326ad67d9606877151d18cfe3210354c5740d23045ecf37e3",
+      "current_sha256": "a75b56ba742b8c5326ad67d9606877151d18cfe3210354c5740d23045ecf37e3",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_016.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_016.obj",
+      "original_sha256": "db58014b894d07dba8bba516c2e7b063a514face79d7a011f3828f4f74b6aaa2",
+      "current_sha256": "db58014b894d07dba8bba516c2e7b063a514face79d7a011f3828f4f74b6aaa2",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_013.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_013.obj",
+      "original_sha256": "50f5de1b2f9e1d38ea65369a7da3cb2a853869db4b0a87c28ecfc908149a0dca",
+      "current_sha256": "50f5de1b2f9e1d38ea65369a7da3cb2a853869db4b0a87c28ecfc908149a0dca",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/FL_foot.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/FL_foot.STL",
+      "original_sha256": "cf6e36ebfdc34cda6447866afa626368d479bca8eea441c85dcf7cd21c3e2082",
+      "current_sha256": "cf6e36ebfdc34cda6447866afa626368d479bca8eea441c85dcf7cd21c3e2082",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_008.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_008.obj",
+      "original_sha256": "bec78bc120869747a367374d9b968a2436a1764bcee85eb8a4e4aae60e4d7e67",
+      "current_sha256": "bec78bc120869747a367374d9b968a2436a1764bcee85eb8a4e4aae60e4d7e67",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/ODIN1.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/ODIN1.STL",
+      "original_sha256": "fd7801830689d863025d09e67193dcc4814458ce647975db687581d259d5a520",
+      "current_sha256": "fd7801830689d863025d09e67193dcc4814458ce647975db687581d259d5a520",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/FL_calf.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/FL_calf.STL",
+      "original_sha256": "54e7a3eaa5802bcd5dc01ad7410e84289b5bc1138ea457ef11c7d2d1aeb045aa",
+      "current_sha256": "54e7a3eaa5802bcd5dc01ad7410e84289b5bc1138ea457ef11c7d2d1aeb045aa",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_023.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_023.obj",
+      "original_sha256": "c0222619716b4015554e17d9b3f8ce16e04e8581ccf36f31c1331a2c1e64b45b",
+      "current_sha256": "c0222619716b4015554e17d9b3f8ce16e04e8581ccf36f31c1331a2c1e64b45b",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_024.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_024.obj",
+      "original_sha256": "d58a1dfe4d256e42ae0b158dd1426870d701264343deb5020ab433e1c0550831",
+      "current_sha256": "d58a1dfe4d256e42ae0b158dd1426870d701264343deb5020ab433e1c0550831",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_025.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_025.obj",
+      "original_sha256": "34e3295a9060ca3ce20b43637cf36141fc43d38c8f3270f0a5729855228d3dbc",
+      "current_sha256": "34e3295a9060ca3ce20b43637cf36141fc43d38c8f3270f0a5729855228d3dbc",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_007.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_007.obj",
+      "original_sha256": "eeec4be50aa72e9fe5070cb743dc186893c10a80b599cb1c681a35b46656ee41",
+      "current_sha256": "eeec4be50aa72e9fe5070cb743dc186893c10a80b599cb1c681a35b46656ee41",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/FL_hip.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/FL_hip.STL",
+      "original_sha256": "7012d78549a36a0241ab938ebaf6f51758ca16bd0e47be42efa726aa168279b9",
+      "current_sha256": "7012d78549a36a0241ab938ebaf6f51758ca16bd0e47be42efa726aa168279b9",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/FR_calf.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/FR_calf.STL",
+      "original_sha256": "22c27c7af5965943e7f136298eea9d4fe0468d2c499c1b514cbc19723f32e125",
+      "current_sha256": "22c27c7af5965943e7f136298eea9d4fe0468d2c499c1b514cbc19723f32e125",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_009.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_009.obj",
+      "original_sha256": "8b0e7b996e1d3914f6832435447ecf3ebac78ab176854204265a72b23497539f",
+      "current_sha256": "8b0e7b996e1d3914f6832435447ecf3ebac78ab176854204265a72b23497539f",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/RL_foot.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/RL_foot.STL",
+      "original_sha256": "6a563e39317225d58770ef917337f6c1ef5825aadfb81363bdf689cb08fb8f83",
+      "current_sha256": "6a563e39317225d58770ef917337f6c1ef5825aadfb81363bdf689cb08fb8f83",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_019.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_019.obj",
+      "original_sha256": "bbe1e414e2eb112b15348d00405344a40aab5a5e9c2c212363e062ac90fbea61",
+      "current_sha256": "bbe1e414e2eb112b15348d00405344a40aab5a5e9c2c212363e062ac90fbea61",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_000.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_000.obj",
+      "original_sha256": "f481c2b18201a9dae1858cd278c58d05eadcddd2168fb56121b98ba1572d156e",
+      "current_sha256": "f481c2b18201a9dae1858cd278c58d05eadcddd2168fb56121b98ba1572d156e",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/FL_thigh.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/FL_thigh.STL",
+      "original_sha256": "9111122af8995ffbd60e1f82c6bfe0c3c61c867234b0def742ef5705a95bc650",
+      "current_sha256": "9111122af8995ffbd60e1f82c6bfe0c3c61c867234b0def742ef5705a95bc650",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_012.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_012.obj",
+      "original_sha256": "c84eca8f33dc5fc02a4378c5e8056a6962ed1f78980bc7fdedd4ecacd5b25dca",
+      "current_sha256": "c84eca8f33dc5fc02a4378c5e8056a6962ed1f78980bc7fdedd4ecacd5b25dca",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_027.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_027.obj",
+      "original_sha256": "30c4f191141de159be06f0bcc6195db0e75e98441f956324e09ef8812239742e",
+      "current_sha256": "30c4f191141de159be06f0bcc6195db0e75e98441f956324e09ef8812239742e",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_001.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_001.obj",
+      "original_sha256": "a9f1f73b90121af667cdcb13bcc2f02f0eabfb89194a93e647e6377d5589b793",
+      "current_sha256": "a9f1f73b90121af667cdcb13bcc2f02f0eabfb89194a93e647e6377d5589b793",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/RR_calf.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/RR_calf.STL",
+      "original_sha256": "f7f7bcc5f86bd9a6924bd0ca0fd201e26323d699d9d0d88ca5aebff542dabaed",
+      "current_sha256": "f7f7bcc5f86bd9a6924bd0ca0fd201e26323d699d9d0d88ca5aebff542dabaed",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_015.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_015.obj",
+      "original_sha256": "e3536c0e41d739447237193a24e6804b36066922b67b88fdfd3c0a1008c9ea75",
+      "current_sha256": "e3536c0e41d739447237193a24e6804b36066922b67b88fdfd3c0a1008c9ea75",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_geoms.xml",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_geoms.xml",
+      "original_sha256": "79b61bb6f468069e5065683dc72a5e4fff285ded346eb730d4e5deb3a3256e66",
+      "current_sha256": "79b61bb6f468069e5065683dc72a5e4fff285ded346eb730d4e5deb3a3256e66",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_003.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_003.obj",
+      "original_sha256": "c0624f1df84328bca1068a7903fc2805bcda878948d3cfb0067fdbb9fca51959",
+      "current_sha256": "c0624f1df84328bca1068a7903fc2805bcda878948d3cfb0067fdbb9fca51959",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/robocon_028.obj",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/robocon_028.obj",
+      "original_sha256": "a1300f64114742a6a1b69fce821d11be548a4311f3a9f04187a5b010a6b26bdf",
+      "current_sha256": "a1300f64114742a6a1b69fce821d11be548a4311f3a9f04187a5b010a6b26bdf",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/meshes/FR_foot.STL",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/meshes/FR_foot.STL",
+      "original_sha256": "661f9da78411150c64ec5c73e888543cd0ba6a3ce9be0af6239eda03e976da03",
+      "current_sha256": "661f9da78411150c64ec5c73e888543cd0ba6a3ce9be0af6239eda03e976da03",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/model_3400.onnx",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/model_3400.onnx",
+      "original_sha256": "75e5b8dc631e2fc219f9e2b8e9ea0e7f201c072367d1a715889cbd3f060287e9",
+      "current_sha256": "75e5b8dc631e2fc219f9e2b8e9ea0e7f201c072367d1a715889cbd3f060287e9",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_mujoco/play_robocon.py",
+      "current": "tools/simulation/gazebo_models/robocon_mujoco/play_robocon.py",
+      "original_sha256": "aff09965744f9b00cf518128cfa92fda200aed54b86c69a2a048a18dd3d97617",
+      "current_sha256": "aff09965744f9b00cf518128cfa92fda200aed54b86c69a2a048a18dd3d97617",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/README.md",
+      "current": "tools/simulation/gazebo_models/README.md",
+      "original_sha256": "dfc41502eb26b7c855d13bfb2a507a366ab7adcc6a6ddf6f6975e68aa5015fd4",
+      "current_sha256": "dfc41502eb26b7c855d13bfb2a507a366ab7adcc6a6ddf6f6975e68aa5015fd4",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/model.sdf",
+      "current": "tools/simulation/gazebo_models/robocon_ground/model.sdf",
+      "original_sha256": "0d85fb2f2b4e6087a6136618fd9a09511b1bb5308306fd00b84ce8162fc0fde9",
+      "current_sha256": "0d85fb2f2b4e6087a6136618fd9a09511b1bb5308306fd00b84ce8162fc0fde9",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/clip_ground_edges.py",
+      "current": "tools/simulation/gazebo_models/robocon_ground/clip_ground_edges.py",
+      "original_sha256": "333ad2640edf9b7e59236386a2ca74aac0e0a86f5358fbef78ea25721a99274f",
+      "current_sha256": "333ad2640edf9b7e59236386a2ca74aac0e0a86f5358fbef78ea25721a99274f",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/update_scene_visual.py",
+      "current": "tools/simulation/gazebo_models/robocon_ground/update_scene_visual.py",
+      "original_sha256": "9d4ceb71f0f070e92e81a26651f522ba5833f804b9cb447f3b60ab770bd7cc57",
+      "current_sha256": "9d4ceb71f0f070e92e81a26651f522ba5833f804b9cb447f3b60ab770bd7cc57",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/meshes/Untitled.dae",
+      "current": "tools/simulation/gazebo_models/robocon_ground/meshes/Untitled.dae",
+      "original_sha256": "bb0ee29b1803c62542f086520654ee737735c9a03689df12a10b4d456095a712",
+      "current_sha256": "bb0ee29b1803c62542f086520654ee737735c9a03689df12a10b4d456095a712",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/dae2obj.py",
+      "current": "tools/simulation/gazebo_models/robocon_ground/dae2obj.py",
+      "original_sha256": "19aaededa5cf50da0c7e44c67e13ad386bc383c307ebc04aae5a643c39a7fb19",
+      "current_sha256": "19aaededa5cf50da0c7e44c67e13ad386bc383c307ebc04aae5a643c39a7fb19",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/model.config",
+      "current": "tools/simulation/gazebo_models/robocon_ground/model.config",
+      "original_sha256": "f4d88dc8fb2f65dadf5620221084ad6b00e279885a5266579a46de44d0fd3222",
+      "current_sha256": "f4d88dc8fb2f65dadf5620221084ad6b00e279885a5266579a46de44d0fd3222",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/split_obj.py",
+      "current": "tools/simulation/gazebo_models/robocon_ground/split_obj.py",
+      "original_sha256": "ed32b1c4149cfa3960e68509e07fefb04e13143797423459276438fb9f9a18cd",
+      "current_sha256": "ed32b1c4149cfa3960e68509e07fefb04e13143797423459276438fb9f9a18cd",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/robocon_ground.xml",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/robocon_ground.xml",
+      "original_sha256": "85732d1574745ad9e40cef70aab4bc1d6ae74a1484dd68ded9f320c5ed5ae297",
+      "current_sha256": "85732d1574745ad9e40cef70aab4bc1d6ae74a1484dd68ded9f320c5ed5ae297",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/robocon_ground.mtl",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/robocon_ground.mtl",
+      "original_sha256": "656481817b4d7541def692801ea5cf75c50029b9fa28386bb3aa6094e9259d53",
+      "current_sha256": "656481817b4d7541def692801ea5cf75c50029b9fa28386bb3aa6094e9259d53",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_006.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_006.obj",
+      "original_sha256": "6a6fa3d5c12c362c2e9cc898dcb026408660e00a5ceb104fd505907c72243653",
+      "current_sha256": "6a6fa3d5c12c362c2e9cc898dcb026408660e00a5ceb104fd505907c72243653",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_014.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_014.obj",
+      "original_sha256": "f70f64d5a2b005e4292c6eb3b2a9e0fe791acfb24c063746b819f538fe1539f5",
+      "current_sha256": "f70f64d5a2b005e4292c6eb3b2a9e0fe791acfb24c063746b819f538fe1539f5",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_004.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_004.obj",
+      "original_sha256": "53feee17c5761a8e87e46435b0ed3d0c68ad0c6c747f45f9f51eca7fda314831",
+      "current_sha256": "53feee17c5761a8e87e46435b0ed3d0c68ad0c6c747f45f9f51eca7fda314831",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_011.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_011.obj",
+      "original_sha256": "6e7840866494ff1aa1bb72110a4f8c2f448704a8a6cc42680f8148a42c0598f2",
+      "current_sha256": "6e7840866494ff1aa1bb72110a4f8c2f448704a8a6cc42680f8148a42c0598f2",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_005.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_005.obj",
+      "original_sha256": "1d3ea538c86958bde1eed0221c405ff0a5f8492d4ee2d8c4a74d97ca3f1b44a2",
+      "current_sha256": "1d3ea538c86958bde1eed0221c405ff0a5f8492d4ee2d8c4a74d97ca3f1b44a2",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_020.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_020.obj",
+      "original_sha256": "07cea77450c96cdc1b28cd5681a997d5971558d6a61ef2feb969d440806186fb",
+      "current_sha256": "07cea77450c96cdc1b28cd5681a997d5971558d6a61ef2feb969d440806186fb",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_002.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_002.obj",
+      "original_sha256": "ccc4e22519f0c10f39fb9824658ada8f3e78caa82c4cf83931547f8eaa695996",
+      "current_sha256": "ccc4e22519f0c10f39fb9824658ada8f3e78caa82c4cf83931547f8eaa695996",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_017.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_017.obj",
+      "original_sha256": "e384d81fdc77ae28af514f5f296281f7689c5dbbde81c0752c05072ac78e039d",
+      "current_sha256": "e384d81fdc77ae28af514f5f296281f7689c5dbbde81c0752c05072ac78e039d",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_026.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_026.obj",
+      "original_sha256": "41071fd2c67afba594fab8fcc023c63f74469b908d8bc9604a7d2d2b7018a3bd",
+      "current_sha256": "41071fd2c67afba594fab8fcc023c63f74469b908d8bc9604a7d2d2b7018a3bd",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_021.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_021.obj",
+      "original_sha256": "953fe66f259c79c107abf1e7a8c37151a44147f212604c2a499c166cb6d7c554",
+      "current_sha256": "953fe66f259c79c107abf1e7a8c37151a44147f212604c2a499c166cb6d7c554",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_022.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_022.obj",
+      "original_sha256": "2afd3ddb452f5a493c47ae2440f69da2aaf4e9e067267703887a5b2256767459",
+      "current_sha256": "2afd3ddb452f5a493c47ae2440f69da2aaf4e9e067267703887a5b2256767459",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_010.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_010.obj",
+      "original_sha256": "496c5dea56fe9e92806200fb9317a464aec308c023c5f5cc4dedcb85c8a7b109",
+      "current_sha256": "496c5dea56fe9e92806200fb9317a464aec308c023c5f5cc4dedcb85c8a7b109",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_018.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_018.obj",
+      "original_sha256": "a75b56ba742b8c5326ad67d9606877151d18cfe3210354c5740d23045ecf37e3",
+      "current_sha256": "a75b56ba742b8c5326ad67d9606877151d18cfe3210354c5740d23045ecf37e3",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_016.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_016.obj",
+      "original_sha256": "db58014b894d07dba8bba516c2e7b063a514face79d7a011f3828f4f74b6aaa2",
+      "current_sha256": "db58014b894d07dba8bba516c2e7b063a514face79d7a011f3828f4f74b6aaa2",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_013.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_013.obj",
+      "original_sha256": "50f5de1b2f9e1d38ea65369a7da3cb2a853869db4b0a87c28ecfc908149a0dca",
+      "current_sha256": "50f5de1b2f9e1d38ea65369a7da3cb2a853869db4b0a87c28ecfc908149a0dca",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_008.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_008.obj",
+      "original_sha256": "bec78bc120869747a367374d9b968a2436a1764bcee85eb8a4e4aae60e4d7e67",
+      "current_sha256": "bec78bc120869747a367374d9b968a2436a1764bcee85eb8a4e4aae60e4d7e67",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_023.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_023.obj",
+      "original_sha256": "c0222619716b4015554e17d9b3f8ce16e04e8581ccf36f31c1331a2c1e64b45b",
+      "current_sha256": "c0222619716b4015554e17d9b3f8ce16e04e8581ccf36f31c1331a2c1e64b45b",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_024.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_024.obj",
+      "original_sha256": "d58a1dfe4d256e42ae0b158dd1426870d701264343deb5020ab433e1c0550831",
+      "current_sha256": "d58a1dfe4d256e42ae0b158dd1426870d701264343deb5020ab433e1c0550831",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_025.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_025.obj",
+      "original_sha256": "34e3295a9060ca3ce20b43637cf36141fc43d38c8f3270f0a5729855228d3dbc",
+      "current_sha256": "34e3295a9060ca3ce20b43637cf36141fc43d38c8f3270f0a5729855228d3dbc",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_007.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_007.obj",
+      "original_sha256": "8d0e192295ab9d871cd95f200a17df53a4193db743d6cc4f06b6f48bff54645b",
+      "current_sha256": "8d0e192295ab9d871cd95f200a17df53a4193db743d6cc4f06b6f48bff54645b",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_009.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_009.obj",
+      "original_sha256": "8b0e7b996e1d3914f6832435447ecf3ebac78ab176854204265a72b23497539f",
+      "current_sha256": "8b0e7b996e1d3914f6832435447ecf3ebac78ab176854204265a72b23497539f",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_019.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_019.obj",
+      "original_sha256": "bbe1e414e2eb112b15348d00405344a40aab5a5e9c2c212363e062ac90fbea61",
+      "current_sha256": "bbe1e414e2eb112b15348d00405344a40aab5a5e9c2c212363e062ac90fbea61",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_000.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_000.obj",
+      "original_sha256": "f481c2b18201a9dae1858cd278c58d05eadcddd2168fb56121b98ba1572d156e",
+      "current_sha256": "f481c2b18201a9dae1858cd278c58d05eadcddd2168fb56121b98ba1572d156e",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_012.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_012.obj",
+      "original_sha256": "c84eca8f33dc5fc02a4378c5e8056a6962ed1f78980bc7fdedd4ecacd5b25dca",
+      "current_sha256": "c84eca8f33dc5fc02a4378c5e8056a6962ed1f78980bc7fdedd4ecacd5b25dca",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_027.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_027.obj",
+      "original_sha256": "30c4f191141de159be06f0bcc6195db0e75e98441f956324e09ef8812239742e",
+      "current_sha256": "30c4f191141de159be06f0bcc6195db0e75e98441f956324e09ef8812239742e",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_001.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_001.obj",
+      "original_sha256": "a9f1f73b90121af667cdcb13bcc2f02f0eabfb89194a93e647e6377d5589b793",
+      "current_sha256": "a9f1f73b90121af667cdcb13bcc2f02f0eabfb89194a93e647e6377d5589b793",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_015.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_015.obj",
+      "original_sha256": "e3536c0e41d739447237193a24e6804b36066922b67b88fdfd3c0a1008c9ea75",
+      "current_sha256": "e3536c0e41d739447237193a24e6804b36066922b67b88fdfd3c0a1008c9ea75",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_geoms.xml",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_geoms.xml",
+      "original_sha256": "79b61bb6f468069e5065683dc72a5e4fff285ded346eb730d4e5deb3a3256e66",
+      "current_sha256": "79b61bb6f468069e5065683dc72a5e4fff285ded346eb730d4e5deb3a3256e66",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_003.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_003.obj",
+      "original_sha256": "c0624f1df84328bca1068a7903fc2805bcda878948d3cfb0067fdbb9fca51959",
+      "current_sha256": "c0624f1df84328bca1068a7903fc2805bcda878948d3cfb0067fdbb9fca51959",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/split/robocon_028.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/split/robocon_028.obj",
+      "original_sha256": "a1300f64114742a6a1b69fce821d11be548a4311f3a9f04187a5b010a6b26bdf",
+      "current_sha256": "a1300f64114742a6a1b69fce821d11be548a4311f3a9f04187a5b010a6b26bdf",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_ground/mujoco/robocon_ground.obj",
+      "current": "tools/simulation/gazebo_models/robocon_ground/mujoco/robocon_ground.obj",
+      "original_sha256": "d9c6850429f943de5d4a373e76feef6a78b9b00583be55f65e5a59e1b8e908bf",
+      "current_sha256": "d9c6850429f943de5d4a373e76feef6a78b9b00583be55f65e5a59e1b8e908bf",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/spawn_red_blocks.py",
+      "current": "tools/simulation/gazebo_models/spawn_red_blocks.py",
+      "original_sha256": "f6c8efa2255d3e6814bef2209c164bf62d1dc320dad7e8df3d52c9cb06066266",
+      "current_sha256": "f6c8efa2255d3e6814bef2209c164bf62d1dc320dad7e8df3d52c9cb06066266",
+      "status": "unchanged"
+    },
+    {
+      "original": "r2027_gazebo_model_copy/tool/gazebo_models/robocon_track.world",
+      "current": "tools/simulation/gazebo_models/robocon_track.world",
+      "original_sha256": "a7a29752a13226b2420dd5236eea9295f634f7f55a10c0f673882219fa6a881b",
+      "current_sha256": "a7a29752a13226b2420dd5236eea9295f634f7f55a10c0f673882219fa6a881b",
+      "status": "unchanged"
+    }
+  ],
+  "historical_backups_available": false,
+  "backup_deletion_record": "docs/development_cleanup.json"
+}

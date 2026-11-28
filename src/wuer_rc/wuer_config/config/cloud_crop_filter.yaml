@@ -1,0 +1,8 @@
+cloud_crop_filter:
+  ros__parameters:
+    cloud_in: /cloud_registered
+    cloud_out: /perception/cloud_filtered
+    robot_frame: base_link  # Requires measured MID360 mounting calibration
+    box_half_xy: 0.5        # 左右 + 后方 裁剪半宽 (m)
+    front_margin: 0.5        # 前方额外裁剪距离 (m), 前方总距离 = 1.0 + 0.5 = 1.5m
+    enabled: true

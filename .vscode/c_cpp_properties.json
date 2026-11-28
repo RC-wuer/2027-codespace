@@ -1,0 +1,36 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/cas/robocon_ws/install/static_tf2/include/**",
+        "/home/cas/robocon_ws/install/node_server/include/**",
+        "/home/cas/robocon_ws/install/navigation_control/include/**",
+        "/home/cas/robocon_ws/install/mapper_vision/include/**",
+        "/home/cas/robocon_ws/install/main_node/include/**",
+        "/home/cas/robocon_ws/install/kfs_locater/include/**",
+        "/home/cas/robocon_ws/install/chest_locater/include/**",
+        "/home/cas/robocon_ws/install/wuer_config/include/**",
+        "/home/cas/robocon_ws/install/simple_movement/include/**",
+        "/home/cas/robocon_ws/install/pointcloud_to_laserscan/include/**",
+        "/home/cas/robocon_ws/install/pcd2pgm/include/**",
+        "/home/cas/robocon_ws/install/fast_lio/include/**",
+        "/home/cas/robocon_ws/install/livox_ros_driver2/include/**",
+        "/home/cas/robocon_ws/install/light/include/**",
+        "/home/cas/robocon_ws/install/bridge/include/**",
+        "/home/cas/robocon_ws/install/interfaces_vis/include/**",
+        "/opt/ros/humble/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

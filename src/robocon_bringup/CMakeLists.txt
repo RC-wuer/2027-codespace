@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 3.8)
+project(robocon_bringup)
+find_package(ament_cmake REQUIRED)
+install(DIRECTORY launch config rviz DESTINATION share/${PROJECT_NAME}
+  PATTERN "__pycache__" EXCLUDE PATTERN "*.pyc" EXCLUDE)
+install(PROGRAMS scripts/lio_frame_adapter.py DESTINATION lib/${PROJECT_NAME})
+if(BUILD_TESTING)
+  find_package(ament_cmake_pytest REQUIRED)
+  ament_add_pytest_test(resources test/test_resources.py)
+  ament_add_pytest_test(lio_contract test/test_lio_contract.py)
+endif()
+ament_package()

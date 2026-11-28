@@ -1,0 +1,7 @@
+int8 cmd_vel_channel
+int8 arm_action
+int8 move_z
+bool connect_r1
+bool climb_r1
+---
+bool success

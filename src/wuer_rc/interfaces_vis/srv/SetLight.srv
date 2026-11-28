@@ -1,0 +1,3 @@
+int8 light_color
+---
+bool success

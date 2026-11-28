@@ -1,0 +1,5 @@
+# Old field waypoints removed. Populate only with verified R2027 task coordinates.
+mapper_main:
+  area1_to_area2: []
+  area2_to_area3: []
+  area3_to_finish: []

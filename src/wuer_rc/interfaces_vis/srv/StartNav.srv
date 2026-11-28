@@ -1,0 +1,4 @@
+int8 area
+---
+bool success
+int8 err_code

@@ -1,0 +1,19 @@
+# T_base_imu: pose of the MID360 IMU origin in the chassis-center base_link.
+# Metres / radians, fixed-axis RPY (Rz(yaw) Ry(pitch) Rx(roll)).
+# Values below are placeholders, NOT measurements. Fill from CAD/survey first.
+# false: no mounting static TF, chassis odometry/body cloud or dynamic chassis TF.
+enabled: false
+x: 0.0
+y: 0.0
+z: 0.0
+roll: 0.0
+pitch: 0.0
+yaw: 0.0
+# Factory/internal T_imu_lidar, distinct from chassis mounting; verify on hardware.
+imu_to_lidar:
+  x: -0.011
+  y: -0.02329
+  z: 0.04412
+  roll: 0.0
+  pitch: 0.0
+  yaw: 0.0

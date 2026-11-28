@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<!--
+  ROBOCON 2027 场地 (ROS 2 Humble 版)
+  与仓库 gazebo_models/robocon_track.world 内容一致, 额外加载 gazebo_ros 插件:
+    - libgazebo_ros_init.so    : 发布 /clock, 提供 gazebo 服务
+    - libgazebo_ros_factory.so : 支持 spawn_entity.py 动态生成机器人
+-->
+<sdf version="1.6">
+  <world name="robocon_world">
+    <physics type="ode">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+      <real_time_update_rate>1000</real_time_update_rate>
+    </physics>
+
+    <scene>
+      <ambient>0.4 0.4 0.4 1</ambient>
+      <background>0.7 0.7 0.7 1</background>
+      <shadows>true</shadows>
+    </scene>
+
+    <light type="directional" name="sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.2 0.2 0.2 1</specular>
+      <direction>0.1 0.1 -1</direction>
+    </light>
+
+    <include>
+      <uri>model://robocon_ground</uri>
+      <pose>0 0 0 0 0 0</pose>
+    </include>
+
+    <!-- gazebo_ros_init / gazebo_ros_factory 是 SystemPlugin，不能写在 world 的 <plugin> 里
+         （会报 "detected an incorrect plugin type" 且 /spawn_entity 服务不存在）。
+         它们由 launch 文件通过 gzserver -s libgazebo_ros_init.so -s libgazebo_ros_factory.so 加载。 -->
+    <plugin name="gazebo_ros_state" filename="libgazebo_ros_state.so">
+      <ros>
+        <namespace>/gazebo</namespace>
+      </ros>
+      <update_rate>30.0</update_rate>
+    </plugin>
+  </world>
+</sdf>

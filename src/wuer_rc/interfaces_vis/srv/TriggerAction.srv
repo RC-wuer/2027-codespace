@@ -1,0 +1,4 @@
+int8 action_code   # 0-13 (ActionCode 枚举)
+---
+bool success
+string message
