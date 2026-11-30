@@ -1,0 +1,32 @@
+# Super-LIO 参数模板（Mid-360）
+# 上游源码尚未放入本仓库。放入 src/super_lio 后按上游键名核对。
+# 选它的理由：轻量、单核可跑；若 FAST-LIO 在 5080 笔记本上抢 CPU 影响 Nav2，
+# 用它做对照。三套 LIO 输出接口必须一致：/Odometry + /cloud_registered。
+/**:
+  ros__parameters:
+    common:
+      lid_topic: "/livox/lidar"
+      imu_topic: "/livox/imu"
+      time_sync_en: false
+      timestamp_unit: 3
+
+    preprocess:
+      lidar_type: 1
+      scan_line: 4
+      blind: 0.3
+      point_filter_num: 2
+
+    mapping:
+      filter_size_surf: 0.3
+      filter_size_map: 0.3
+      max_iteration: 4
+      extrinsic_est_en: false
+      extrinsic_T: [0.0, 0.0, 0.0]
+      extrinsic_R: [1.0, 0.0, 0.0,
+                    0.0, 1.0, 0.0,
+                    0.0, 0.0, 1.0]
+
+    publish:
+      path_en: false
+      scan_publish_en: true
+      map_publish_en: false

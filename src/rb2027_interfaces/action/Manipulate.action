@@ -1,0 +1,16 @@
+# 交给机械/视觉同学的接口：导航到位后调用，节点自己完成抓取/放置
+string kind        # pick | place | flip
+string item        # base | mid | top | ball | any —— 规则 8.1.6b 要求塔基→中段→塔顶
+string station     # 站点名，如 L2_NE / TRANSFER
+float64 x
+float64 y
+float64 yaw
+int32 level        # 0=ground 1=l1 2=l2
+float64 target_z   # 放置面高度（相对地面，m）：塔基 0.60/0.90，中段 +0.35，塔顶 +0.70
+float64 timeout_sec
+---
+bool success
+string message
+---
+string phase
+float32 progress

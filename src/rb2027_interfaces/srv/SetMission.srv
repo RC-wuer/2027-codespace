@@ -1,0 +1,7 @@
+# command: start | stop | reset
+string command
+string team         # red | blue（reset 时生效）
+string start_zone   # S1 | S2
+---
+bool success
+string message

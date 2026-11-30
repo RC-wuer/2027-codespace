@@ -1,0 +1,9 @@
+# 重试/重置入口。机器人由队员搬到对应区域后再调用（规则 5.3.1）。
+string zone          # l1_retry（BR 优先） | start（回地面启动区）
+bool keep_progress   # true=保留已完成放置（规则 5.3.2）；false=全部重来
+float32 hold_sec     # 强制重试最短停留 15（规则 5.3.3），0=不暂停
+bool auto_start      # 重置完成后立刻继续任务
+---
+bool success
+string message
+int32 completed      # 已完成的放置次数合计

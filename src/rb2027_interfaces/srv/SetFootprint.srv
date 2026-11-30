@@ -1,0 +1,6 @@
+# 作业时外廓会随机械臂/载荷展开（规则 11.7），围栏判定要同步放大
+float32 half_length
+float32 half_width
+---
+bool success
+string message

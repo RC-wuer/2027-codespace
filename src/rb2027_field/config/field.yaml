@@ -1,0 +1,136 @@
+# =============================================================================
+# ROBOCON 2027 女娲补天 — 场地唯一真值源
+# 坐标: field 系, 原点=场地中心, +x 指向蓝队(东), +y 指北, 单位 m, z 向上
+# 依据: 26 届规则 V3 + 附录 3(比赛场地尺寸)
+# 数值: 附录 3 色块按附录 1 RGB 实测, 与标称尺寸差 < 50 mm
+# 改这里 -> 重跑 python tools/gen_assets.py
+# =============================================================================
+meta:
+  version: "0.1.0"
+  rule_version: "第二十六届全国大学生机器人大赛女娲补天竞技赛规则 V3 (2026-10)"
+  frame: field
+  units: m
+
+field:
+  size: 11.0
+  half: 5.5
+  fence: {thickness: 0.05, height: 0.08}
+
+divider:
+  x: 0.0
+  thickness: 0.03
+  height: 0.05
+  gaps:                      # 中央隔板在公共区断开
+    - [-4.845, -3.647]
+    - [3.763, 4.763]
+
+levels:
+  ground: {z: 0.0}
+  l1:
+    z: 0.60
+    outer: [-3.00, -3.00, 3.00, 3.00]
+    inner: [-2.95, -2.95, 2.95, 2.95]
+    rail: {thickness: 0.05, height: 0.05}
+  l2:
+    z: 0.90
+    rect: [-1.50, -1.50, 1.50, 1.50]
+
+ramp:
+  red:
+    rect: [-4.00, -0.80, -3.00, 2.70]
+    rise: 0.60
+    entry: [-3.50, 2.70]      # 地面端
+    exit: [-3.50, -0.80]      # 传递区端
+  blue: {mirror_x: red}
+
+transfer:
+  red:
+    rect: [-4.00, -1.80, -3.00, -0.80]
+    z: 0.60
+    dock: [-3.45, -1.30]
+  blue: {mirror_x: red}
+
+stairs:
+  red:
+    rect: [-4.00, -3.00, -3.00, -1.80]
+    steps: 4              # 4 x 150 = 600，与 L1 高度一致；规则 2.16 写 3 级是笔误
+    tread: 0.30
+    riser: 0.15
+    note: "规则 2.16: 3x150=450 与 L1 高 600 矛盾; 本模型按 4 个 150 踏步铺满 1.2 m"
+  blue: {mirror_x: red}
+
+storage:
+  red: {rect: [-5.50, 4.52, -3.52, 5.50]}
+  blue: {mirror_x: red}
+
+start_zones:
+  red:
+    - {id: S1, rect: [-5.49, -5.49, -4.82, -4.82]}
+    - {id: S2, rect: [-4.70, -5.49, -4.03, -4.82]}
+  blue: {mirror_x: red}
+
+l1_retry:
+  red: {rect: [-2.17, 2.27, -1.50, 2.94]}
+  blue: {mirror_x: red}
+
+public_ground_south:
+  rect: [-0.60, -4.845, 0.60, -3.647]
+  grid: {n: 5, pitch: 0.24, block: 0.20}
+  center: [0.0, -4.245]
+
+public_ground_north:
+  rect: [-0.50, 3.763, 0.50, 4.763]
+  pillar: {diameter: 0.27, height: 0.50, tube_diameter: 0.24}
+
+l1_public:
+  north: {rect: [-0.50, 2.219, 0.50, 2.951]}
+  south: {rect: [-0.50, -2.933, 0.50, -2.201]}
+
+central_base:              # 规则 2.20 / 8.1.5：L2 中央基座，五色石 250 分
+  center: [0.0, 0.0]
+  level: l2
+  diameter: 0.27
+  height: 0.80             # 含托座，高出 L2 面 0.80
+  socket_depth: 0.10
+
+build_sites:
+  size: 0.50
+  list:
+    - {id: L1_R_NW,  level: l1, owner: red,    center: [-2.705,  2.705]}
+    - {id: L1_R_SW,  level: l1, owner: red,    center: [-2.705, -2.696]}
+    - {id: L1_B_NE,  level: l1, owner: blue,   center: [ 2.696,  2.710]}
+    - {id: L1_B_SE,  level: l1, owner: blue,   center: [ 2.696, -2.692]}
+    - {id: L1_PUB_N, level: l1, owner: public, center: [ 0.000,  2.710]}
+    - {id: L1_PUB_S, level: l1, owner: public, center: [-0.004, -2.692]}
+    - {id: L2_NW,    level: l2, owner: public, center: [-1.250,  1.250]}
+    - {id: L2_NE,    level: l2, owner: public, center: [ 1.245,  1.250]}
+    - {id: L2_SW,    level: l2, owner: public, center: [-1.250, -1.237]}
+    - {id: L2_SE,    level: l2, owner: public, center: [ 1.245, -1.237]}
+
+l2_access:
+  verify: true
+  width: 0.90
+  points:
+    - {id: L2_N, center: [ 0.00,  1.50]}
+    - {id: L2_S, center: [ 0.00, -1.50]}
+    - {id: L2_E, center: [ 1.50,  0.00]}
+    - {id: L2_W, center: [-1.50,  0.00]}
+
+blocks:
+  base: {size: 0.35, mass: 0.60}
+  top:  {size: 0.20, mass: 0.22}
+  ball: {diameter: 0.21, mass: 0.27}
+  tower_height: 0.90
+
+robot:
+  # 由底盘同学维护；导航只消费这几个量
+  # 注意：启动区只有 700x700，外廓超过 0.66x0.66 时贴围栏，Nav2 会判起点碰撞；
+  # 任务开始前会先做一次 0.45 m 的 bootstrap 直行离开围栏。
+  footprint: [[-0.33, -0.33], [0.33, -0.33], [0.33, 0.33], [-0.33, 0.33]]
+  radius: 0.33
+  lidar_height: 0.40
+  # 雷达/LIO 的 IMU 原点在 base_link 下的位置（米）。改这里会自动改 body->base_link 静态 TF，
+  # 点云切片高度也跟着回到"相对地面"。x/y 不在车体中心时一定要填。
+  lidar_offset: {x: 0.0, y: 0.0, z: 0.40, yaw: 0.0}
+  max_speed: {x: 0.80, y: 0.60, theta: 1.20}
+  dock_tolerance: {xy: 0.02, yaw: 0.03}

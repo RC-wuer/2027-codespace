@@ -1,0 +1,16 @@
+# 直线爬坡/跨台阶：从 start 沿直线走到 end，高度变化 rise
+string direction          # up | down
+float64 start_x
+float64 start_y
+float64 end_x
+float64 end_y
+float64 yaw               # 行进方向（field 系）
+float64 speed             # m/s
+float64 rise              # 高度变化（正=向上）
+float64 timeout_sec
+---
+bool success
+string message
+---
+float32 progress          # 0..1
+string phase

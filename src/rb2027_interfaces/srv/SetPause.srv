@@ -1,0 +1,9 @@
+# paused=true  暂停（立即停底盘，任务状态保留）
+# paused=false 恢复（被 hold_sec 阻塞时返回 success=false）
+bool paused
+string reason
+float32 hold_sec      # 暂停后至少需停留的秒数；强制重试用 15（规则 5.3.3）
+---
+bool success
+string message
+float32 hold_remaining_sec

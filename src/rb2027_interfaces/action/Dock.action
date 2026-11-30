@@ -1,0 +1,15 @@
+# 精确对接：Nav2 粗定位后，用本体速度闭环收到目标位姿
+float64 x
+float64 y
+float64 yaw
+float64 tol_xy
+float64 tol_yaw
+bool use_nav2             # true: 先 Nav2 到预对接点，再精调
+float64 pre_dock_distance # 预对接点沿目标朝向后退的距离
+float64 timeout_sec
+---
+bool success
+string message
+---
+string phase
+float32 progress
